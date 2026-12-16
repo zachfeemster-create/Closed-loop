@@ -1,6 +1,6 @@
 {
  "kind": "nightly",
- "ran_at": "2026-12-16T03:44:42+00:00",
+ "ran_at": "2026-12-16T18:57:06+00:00",
  "feeds_ok": [
   "fred",
   "worldbank",
@@ -13,45 +13,50 @@
  ],
  "notes": [],
  "headlines": [
-  "New JUNO paper on arXiv: Impact of light sterile neutrinos in JUNO and the mass ordering determination (2612.23152v1, 2026-12-14). Check it against the locked \u0394m\u00b221 bet.",
-  "Survivor: FRED PAYEMS | q4 Inverse \u2212\u03b8 | curve (sturdy (Max couldn't break it)), held 23 night(s) running.",
-  "Survivor: FRED VIXCLS | q4 Inverse \u2212\u03b8 | curve (sturdy (Max couldn't break it)), held 5 night(s) running.",
-  "Survivor: WSPR 15m | q4 Inverse \u2212\u03b8 | curve (sturdy (Max couldn't break it)), held 2 night(s) running.",
-  "Survivor: FRED INDPRO | q4 Inverse \u2212\u03b8 | flat (sturdy (Max couldn't break it)), held 9 night(s) running.",
-  "Survivor: FRED INDPRO | q4 Inverse \u2212\u03b8 | curve (sturdy (Max couldn't break it)), held 48 night(s) running.",
-  "Survivor: FRED T10Y2Y | q4 Inverse \u2212\u03b8 | flat (sturdy (Max couldn't break it)), held 4 night(s) running.",
-  "Luck pile: WB growth Mexico | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on power outage, static, one bad shot, short day).",
-  "Luck pile: WB growth Mexico | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on one bad shot, short day, eq nudge).",
+  "Survivor: FRED PAYEMS | q4 Inverse \u2212\u03b8 | flat (sturdy (Max couldn't break it)), held 1 night(s) running.",
+  "Survivor: FRED VIXCLS | q3 Superposed |\u03b8| | flat (sturdy (Max couldn't break it)), held 1 night(s) running.",
+  "Survivor: FRED VIXCLS | q3 Superposed |\u03b8| | curve (sturdy (Max couldn't break it)), held 1 night(s) running.",
+  "Survivor: FRED VIXCLS | q4 Inverse \u2212\u03b8 | curve (sturdy (Max couldn't break it)), held 6 night(s) running.",
+  "Survivor: WSPR 30m | q4 Inverse \u2212\u03b8 | flat (sturdy (Max couldn't break it)), held 1 night(s) running.",
+  "Survivor: WSPR 30m | q4 Inverse \u2212\u03b8 | curve (sturdy (Max couldn't break it)), held 1 night(s) running.",
+  "Survivor: FRED INDPRO | q4 Inverse \u2212\u03b8 | flat (sturdy (Max couldn't break it)), held 10 night(s) running.",
+  "Survivor: FRED INDPRO | q4 Inverse \u2212\u03b8 | curve (sturdy (Max couldn't break it)), held 49 night(s) running.",
+  "Survivor: WSPR 40m | q4 Inverse \u2212\u03b8 | flat (sturdy (Max couldn't break it)), held 1 night(s) running.",
+  "Survivor: WSPR 40m | q4 Inverse \u2212\u03b8 | curve (sturdy (Max couldn't break it)), held 1 night(s) running.",
+  "Luck pile: WSPR 10m | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on power outage, one bad shot).",
+  "Luck pile: WSPR 10m | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on one bad shot).",
+  "Luck pile: WB growth Mexico | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on one bad shot, short day).",
+  "Luck pile: WB growth Mexico | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on one bad shot, short day).",
   "Luck pile: FRED PAYEMS | q3 Superposed |\u03b8| | flat: luck pile (broke on short day).",
-  "Luck pile: FRED PAYEMS | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on power outage).",
   "Luck pile: FRED PAYEMS | q2 Quarter turn | curve: luck pile (broke on power outage, short day).",
   "Luck pile: FRED PAYEMS | q3 Superposed |\u03b8| | curve: luck pile (broke on short day).",
-  "Luck pile: WB growth Indonesia | q3 Superposed |\u03b8| | flat: luck pile (broke on short day).",
+  "Luck pile: FRED PAYEMS | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on power outage).",
+  "Luck pile: WB growth Indonesia | q3 Superposed |\u03b8| | flat: luck pile (broke on power outage, static, short day).",
   "Luck pile: WB growth Indonesia | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on one bad shot).",
-  "Luck pile: WB growth Indonesia | q3 Superposed |\u03b8| | curve: luck pile (broke on static, short day).",
+  "Luck pile: WB growth Indonesia | q3 Superposed |\u03b8| | curve: luck pile (broke on short day).",
   "Luck pile: WB growth Indonesia | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on one bad shot).",
-  "Luck pile: FRED VIXCLS | q3 Superposed |\u03b8| | flat: luck pile (broke on static).",
   "Luck pile: FRED VIXCLS | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on power outage).",
-  "Luck pile: FRED VIXCLS | q3 Superposed |\u03b8| | curve: luck pile (broke on static).",
   "Luck pile: FRED UNRATE | q3 Superposed |\u03b8| | flat: luck pile (broke on short day).",
   "Luck pile: FRED UNRATE | q4 Inverse \u2212\u03b8 | flat: frame trip (fake arm passed).",
-  "Luck pile: FRED UNRATE | q2 Quarter turn | curve: luck pile (broke on short day).",
+  "Luck pile: FRED UNRATE | q2 Quarter turn | curve: luck pile (broke on power outage, short day).",
   "Luck pile: FRED UNRATE | q3 Superposed |\u03b8| | curve: luck pile (broke on short day).",
-  "Luck pile: FRED UNRATE | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on short day).",
-  "Luck pile: WB growth United States | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on static, one bad shot, short day).",
+  "Luck pile: FRED UNRATE | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on power outage, short day).",
+  "Luck pile: WB growth United States | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on power outage, one bad shot, short day).",
   "Luck pile: WSPR 15m | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on one bad shot).",
+  "Luck pile: WSPR 15m | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on one bad shot).",
+  "Luck pile: WSPR 80m | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on one bad shot).",
+  "Luck pile: WSPR 80m | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on one bad shot).",
   "Luck pile: WB growth United Kingdom | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on one bad shot, short day).",
-  "Luck pile: WB growth United Kingdom | q3 Superposed |\u03b8| | curve: luck pile (broke on one bad shot, short day, eq nudge).",
   "Luck pile: WB growth United Kingdom | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on one bad shot, short day).",
   "Luck pile: FRED INDPRO | q3 Superposed |\u03b8| | flat: luck pile (broke on static, one bad shot, short day).",
-  "Luck pile: FRED INDPRO | q3 Superposed |\u03b8| | curve: luck pile (broke on static, short day).",
-  "Luck pile: WSPR 17m | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on one bad shot).",
-  "Luck pile: WSPR 17m | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on one bad shot).",
+  "Luck pile: FRED INDPRO | q2 Quarter turn | curve: luck pile (broke on one bad shot, short day).",
+  "Luck pile: FRED INDPRO | q3 Superposed |\u03b8| | curve: luck pile (broke on static, one bad shot, short day).",
+  "Luck pile: WSPR 17m | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on static).",
+  "Luck pile: FRED T10Y2Y | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on static).",
   "Luck pile: FRED T10Y2Y | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on static).",
   "Luck pile: WSPR 20m | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on one bad shot).",
-  "Luck pile: WSPR 20m | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on one bad shot, eq nudge).",
-  "Luck pile: WB growth India | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on static, one bad shot, short day).",
-  "Luck pile: WB growth Korea, Rep. | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on power outage, one bad shot, short day).",
+  "Luck pile: WSPR 20m | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on one bad shot).",
+  "Luck pile: WB growth Korea, Rep. | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on static, one bad shot, short day).",
   "Luck pile: WB growth Korea, Rep. | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on one bad shot, short day).",
   "Luck pile: FRED DCOILWTICO | q2 Quarter turn | flat: luck pile (broke on power outage, short day).",
   "Luck pile: FRED DCOILWTICO | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on one bad shot, short day).",
@@ -59,25 +64,24 @@
   "Luck pile: FRED DCOILWTICO | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on one bad shot, short day).",
   "Luck pile: WB growth Canada | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on one bad shot, short day).",
   "Luck pile: WB growth Canada | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on power outage, one bad shot, short day).",
-  "Luck pile: WB growth Germany | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on one bad shot).",
+  "Luck pile: WB growth Germany | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on power outage, one bad shot).",
   "Luck pile: WB growth Germany | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on one bad shot).",
-  "Luck pile: WB growth France | q3 Superposed |\u03b8| | flat: luck pile (broke on one bad shot, short day).",
+  "Luck pile: WB growth France | q3 Superposed |\u03b8| | flat: luck pile (broke on power outage, one bad shot, short day).",
   "Luck pile: WB growth France | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on one bad shot, short day).",
-  "Luck pile: WB growth France | q3 Superposed |\u03b8| | curve: luck pile (broke on one bad shot, short day).",
+  "Luck pile: WB growth France | q3 Superposed |\u03b8| | curve: luck pile (broke on static, one bad shot, short day).",
   "Luck pile: WB growth France | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on short day).",
-  "Dropped: FRED VIXCLS | q3 Superposed |\u03b8| | curve stopped surviving after 15 night(s).",
-  "Dropped: FRED PAYEMS | q4 Inverse \u2212\u03b8 | flat stopped surviving after 9 night(s).",
-  "Dropped: FRED VIXCLS | q4 Inverse \u2212\u03b8 | flat stopped surviving after 5 night(s).",
-  "Dropped: FRED VIXCLS | q3 Superposed |\u03b8| | flat stopped surviving after 1 night(s)."
+  "Dropped: FRED PAYEMS | q4 Inverse \u2212\u03b8 | curve stopped surviving after 23 night(s).",
+  "Dropped: FRED T10Y2Y | q4 Inverse \u2212\u03b8 | flat stopped surviving after 4 night(s).",
+  "Dropped: WSPR 15m | q4 Inverse \u2212\u03b8 | curve stopped surviving after 2 night(s)."
  ],
  "fresh_rows": {
   "FRED UNRATE": 0,
-  "FRED INDPRO": 0,
+  "FRED INDPRO": 1,
   "FRED CPIAUCSL": 0,
   "FRED PAYEMS": 0,
   "FRED HOUST": 0,
-  "FRED DGS10": 1,
-  "FRED T10Y2Y": 1,
+  "FRED DGS10": 0,
+  "FRED T10Y2Y": 0,
   "FRED DCOILWTICO": 0,
   "FRED VIXCLS": 1,
   "WB growth Australia": 0,
@@ -111,6 +115,22 @@
    "dataset": "D06",
    "name": "FRED PAYEMS",
    "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "flat",
+   "percentile": 0.0,
+   "standing": "sturdy (Max couldn't break it)"
+  },
+  {
+   "dataset": "D09",
+   "name": "FRED VIXCLS",
+   "lens": "q3 Superposed |\u03b8|",
+   "eq": "flat",
+   "percentile": 0.0,
+   "standing": "sturdy (Max couldn't break it)"
+  },
+  {
+   "dataset": "D09",
+   "name": "FRED VIXCLS",
+   "lens": "q3 Superposed |\u03b8|",
    "eq": "curve",
    "percentile": 0.0,
    "standing": "sturdy (Max couldn't break it)"
@@ -124,11 +144,19 @@
    "standing": "sturdy (Max couldn't break it)"
   },
   {
-   "dataset": "D15",
-   "name": "WSPR 15m",
+   "dataset": "D12",
+   "name": "WSPR 30m",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "flat",
+   "percentile": 100.0,
+   "standing": "sturdy (Max couldn't break it)"
+  },
+  {
+   "dataset": "D12",
+   "name": "WSPR 30m",
    "lens": "q4 Inverse \u2212\u03b8",
    "eq": "curve",
-   "percentile": 0.0,
+   "percentile": 100.0,
    "standing": "sturdy (Max couldn't break it)"
   },
   {
@@ -148,22 +176,46 @@
    "standing": "sturdy (Max couldn't break it)"
   },
   {
-   "dataset": "D24",
-   "name": "FRED T10Y2Y",
+   "dataset": "D21",
+   "name": "WSPR 40m",
    "lens": "q4 Inverse \u2212\u03b8",
    "eq": "flat",
+   "percentile": 100.0,
+   "standing": "sturdy (Max couldn't break it)"
+  },
+  {
+   "dataset": "D21",
+   "name": "WSPR 40m",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "curve",
    "percentile": 100.0,
    "standing": "sturdy (Max couldn't break it)"
   }
  ],
  "luck_pile": [
   {
+   "dataset": "D02",
+   "name": "WSPR 10m",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "flat",
+   "percentile": 99.6,
+   "why": "luck pile (broke on power outage, one bad shot)"
+  },
+  {
+   "dataset": "D02",
+   "name": "WSPR 10m",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "curve",
+   "percentile": 99.8,
+   "why": "luck pile (broke on one bad shot)"
+  },
+  {
    "dataset": "D03",
    "name": "WB growth Mexico",
    "lens": "q4 Inverse \u2212\u03b8",
    "eq": "flat",
    "percentile": 99.8,
-   "why": "luck pile (broke on power outage, static, one bad shot, short day)"
+   "why": "luck pile (broke on one bad shot, short day)"
   },
   {
    "dataset": "D03",
@@ -171,7 +223,7 @@
    "lens": "q4 Inverse \u2212\u03b8",
    "eq": "curve",
    "percentile": 99.6,
-   "why": "luck pile (broke on one bad shot, short day, eq nudge)"
+   "why": "luck pile (broke on one bad shot, short day)"
   },
   {
    "dataset": "D06",
@@ -180,14 +232,6 @@
    "eq": "flat",
    "percentile": 0.0,
    "why": "luck pile (broke on short day)"
-  },
-  {
-   "dataset": "D06",
-   "name": "FRED PAYEMS",
-   "lens": "q4 Inverse \u2212\u03b8",
-   "eq": "flat",
-   "percentile": 0.0,
-   "why": "luck pile (broke on power outage)"
   },
   {
    "dataset": "D06",
@@ -206,12 +250,20 @@
    "why": "luck pile (broke on short day)"
   },
   {
+   "dataset": "D06",
+   "name": "FRED PAYEMS",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "curve",
+   "percentile": 0.0,
+   "why": "luck pile (broke on power outage)"
+  },
+  {
    "dataset": "D07",
    "name": "WB growth Indonesia",
    "lens": "q3 Superposed |\u03b8|",
    "eq": "flat",
    "percentile": 0.0,
-   "why": "luck pile (broke on short day)"
+   "why": "luck pile (broke on power outage, static, short day)"
   },
   {
    "dataset": "D07",
@@ -227,7 +279,7 @@
    "lens": "q3 Superposed |\u03b8|",
    "eq": "curve",
    "percentile": 0.0,
-   "why": "luck pile (broke on static, short day)"
+   "why": "luck pile (broke on short day)"
   },
   {
    "dataset": "D07",
@@ -240,26 +292,10 @@
   {
    "dataset": "D09",
    "name": "FRED VIXCLS",
-   "lens": "q3 Superposed |\u03b8|",
-   "eq": "flat",
-   "percentile": 0.0,
-   "why": "luck pile (broke on static)"
-  },
-  {
-   "dataset": "D09",
-   "name": "FRED VIXCLS",
    "lens": "q4 Inverse \u2212\u03b8",
    "eq": "flat",
    "percentile": 100.0,
    "why": "luck pile (broke on power outage)"
-  },
-  {
-   "dataset": "D09",
-   "name": "FRED VIXCLS",
-   "lens": "q3 Superposed |\u03b8|",
-   "eq": "curve",
-   "percentile": 0.0,
-   "why": "luck pile (broke on static)"
   },
   {
    "dataset": "D13",
@@ -283,7 +319,7 @@
    "lens": "q2 Quarter turn",
    "eq": "curve",
    "percentile": 0.0,
-   "why": "luck pile (broke on short day)"
+   "why": "luck pile (broke on power outage, short day)"
   },
   {
    "dataset": "D13",
@@ -299,7 +335,7 @@
    "lens": "q4 Inverse \u2212\u03b8",
    "eq": "curve",
    "percentile": 100.0,
-   "why": "luck pile (broke on short day)"
+   "why": "luck pile (broke on power outage, short day)"
   },
   {
    "dataset": "D14",
@@ -307,7 +343,7 @@
    "lens": "q4 Inverse \u2212\u03b8",
    "eq": "flat",
    "percentile": 99.4,
-   "why": "luck pile (broke on static, one bad shot, short day)"
+   "why": "luck pile (broke on power outage, one bad shot, short day)"
   },
   {
    "dataset": "D15",
@@ -318,20 +354,36 @@
    "why": "luck pile (broke on one bad shot)"
   },
   {
+   "dataset": "D15",
+   "name": "WSPR 15m",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "curve",
+   "percentile": 0.0,
+   "why": "luck pile (broke on one bad shot)"
+  },
+  {
+   "dataset": "D16",
+   "name": "WSPR 80m",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "flat",
+   "percentile": 100.0,
+   "why": "luck pile (broke on one bad shot)"
+  },
+  {
+   "dataset": "D16",
+   "name": "WSPR 80m",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "curve",
+   "percentile": 100.0,
+   "why": "luck pile (broke on one bad shot)"
+  },
+  {
    "dataset": "D17",
    "name": "WB growth United Kingdom",
    "lens": "q4 Inverse \u2212\u03b8",
    "eq": "flat",
    "percentile": 100.0,
    "why": "luck pile (broke on one bad shot, short day)"
-  },
-  {
-   "dataset": "D17",
-   "name": "WB growth United Kingdom",
-   "lens": "q3 Superposed |\u03b8|",
-   "eq": "curve",
-   "percentile": 0.6,
-   "why": "luck pile (broke on one bad shot, short day, eq nudge)"
   },
   {
    "dataset": "D17",
@@ -352,26 +404,34 @@
   {
    "dataset": "D19",
    "name": "FRED INDPRO",
+   "lens": "q2 Quarter turn",
+   "eq": "curve",
+   "percentile": 0.2,
+   "why": "luck pile (broke on one bad shot, short day)"
+  },
+  {
+   "dataset": "D19",
+   "name": "FRED INDPRO",
    "lens": "q3 Superposed |\u03b8|",
    "eq": "curve",
-   "percentile": 0.0,
-   "why": "luck pile (broke on static, short day)"
-  },
-  {
-   "dataset": "D23",
-   "name": "WSPR 17m",
-   "lens": "q4 Inverse \u2212\u03b8",
-   "eq": "flat",
-   "percentile": 0.0,
-   "why": "luck pile (broke on one bad shot)"
+   "percentile": 0.2,
+   "why": "luck pile (broke on static, one bad shot, short day)"
   },
   {
    "dataset": "D23",
    "name": "WSPR 17m",
    "lens": "q4 Inverse \u2212\u03b8",
    "eq": "curve",
-   "percentile": 0.0,
-   "why": "luck pile (broke on one bad shot)"
+   "percentile": 0.2,
+   "why": "luck pile (broke on static)"
+  },
+  {
+   "dataset": "D24",
+   "name": "FRED T10Y2Y",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "flat",
+   "percentile": 100.0,
+   "why": "luck pile (broke on static)"
   },
   {
    "dataset": "D24",
@@ -386,7 +446,7 @@
    "name": "WSPR 20m",
    "lens": "q4 Inverse \u2212\u03b8",
    "eq": "flat",
-   "percentile": 0.0,
+   "percentile": 100.0,
    "why": "luck pile (broke on one bad shot)"
   },
   {
@@ -394,24 +454,16 @@
    "name": "WSPR 20m",
    "lens": "q4 Inverse \u2212\u03b8",
    "eq": "curve",
-   "percentile": 0.0,
-   "why": "luck pile (broke on one bad shot, eq nudge)"
-  },
-  {
-   "dataset": "D27",
-   "name": "WB growth India",
-   "lens": "q4 Inverse \u2212\u03b8",
-   "eq": "curve",
-   "percentile": 99.4,
-   "why": "luck pile (broke on static, one bad shot, short day)"
+   "percentile": 100.0,
+   "why": "luck pile (broke on one bad shot)"
   },
   {
    "dataset": "D29",
    "name": "WB growth Korea, Rep.",
    "lens": "q4 Inverse \u2212\u03b8",
    "eq": "flat",
-   "percentile": 99.6,
-   "why": "luck pile (broke on power outage, one bad shot, short day)"
+   "percentile": 100.0,
+   "why": "luck pile (broke on static, one bad shot, short day)"
   },
   {
    "dataset": "D29",
@@ -442,7 +494,7 @@
    "name": "FRED DCOILWTICO",
    "lens": "q2 Quarter turn",
    "eq": "curve",
-   "percentile": 0.4,
+   "percentile": 0.2,
    "why": "luck pile (broke on static, short day, eq nudge)"
   },
   {
@@ -474,15 +526,15 @@
    "name": "WB growth Germany",
    "lens": "q4 Inverse \u2212\u03b8",
    "eq": "flat",
-   "percentile": 100.0,
-   "why": "luck pile (broke on one bad shot)"
+   "percentile": 99.8,
+   "why": "luck pile (broke on power outage, one bad shot)"
   },
   {
    "dataset": "D33",
    "name": "WB growth Germany",
    "lens": "q4 Inverse \u2212\u03b8",
    "eq": "curve",
-   "percentile": 100.0,
+   "percentile": 99.8,
    "why": "luck pile (broke on one bad shot)"
   },
   {
@@ -491,7 +543,7 @@
    "lens": "q3 Superposed |\u03b8|",
    "eq": "flat",
    "percentile": 0.6,
-   "why": "luck pile (broke on one bad shot, short day)"
+   "why": "luck pile (broke on power outage, one bad shot, short day)"
   },
   {
    "dataset": "D34",
@@ -506,8 +558,8 @@
    "name": "WB growth France",
    "lens": "q3 Superposed |\u03b8|",
    "eq": "curve",
-   "percentile": 0.0,
-   "why": "luck pile (broke on one bad shot, short day)"
+   "percentile": 0.2,
+   "why": "luck pile (broke on static, one bad shot, short day)"
   },
   {
    "dataset": "D34",
@@ -526,7 +578,7 @@
   },
   "D02": {
    "name": "WSPR 10m",
-   "passes": 0,
+   "passes": 2,
    "passes_after_correction": 0
   },
   "D03": {
@@ -576,8 +628,8 @@
   },
   "D12": {
    "name": "WSPR 30m",
-   "passes": 0,
-   "passes_after_correction": 0
+   "passes": 2,
+   "passes_after_correction": 2
   },
   "D13": {
    "name": "FRED UNRATE",
@@ -596,12 +648,12 @@
   },
   "D16": {
    "name": "WSPR 80m",
-   "passes": 0,
-   "passes_after_correction": 0
+   "passes": 2,
+   "passes_after_correction": 2
   },
   "D17": {
    "name": "WB growth United Kingdom",
-   "passes": 3,
+   "passes": 2,
    "passes_after_correction": 2
   },
   "D18": {
@@ -611,8 +663,8 @@
   },
   "D19": {
    "name": "FRED INDPRO",
-   "passes": 4,
-   "passes_after_correction": 3
+   "passes": 5,
+   "passes_after_correction": 2
   },
   "D20": {
    "name": "WB growth Brazil",
@@ -621,8 +673,8 @@
   },
   "D21": {
    "name": "WSPR 40m",
-   "passes": 0,
-   "passes_after_correction": 0
+   "passes": 2,
+   "passes_after_correction": 2
   },
   "D22": {
    "name": "FRED HOUST",
@@ -631,8 +683,8 @@
   },
   "D23": {
    "name": "WSPR 17m",
-   "passes": 2,
-   "passes_after_correction": 2
+   "passes": 1,
+   "passes_after_correction": 0
   },
   "D24": {
    "name": "FRED T10Y2Y",
@@ -651,7 +703,7 @@
   },
   "D27": {
    "name": "WB growth India",
-   "passes": 1,
+   "passes": 0,
    "passes_after_correction": 0
   },
   "D28": {
@@ -662,7 +714,7 @@
   "D29": {
    "name": "WB growth Korea, Rep.",
    "passes": 2,
-   "passes_after_correction": 1
+   "passes_after_correction": 2
   },
   "D30": {
    "name": "WB growth China",
@@ -682,116 +734,115 @@
   "D33": {
    "name": "WB growth Germany",
    "passes": 2,
-   "passes_after_correction": 2
+   "passes_after_correction": 0
   },
   "D34": {
    "name": "WB growth France",
    "passes": 4,
-   "passes_after_correction": 3
+   "passes_after_correction": 2
   }
  },
  "max_notes": [
   {
+   "step": 204,
+   "kind": "static",
+   "line": "Good thing nobody's running a blender next to the antenna.",
+   "note": "D26 / q4 Inverse \u2212\u03b8 / flat: still passes after static (percentile 100.0).",
+   "survived": true
+  },
+  {
+   "step": 204,
+   "kind": "one bad shot",
+   "line": "Glad we never take a bad shot. That'd be crazy.",
+   "note": "D26 / q4 Inverse \u2212\u03b8 / flat: BROKE after one bad shot (percentile 72.5).",
+   "survived": false
+  },
+  {
+   "step": 204,
+   "kind": "short day",
+   "line": "We'll definitely have time to finish the whole run.",
+   "note": "D26 / q4 Inverse \u2212\u03b8 / flat: still passes after short day (percentile 100.0).",
+   "survived": true
+  },
+  {
+   "step": 206,
+   "kind": "frame trip",
+   "line": "Huh. The fake one passed too. That's fine. That's totally fine.",
+   "note": "D26 / q2 Quarter turn / curve: the fake arm passed too, so this tunnel's frame is suspect; a pass here doesn't count."
+  },
+  {
+   "step": 208,
+   "kind": "power outage",
+   "line": "HEY, it's not like the power's gonna go out or anything.",
+   "note": "D26 / q4 Inverse \u2212\u03b8 / curve: still passes after power outage (percentile 100.0).",
+   "survived": true
+  },
+  {
    "step": 208,
    "kind": "static",
    "line": "Good thing nobody's running a blender next to the antenna.",
-   "note": "D26 / q4 Inverse \u2212\u03b8 / curve: still passes after static (percentile 0.0).",
+   "note": "D26 / q4 Inverse \u2212\u03b8 / curve: still passes after static (percentile 100.0).",
    "survived": true
   },
   {
    "step": 208,
    "kind": "one bad shot",
    "line": "Glad we never take a bad shot. That'd be crazy.",
-   "note": "D26 / q4 Inverse \u2212\u03b8 / curve: BROKE after one bad shot (percentile 28.5).",
+   "note": "D26 / q4 Inverse \u2212\u03b8 / curve: BROKE after one bad shot (percentile 76.0).",
    "survived": false
   },
   {
    "step": 208,
    "kind": "short day",
    "line": "We'll definitely have time to finish the whole run.",
-   "note": "D26 / q4 Inverse \u2212\u03b8 / curve: still passes after short day (percentile 0.5).",
+   "note": "D26 / q4 Inverse \u2212\u03b8 / curve: still passes after short day (percentile 100.0).",
    "survived": true
   },
   {
    "step": 208,
    "kind": "eq nudge",
    "line": "Nobody's gonna bump the knobs. Nobody ever bumps the knobs.",
-   "note": "D26 / q4 Inverse \u2212\u03b8 / curve: BROKE after eq nudge (percentile 1.0).",
-   "survived": false
+   "note": "D26 / q4 Inverse \u2212\u03b8 / curve: still passes after eq nudge (percentile 100.0).",
+   "survived": true
   },
   {
    "step": 212,
    "kind": "near miss",
    "line": "So close. Not like that's how every luck-pile story starts.",
-   "note": "D27 / q4 Inverse \u2212\u03b8 / flat sat at the 99.4th percentile, just under the bar. Watching it, not counting it."
+   "note": "D27 / q4 Inverse \u2212\u03b8 / flat sat at the 98.8th percentile, just under the bar. Watching it, not counting it."
   },
   {
    "step": 216,
-   "kind": "power outage",
-   "line": "HEY, it's not like the power's gonna go out or anything.",
-   "note": "D27 / q4 Inverse \u2212\u03b8 / curve: still passes after power outage (percentile 100.0).",
-   "survived": true
-  },
-  {
-   "step": 216,
-   "kind": "static",
-   "line": "Good thing nobody's running a blender next to the antenna.",
-   "note": "D27 / q4 Inverse \u2212\u03b8 / curve: BROKE after static (percentile 98.5).",
-   "survived": false
-  },
-  {
-   "step": 216,
-   "kind": "one bad shot",
-   "line": "Glad we never take a bad shot. That'd be crazy.",
-   "note": "D27 / q4 Inverse \u2212\u03b8 / curve: BROKE after one bad shot (percentile 64.0).",
-   "survived": false
-  },
-  {
-   "step": 216,
-   "kind": "short day",
-   "line": "We'll definitely have time to finish the whole run.",
-   "note": "D27 / q4 Inverse \u2212\u03b8 / curve: BROKE after short day (percentile 72.5).",
-   "survived": false
-  },
-  {
-   "step": 216,
-   "kind": "eq nudge",
-   "line": "Nobody's gonna bump the knobs. Nobody ever bumps the knobs.",
-   "note": "D27 / q4 Inverse \u2212\u03b8 / curve: still passes after eq nudge (percentile 100.0).",
-   "survived": true
-  },
-  {
-   "step": 216,
-   "kind": "flip",
-   "line": "Funny how the EQ moved that one. Wonder which band it was hiding in.",
-   "note": "D27 / q4 Inverse \u2212\u03b8: failed flat, passed with the EQ curve. The pattern lives in (or is hidden by) the bands you moved."
+   "kind": "near miss",
+   "line": "So close. Not like that's how every luck-pile story starts.",
+   "note": "D27 / q4 Inverse \u2212\u03b8 / curve sat at the 99.2th percentile, just under the bar. Watching it, not counting it."
   },
   {
    "step": 228,
    "kind": "power outage",
    "line": "HEY, it's not like the power's gonna go out or anything.",
-   "note": "D29 / q4 Inverse \u2212\u03b8 / flat: BROKE after power outage (percentile 99.0).",
-   "survived": false
+   "note": "D29 / q4 Inverse \u2212\u03b8 / flat: still passes after power outage (percentile 100.0).",
+   "survived": true
   },
   {
    "step": 228,
    "kind": "static",
    "line": "Good thing nobody's running a blender next to the antenna.",
-   "note": "D29 / q4 Inverse \u2212\u03b8 / flat: still passes after static (percentile 99.5).",
-   "survived": true
+   "note": "D29 / q4 Inverse \u2212\u03b8 / flat: BROKE after static (percentile 99.0).",
+   "survived": false
   },
   {
    "step": 228,
    "kind": "one bad shot",
    "line": "Glad we never take a bad shot. That'd be crazy.",
-   "note": "D29 / q4 Inverse \u2212\u03b8 / flat: BROKE after one bad shot (percentile 39.5).",
+   "note": "D29 / q4 Inverse \u2212\u03b8 / flat: BROKE after one bad shot (percentile 42.5).",
    "survived": false
   },
   {
    "step": 228,
    "kind": "short day",
    "line": "We'll definitely have time to finish the whole run.",
-   "note": "D29 / q4 Inverse \u2212\u03b8 / flat: BROKE after short day (percentile 98.5).",
+   "note": "D29 / q4 Inverse \u2212\u03b8 / flat: BROKE after short day (percentile 96.0).",
    "survived": false
   },
   {
@@ -812,7 +863,7 @@
    "step": 232,
    "kind": "one bad shot",
    "line": "Glad we never take a bad shot. That'd be crazy.",
-   "note": "D29 / q4 Inverse \u2212\u03b8 / curve: BROKE after one bad shot (percentile 48.5).",
+   "note": "D29 / q4 Inverse \u2212\u03b8 / curve: BROKE after one bad shot (percentile 42.0).",
    "survived": false
   },
   {
@@ -830,10 +881,10 @@
    "survived": true
   },
   {
-   "step": 236,
-   "kind": "frame trip",
-   "line": "Huh. The fake one passed too. That's fine. That's totally fine.",
-   "note": "D30 / q4 Inverse \u2212\u03b8 / flat: the fake arm passed too, so this tunnel's frame is suspect; a pass here doesn't count."
+   "step": 235,
+   "kind": "near miss",
+   "line": "So close. Not like that's how every luck-pile story starts.",
+   "note": "D30 / q3 Superposed |\u03b8| / flat sat at the 0.8th percentile, just under the bar. Watching it, not counting it."
   },
   {
    "step": 239,
@@ -845,14 +896,14 @@
    "step": 242,
    "kind": "power outage",
    "line": "HEY, it's not like the power's gonna go out or anything.",
-   "note": "D31 / q2 Quarter turn / flat: BROKE after power outage (percentile 9.5).",
+   "note": "D31 / q2 Quarter turn / flat: BROKE after power outage (percentile 2.5).",
    "survived": false
   },
   {
    "step": 242,
    "kind": "static",
    "line": "Good thing nobody's running a blender next to the antenna.",
-   "note": "D31 / q2 Quarter turn / flat: still passes after static (percentile 0.5).",
+   "note": "D31 / q2 Quarter turn / flat: still passes after static (percentile 0.0).",
    "survived": true
   },
   {
@@ -866,7 +917,7 @@
    "step": 242,
    "kind": "short day",
    "line": "We'll definitely have time to finish the whole run.",
-   "note": "D31 / q2 Quarter turn / flat: BROKE after short day (percentile 79.5).",
+   "note": "D31 / q2 Quarter turn / flat: BROKE after short day (percentile 76.5).",
    "survived": false
   },
   {
@@ -893,14 +944,14 @@
    "step": 244,
    "kind": "one bad shot",
    "line": "Glad we never take a bad shot. That'd be crazy.",
-   "note": "D31 / q4 Inverse \u2212\u03b8 / flat: BROKE after one bad shot (percentile 6.5).",
+   "note": "D31 / q4 Inverse \u2212\u03b8 / flat: BROKE after one bad shot (percentile 10.5).",
    "survived": false
   },
   {
    "step": 244,
    "kind": "short day",
    "line": "We'll definitely have time to finish the whole run.",
-   "note": "D31 / q4 Inverse \u2212\u03b8 / flat: BROKE after short day (percentile 64.5).",
+   "note": "D31 / q4 Inverse \u2212\u03b8 / flat: BROKE after short day (percentile 67.5).",
    "survived": false
   },
   {
@@ -914,21 +965,21 @@
    "step": 246,
    "kind": "static",
    "line": "Good thing nobody's running a blender next to the antenna.",
-   "note": "D31 / q2 Quarter turn / curve: BROKE after static (percentile 8.0).",
+   "note": "D31 / q2 Quarter turn / curve: BROKE after static (percentile 7.0).",
    "survived": false
   },
   {
    "step": 246,
    "kind": "one bad shot",
    "line": "Glad we never take a bad shot. That'd be crazy.",
-   "note": "D31 / q2 Quarter turn / curve: still passes after one bad shot (percentile 0.0).",
+   "note": "D31 / q2 Quarter turn / curve: still passes after one bad shot (percentile 0.5).",
    "survived": true
   },
   {
    "step": 246,
    "kind": "short day",
    "line": "We'll definitely have time to finish the whole run.",
-   "note": "D31 / q2 Quarter turn / curve: BROKE after short day (percentile 82.5).",
+   "note": "D31 / q2 Quarter turn / curve: BROKE after short day (percentile 82.0).",
    "survived": false
   },
   {
@@ -955,21 +1006,21 @@
    "step": 248,
    "kind": "static",
    "line": "Good thing nobody's running a blender next to the antenna.",
-   "note": "D31 / q4 Inverse \u2212\u03b8 / curve: still passes after static (percentile 0.5).",
+   "note": "D31 / q4 Inverse \u2212\u03b8 / curve: still passes after static (percentile 0.0).",
    "survived": true
   },
   {
    "step": 248,
    "kind": "one bad shot",
    "line": "Glad we never take a bad shot. That'd be crazy.",
-   "note": "D31 / q4 Inverse \u2212\u03b8 / curve: BROKE after one bad shot (percentile 9.0).",
+   "note": "D31 / q4 Inverse \u2212\u03b8 / curve: BROKE after one bad shot (percentile 8.0).",
    "survived": false
   },
   {
    "step": 248,
    "kind": "short day",
    "line": "We'll definitely have time to finish the whole run.",
-   "note": "D31 / q4 Inverse \u2212\u03b8 / curve: BROKE after short day (percentile 88.0).",
+   "note": "D31 / q4 Inverse \u2212\u03b8 / curve: BROKE after short day (percentile 89.0).",
    "survived": false
   },
   {
@@ -980,24 +1031,30 @@
    "survived": true
   },
   {
+   "step": 249,
+   "kind": "frame trip",
+   "line": "Huh. The fake one passed too. That's fine. That's totally fine.",
+   "note": "D32 / q1 Regular / flat: the fake arm passed too, so this tunnel's frame is suspect; a pass here doesn't count."
+  },
+  {
    "step": 252,
    "kind": "power outage",
    "line": "HEY, it's not like the power's gonna go out or anything.",
-   "note": "D32 / q4 Inverse \u2212\u03b8 / flat: still passes after power outage (percentile 100.0).",
+   "note": "D32 / q4 Inverse \u2212\u03b8 / flat: still passes after power outage (percentile 99.5).",
    "survived": true
   },
   {
    "step": 252,
    "kind": "static",
    "line": "Good thing nobody's running a blender next to the antenna.",
-   "note": "D32 / q4 Inverse \u2212\u03b8 / flat: still passes after static (percentile 99.5).",
+   "note": "D32 / q4 Inverse \u2212\u03b8 / flat: still passes after static (percentile 100.0).",
    "survived": true
   },
   {
    "step": 252,
    "kind": "one bad shot",
    "line": "Glad we never take a bad shot. That'd be crazy.",
-   "note": "D32 / q4 Inverse \u2212\u03b8 / flat: BROKE after one bad shot (percentile 52.0).",
+   "note": "D32 / q4 Inverse \u2212\u03b8 / flat: BROKE after one bad shot (percentile 53.5).",
    "survived": false
   },
   {
@@ -1011,28 +1068,28 @@
    "step": 256,
    "kind": "power outage",
    "line": "HEY, it's not like the power's gonna go out or anything.",
-   "note": "D32 / q4 Inverse \u2212\u03b8 / curve: BROKE after power outage (percentile 93.5).",
+   "note": "D32 / q4 Inverse \u2212\u03b8 / curve: BROKE after power outage (percentile 99.0).",
    "survived": false
   },
   {
    "step": 256,
    "kind": "static",
    "line": "Good thing nobody's running a blender next to the antenna.",
-   "note": "D32 / q4 Inverse \u2212\u03b8 / curve: still passes after static (percentile 99.5).",
+   "note": "D32 / q4 Inverse \u2212\u03b8 / curve: still passes after static (percentile 100.0).",
    "survived": true
   },
   {
    "step": 256,
    "kind": "one bad shot",
    "line": "Glad we never take a bad shot. That'd be crazy.",
-   "note": "D32 / q4 Inverse \u2212\u03b8 / curve: BROKE after one bad shot (percentile 57.0).",
+   "note": "D32 / q4 Inverse \u2212\u03b8 / curve: BROKE after one bad shot (percentile 62.0).",
    "survived": false
   },
   {
    "step": 256,
    "kind": "short day",
    "line": "We'll definitely have time to finish the whole run.",
-   "note": "D32 / q4 Inverse \u2212\u03b8 / curve: BROKE after short day (percentile 76.0).",
+   "note": "D32 / q4 Inverse \u2212\u03b8 / curve: BROKE after short day (percentile 68.5).",
    "survived": false
   },
   {
@@ -1043,17 +1100,17 @@
    "survived": true
   },
   {
-   "step": 258,
+   "step": 257,
    "kind": "frame trip",
    "line": "Huh. The fake one passed too. That's fine. That's totally fine.",
-   "note": "D33 / q2 Quarter turn / flat: the fake arm passed too, so this tunnel's frame is suspect; a pass here doesn't count."
+   "note": "D33 / q1 Regular / flat: the fake arm passed too, so this tunnel's frame is suspect; a pass here doesn't count."
   },
   {
    "step": 260,
    "kind": "power outage",
    "line": "HEY, it's not like the power's gonna go out or anything.",
-   "note": "D33 / q4 Inverse \u2212\u03b8 / flat: still passes after power outage (percentile 100.0).",
-   "survived": true
+   "note": "D33 / q4 Inverse \u2212\u03b8 / flat: BROKE after power outage (percentile 98.0).",
+   "survived": false
   },
   {
    "step": 260,
@@ -1066,7 +1123,7 @@
    "step": 260,
    "kind": "one bad shot",
    "line": "Glad we never take a bad shot. That'd be crazy.",
-   "note": "D33 / q4 Inverse \u2212\u03b8 / flat: BROKE after one bad shot (percentile 97.5).",
+   "note": "D33 / q4 Inverse \u2212\u03b8 / flat: BROKE after one bad shot (percentile 94.5).",
    "survived": false
   },
   {
@@ -1075,12 +1132,6 @@
    "line": "We'll definitely have time to finish the whole run.",
    "note": "D33 / q4 Inverse \u2212\u03b8 / flat: still passes after short day (percentile 100.0).",
    "survived": true
-  },
-  {
-   "step": 263,
-   "kind": "near miss",
-   "line": "So close. Not like that's how every luck-pile story starts.",
-   "note": "D33 / q3 Superposed |\u03b8| / curve sat at the 1.2th percentile, just under the bar. Watching it, not counting it."
   },
   {
    "step": 264,
@@ -1100,14 +1151,14 @@
    "step": 264,
    "kind": "one bad shot",
    "line": "Glad we never take a bad shot. That'd be crazy.",
-   "note": "D33 / q4 Inverse \u2212\u03b8 / curve: BROKE after one bad shot (percentile 96.5).",
+   "note": "D33 / q4 Inverse \u2212\u03b8 / curve: BROKE after one bad shot (percentile 97.0).",
    "survived": false
   },
   {
    "step": 264,
    "kind": "short day",
    "line": "We'll definitely have time to finish the whole run.",
-   "note": "D33 / q4 Inverse \u2212\u03b8 / curve: still passes after short day (percentile 100.0).",
+   "note": "D33 / q4 Inverse \u2212\u03b8 / curve: still passes after short day (percentile 99.5).",
    "survived": true
   },
   {
@@ -1121,8 +1172,8 @@
    "step": 267,
    "kind": "power outage",
    "line": "HEY, it's not like the power's gonna go out or anything.",
-   "note": "D34 / q3 Superposed |\u03b8| / flat: still passes after power outage (percentile 0.5).",
-   "survived": true
+   "note": "D34 / q3 Superposed |\u03b8| / flat: BROKE after power outage (percentile 1.0).",
+   "survived": false
   },
   {
    "step": 267,
@@ -1135,14 +1186,14 @@
    "step": 267,
    "kind": "one bad shot",
    "line": "Glad we never take a bad shot. That'd be crazy.",
-   "note": "D34 / q3 Superposed |\u03b8| / flat: BROKE after one bad shot (percentile 6.5).",
+   "note": "D34 / q3 Superposed |\u03b8| / flat: BROKE after one bad shot (percentile 4.0).",
    "survived": false
   },
   {
    "step": 267,
    "kind": "short day",
    "line": "We'll definitely have time to finish the whole run.",
-   "note": "D34 / q3 Superposed |\u03b8| / flat: BROKE after short day (percentile 3.5).",
+   "note": "D34 / q3 Superposed |\u03b8| / flat: BROKE after short day (percentile 7.0).",
    "survived": false
   },
   {
@@ -1163,14 +1214,14 @@
    "step": 268,
    "kind": "one bad shot",
    "line": "Glad we never take a bad shot. That'd be crazy.",
-   "note": "D34 / q4 Inverse \u2212\u03b8 / flat: BROKE after one bad shot (percentile 2.5).",
+   "note": "D34 / q4 Inverse \u2212\u03b8 / flat: BROKE after one bad shot (percentile 2.0).",
    "survived": false
   },
   {
    "step": 268,
    "kind": "short day",
    "line": "We'll definitely have time to finish the whole run.",
-   "note": "D34 / q4 Inverse \u2212\u03b8 / flat: BROKE after short day (percentile 92.0).",
+   "note": "D34 / q4 Inverse \u2212\u03b8 / flat: BROKE after short day (percentile 92.5).",
    "survived": false
   },
   {
@@ -1184,21 +1235,21 @@
    "step": 271,
    "kind": "static",
    "line": "Good thing nobody's running a blender next to the antenna.",
-   "note": "D34 / q3 Superposed |\u03b8| / curve: still passes after static (percentile 0.0).",
-   "survived": true
+   "note": "D34 / q3 Superposed |\u03b8| / curve: BROKE after static (percentile 3.0).",
+   "survived": false
   },
   {
    "step": 271,
    "kind": "one bad shot",
    "line": "Glad we never take a bad shot. That'd be crazy.",
-   "note": "D34 / q3 Superposed |\u03b8| / curve: BROKE after one bad shot (percentile 7.5).",
+   "note": "D34 / q3 Superposed |\u03b8| / curve: BROKE after one bad shot (percentile 4.5).",
    "survived": false
   },
   {
    "step": 271,
    "kind": "short day",
    "line": "We'll definitely have time to finish the whole run.",
-   "note": "D34 / q3 Superposed |\u03b8| / curve: BROKE after short day (percentile 4.5).",
+   "note": "D34 / q3 Superposed |\u03b8| / curve: BROKE after short day (percentile 5.5).",
    "survived": false
   },
   {
@@ -1226,14 +1277,14 @@
    "step": 272,
    "kind": "one bad shot",
    "line": "Glad we never take a bad shot. That'd be crazy.",
-   "note": "D34 / q4 Inverse \u2212\u03b8 / curve: still passes after one bad shot (percentile 0.5).",
+   "note": "D34 / q4 Inverse \u2212\u03b8 / curve: still passes after one bad shot (percentile 0.0).",
    "survived": true
   },
   {
    "step": 272,
    "kind": "short day",
    "line": "We'll definitely have time to finish the whole run.",
-   "note": "D34 / q4 Inverse \u2212\u03b8 / curve: BROKE after short day (percentile 82.0).",
+   "note": "D34 / q4 Inverse \u2212\u03b8 / curve: BROKE after short day (percentile 91.0).",
    "survived": false
   },
   {
@@ -1311,9 +1362,9 @@
    "dataset": "D01",
    "eq": "flat",
    "lens": "q1 Regular",
-   "stat": 0.02619,
-   "bar": 0.07088100023460174,
-   "percentile": 25.8,
+   "stat": 0.0261,
+   "bar": 0.07101960801805393,
+   "percentile": 24.6,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -1328,7 +1379,7 @@
     0.6610169491525424,
     0.847457627118644
    ],
-   "percentile": 18.2,
+   "percentile": 18.6,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -1338,12 +1389,12 @@
    "dataset": "D01",
    "eq": "flat",
    "lens": "q3 Superposed |\u03b8|",
-   "stat": 1.00736,
+   "stat": 1.00479,
    "bar": [
-    0.9039486140928014,
-    1.3877515523342063
+    0.9055521376844187,
+    1.385509466300246
    ],
-   "percentile": 6.8,
+   "percentile": 6.6,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -1353,12 +1404,12 @@
    "dataset": "D01",
    "eq": "flat",
    "lens": "q4 Inverse \u2212\u03b8",
-   "stat": 0.30794,
+   "stat": 0.38137,
    "bar": [
-    -1.0079792486698955,
-    1.1872006768678316
+    -1.0047425063718103,
+    1.1854677371909195
    ],
-   "percentile": 77.0,
+   "percentile": 81.6,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -1368,9 +1419,9 @@
    "dataset": "D01",
    "eq": "curve",
    "lens": "q1 Regular",
-   "stat": 0.02177,
-   "bar": 0.06207943521206248,
-   "percentile": 19.6,
+   "stat": 0.02168,
+   "bar": 0.062493025551954115,
+   "percentile": 19.0,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -1382,10 +1433,10 @@
    "lens": "q2 Quarter turn",
    "stat": 0.74576,
    "bar": [
-    0.690635593220339,
+    0.6821610169491525,
     0.864406779661017
    ],
-   "percentile": 11.4,
+   "percentile": 11.6,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -1395,12 +1446,12 @@
    "dataset": "D01",
    "eq": "curve",
    "lens": "q3 Superposed |\u03b8|",
-   "stat": 1.08233,
+   "stat": 1.07506,
    "bar": [
-    0.9592124527040755,
-    1.4073803508623217
+    0.960477512305387,
+    1.4042652100131672
    ],
-   "percentile": 13.0,
+   "percentile": 12.0,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -1410,12 +1461,12 @@
    "dataset": "D01",
    "eq": "curve",
    "lens": "q4 Inverse \u2212\u03b8",
-   "stat": 0.40774,
+   "stat": 0.48271,
    "bar": [
-    -1.0367696777097761,
-    1.0239951612767333
+    -1.045875124703708,
+    1.029592617030442
    ],
-   "percentile": 84.2,
+   "percentile": 87.2,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -1425,9 +1476,9 @@
    "dataset": "D02",
    "eq": "flat",
    "lens": "q1 Regular",
-   "stat": 0.0429,
-   "bar": 0.10690603167428064,
-   "percentile": 47.0,
+   "stat": 0.04309,
+   "bar": 0.10752492778721306,
+   "percentile": 45.2,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -1437,12 +1488,12 @@
    "dataset": "D02",
    "eq": "flat",
    "lens": "q2 Quarter turn",
-   "stat": 0.70339,
+   "stat": 0.71186,
    "bar": [
-    0.5932203389830508,
-    0.788135593220339
+    0.5889406779661017,
+    0.7924152542372881
    ],
-   "percentile": 50.6,
+   "percentile": 58.8,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -1452,12 +1503,12 @@
    "dataset": "D02",
    "eq": "flat",
    "lens": "q3 Superposed |\u03b8|",
-   "stat": 0.79047,
+   "stat": 0.80497,
    "bar": [
-    0.6468683893256055,
-    1.2525071869924234
+    0.6538747364806912,
+    1.267161499592777
    ],
-   "percentile": 6.4,
+   "percentile": 7.4,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -1467,24 +1518,37 @@
    "dataset": "D02",
    "eq": "flat",
    "lens": "q4 Inverse \u2212\u03b8",
-   "stat": 0.26409,
+   "stat": 1.35415,
    "bar": [
-    -1.041809660219607,
-    1.1988705162266104
+    -1.052650679086649,
+    1.2008291445504897
    ],
-   "percentile": 75.8,
-   "passed": false,
+   "percentile": 99.6,
+   "passed": true,
    "fake_arm_passed": false,
-   "sided": "both"
+   "sided": "both",
+   "max": {
+    "jinxes": {
+     "power outage": false,
+     "static": true,
+     "one bad shot": false,
+     "short day": true
+    },
+    "broke": [
+     "power outage",
+     "one bad shot"
+    ],
+    "standing": "luck pile (broke on power outage, one bad shot)"
+   }
   },
   {
    "step": 13,
    "dataset": "D02",
    "eq": "curve",
    "lens": "q1 Regular",
-   "stat": 0.03467,
-   "bar": 0.08962574702380961,
-   "percentile": 43.8,
+   "stat": 0.03485,
+   "bar": 0.09027033430509972,
+   "percentile": 43.4,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -1496,12 +1560,12 @@
    "lens": "q2 Quarter turn",
    "stat": 0.71186,
    "bar": [
-    0.6143644067796611,
+    0.6186440677966102,
     0.8050847457627118
    ],
-   "percentile": 44.8,
+   "percentile": 46.6,
    "passed": false,
-   "fake_arm_passed": false,
+   "fake_arm_passed": true,
    "sided": "both"
   },
   {
@@ -1509,10 +1573,10 @@
    "dataset": "D02",
    "eq": "curve",
    "lens": "q3 Superposed |\u03b8|",
-   "stat": 0.83736,
+   "stat": 0.84289,
    "bar": [
-    0.7347842571978281,
-    1.3196217401753476
+    0.7428909814440018,
+    1.3250339903687645
    ],
    "percentile": 5.2,
    "passed": false,
@@ -1524,15 +1588,28 @@
    "dataset": "D02",
    "eq": "curve",
    "lens": "q4 Inverse \u2212\u03b8",
-   "stat": 0.21092,
+   "stat": 1.19779,
    "bar": [
-    -1.1903701907017512,
-    1.1527259792714064
+    -1.177741368087068,
+    1.1751413573741665
    ],
-   "percentile": 68.2,
-   "passed": false,
+   "percentile": 99.8,
+   "passed": true,
    "fake_arm_passed": false,
-   "sided": "both"
+   "sided": "both",
+   "max": {
+    "jinxes": {
+     "power outage": true,
+     "static": true,
+     "one bad shot": false,
+     "short day": true,
+     "eq nudge": true
+    },
+    "broke": [
+     "one bad shot"
+    ],
+    "standing": "luck pile (broke on one bad shot)"
+   }
   },
   {
    "step": 17,
@@ -1592,18 +1669,16 @@
    "sided": "both",
    "max": {
     "jinxes": {
-     "power outage": false,
-     "static": false,
+     "power outage": true,
+     "static": true,
      "one bad shot": false,
      "short day": false
     },
     "broke": [
-     "power outage",
-     "static",
      "one bad shot",
      "short day"
     ],
-    "standing": "luck pile (broke on power outage, static, one bad shot, short day)"
+    "standing": "luck pile (broke on one bad shot, short day)"
    }
   },
   {
@@ -1668,14 +1743,13 @@
      "static": true,
      "one bad shot": false,
      "short day": false,
-     "eq nudge": false
+     "eq nudge": true
     },
     "broke": [
      "one bad shot",
-     "short day",
-     "eq nudge"
+     "short day"
     ],
-    "standing": "luck pile (broke on one bad shot, short day, eq nudge)"
+    "standing": "luck pile (broke on one bad shot, short day)"
    }
   },
   {
@@ -1798,8 +1872,8 @@
    "eq": "flat",
    "lens": "q1 Regular",
    "stat": 0.03616,
-   "bar": 0.09660680769881805,
-   "percentile": 39.0,
+   "bar": 0.09806647255818765,
+   "percentile": 36.2,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -1809,12 +1883,12 @@
    "dataset": "D05",
    "eq": "flat",
    "lens": "q2 Quarter turn",
-   "stat": 0.68644,
+   "stat": 0.69492,
    "bar": [
     0.5804661016949153,
     0.7711864406779662
    ],
-   "percentile": 48.2,
+   "percentile": 58.2,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -1824,12 +1898,12 @@
    "dataset": "D05",
    "eq": "flat",
    "lens": "q3 Superposed |\u03b8|",
-   "stat": 0.91372,
+   "stat": 0.91382,
    "bar": [
-    0.6936165581023981,
-    1.351114791073815
+    0.687406916266909,
+    1.3465188006172077
    ],
-   "percentile": 14.4,
+   "percentile": 14.6,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -1839,12 +1913,12 @@
    "dataset": "D05",
    "eq": "flat",
    "lens": "q4 Inverse \u2212\u03b8",
-   "stat": -0.31245,
+   "stat": 0.15617,
    "bar": [
-    -1.1215734124662093,
-    1.079064567551128
+    -1.1415327260291985,
+    1.1275854776608463
    ],
-   "percentile": 22.0,
+   "percentile": 62.4,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -1854,9 +1928,9 @@
    "dataset": "D05",
    "eq": "curve",
    "lens": "q1 Regular",
-   "stat": 0.02895,
-   "bar": 0.08636057327141422,
-   "percentile": 33.2,
+   "stat": 0.02896,
+   "bar": 0.08918821492590184,
+   "percentile": 29.8,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -1868,10 +1942,10 @@
    "lens": "q2 Quarter turn",
    "stat": 0.69492,
    "bar": [
-    0.5889406779661017,
-    0.7966101694915254
+    0.6101694915254238,
+    0.788135593220339
    ],
-   "percentile": 43.6,
+   "percentile": 45.0,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -1881,10 +1955,10 @@
    "dataset": "D05",
    "eq": "curve",
    "lens": "q3 Superposed |\u03b8|",
-   "stat": 0.90992,
+   "stat": 0.90884,
    "bar": [
-    0.82013602396073,
-    1.437327905795898
+    0.825040340189605,
+    1.4425471346425887
    ],
    "percentile": 8.4,
    "passed": false,
@@ -1896,12 +1970,12 @@
    "dataset": "D05",
    "eq": "curve",
    "lens": "q4 Inverse \u2212\u03b8",
-   "stat": -0.25864,
+   "stat": 0.12981,
    "bar": [
-    -1.145916946566515,
-    1.0085309651131253
+    -1.1705408756078046,
+    1.019138802083313
    ],
-   "percentile": 27.0,
+   "percentile": 60.4,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -1976,15 +2050,13 @@
    "sided": "both",
    "max": {
     "jinxes": {
-     "power outage": false,
+     "power outage": true,
      "static": true,
      "one bad shot": true,
      "short day": true
     },
-    "broke": [
-     "power outage"
-    ],
-    "standing": "luck pile (broke on power outage)"
+    "broke": [],
+    "standing": "sturdy (Max couldn't break it)"
    }
   },
   {
@@ -2072,14 +2144,16 @@
    "sided": "both",
    "max": {
     "jinxes": {
-     "power outage": true,
+     "power outage": false,
      "static": true,
      "one bad shot": true,
      "short day": true,
      "eq nudge": true
     },
-    "broke": [],
-    "standing": "sturdy (Max couldn't break it)"
+    "broke": [
+     "power outage"
+    ],
+    "standing": "luck pile (broke on power outage)"
    }
   },
   {
@@ -2125,15 +2199,17 @@
    "sided": "both",
    "max": {
     "jinxes": {
-     "power outage": true,
-     "static": true,
+     "power outage": false,
+     "static": false,
      "one bad shot": true,
      "short day": false
     },
     "broke": [
+     "power outage",
+     "static",
      "short day"
     ],
-    "standing": "luck pile (broke on short day)"
+    "standing": "luck pile (broke on power outage, static, short day)"
    }
   },
   {
@@ -2207,16 +2283,15 @@
    "max": {
     "jinxes": {
      "power outage": true,
-     "static": false,
+     "static": true,
      "one bad shot": true,
      "short day": false,
      "eq nudge": true
     },
     "broke": [
-     "static",
      "short day"
     ],
-    "standing": "luck pile (broke on static, short day)"
+    "standing": "luck pile (broke on short day)"
    }
   },
   {
@@ -2366,8 +2441,8 @@
    "dataset": "D09",
    "eq": "flat",
    "lens": "q1 Regular",
-   "stat": 0.0256,
-   "bar": 0.05684194880469306,
+   "stat": 0.02556,
+   "bar": 0.05696717240973448,
    "percentile": 38.2,
    "passed": false,
    "fake_arm_passed": false,
@@ -2378,12 +2453,12 @@
    "dataset": "D09",
    "eq": "flat",
    "lens": "q2 Quarter turn",
-   "stat": 0.63377,
+   "stat": 0.63424,
    "bar": [
-    0.6097337662337663,
-    0.6909090909090909
+    0.6095979247730221,
+    0.6900129701686122
    ],
-   "percentile": 14.0,
+   "percentile": 14.4,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -2393,10 +2468,10 @@
    "dataset": "D09",
    "eq": "flat",
    "lens": "q3 Superposed |\u03b8|",
-   "stat": 0.67846,
+   "stat": 0.67743,
    "bar": [
-    0.7631426215611926,
-    1.0290131224945396
+    0.7646056508248176,
+    1.0282928365885795
    ],
    "percentile": 0.0,
    "passed": true,
@@ -2405,14 +2480,12 @@
    "max": {
     "jinxes": {
      "power outage": true,
-     "static": false,
+     "static": true,
      "one bad shot": true,
      "short day": true
     },
-    "broke": [
-     "static"
-    ],
-    "standing": "luck pile (broke on static)"
+    "broke": [],
+    "standing": "sturdy (Max couldn't break it)"
    }
   },
   {
@@ -2420,10 +2493,10 @@
    "dataset": "D09",
    "eq": "flat",
    "lens": "q4 Inverse \u2212\u03b8",
-   "stat": 0.98978,
+   "stat": 0.98726,
    "bar": [
-    -0.38935508430783183,
-    0.4671030553086685
+    -0.3974616427952234,
+    0.45770006264007745
    ],
    "percentile": 100.0,
    "passed": true,
@@ -2447,9 +2520,9 @@
    "dataset": "D09",
    "eq": "curve",
    "lens": "q1 Regular",
-   "stat": 0.02628,
-   "bar": 0.05545868292385048,
-   "percentile": 40.4,
+   "stat": 0.02624,
+   "bar": 0.05593682512663262,
+   "percentile": 40.6,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -2459,12 +2532,12 @@
    "dataset": "D09",
    "eq": "curve",
    "lens": "q2 Quarter turn",
-   "stat": 0.64545,
+   "stat": 0.64591,
    "bar": [
-    0.6233636363636365,
-    0.7058506493506493
+    0.6251491569390402,
+    0.7107911802853437
    ],
-   "percentile": 14.2,
+   "percentile": 13.6,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -2474,10 +2547,10 @@
    "dataset": "D09",
    "eq": "curve",
    "lens": "q3 Superposed |\u03b8|",
-   "stat": 0.70305,
+   "stat": 0.70229,
    "bar": [
-    0.7670161168389968,
-    1.0633738696821264
+    0.7736815517404017,
+    1.0591692587635344
    ],
    "percentile": 0.0,
    "passed": true,
@@ -2486,15 +2559,13 @@
    "max": {
     "jinxes": {
      "power outage": true,
-     "static": false,
+     "static": true,
      "one bad shot": true,
      "short day": true,
      "eq nudge": true
     },
-    "broke": [
-     "static"
-    ],
-    "standing": "luck pile (broke on static)"
+    "broke": [],
+    "standing": "sturdy (Max couldn't break it)"
    }
   },
   {
@@ -2502,10 +2573,10 @@
    "dataset": "D09",
    "eq": "curve",
    "lens": "q4 Inverse \u2212\u03b8",
-   "stat": 0.92986,
+   "stat": 0.92416,
    "bar": [
-    -0.45225091514850985,
-    0.45058272467570515
+    -0.47465950001611634,
+    0.4512743176239695
    ],
    "percentile": 100.0,
    "passed": true,
@@ -2529,8 +2600,8 @@
    "eq": "flat",
    "lens": "q1 Regular",
    "stat": 0.02406,
-   "bar": 0.08072693292413642,
-   "percentile": 83.0,
+   "bar": 0.09516328996990275,
+   "percentile": 83.6,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -2542,10 +2613,10 @@
    "lens": "q2 Quarter turn",
    "stat": 0.57727,
    "bar": [
-    0.5033977272727272,
-    0.6670795454545454
+    0.5045454545454545,
+    0.6636363636363637
    ],
-   "percentile": 71.2,
+   "percentile": 71.0,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -2557,8 +2628,8 @@
    "lens": "q3 Superposed |\u03b8|",
    "stat": 0.13381,
    "bar": [
-    0.028384967327952225,
-    0.4111148209771583
+    0.029441747562703957,
+    0.3847816801991495
    ],
    "percentile": 63.2,
    "passed": false,
@@ -2572,10 +2643,10 @@
    "lens": "q4 Inverse \u2212\u03b8",
    "stat": -0.12272,
    "bar": [
-    -0.9282104211398028,
-    0.9151056962513695
+    -0.9418950465037731,
+    0.8862523746367498
    ],
-   "percentile": 39.4,
+   "percentile": 37.6,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -2586,8 +2657,8 @@
    "eq": "curve",
    "lens": "q1 Regular",
    "stat": 0.02429,
-   "bar": 0.08562762777887495,
-   "percentile": 83.0,
+   "bar": 0.08235472136403803,
+   "percentile": 82.4,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -2599,10 +2670,10 @@
    "lens": "q2 Quarter turn",
    "stat": 0.55909,
    "bar": [
-    0.5045454545454545,
-    0.6568409090909091
+    0.5,
+    0.6738977272727272
    ],
-   "percentile": 62.8,
+   "percentile": 60.2,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -2614,10 +2685,10 @@
    "lens": "q3 Superposed |\u03b8|",
    "stat": 0.1474,
    "bar": [
-    0.03101025678108256,
-    0.4124753006975864
+    0.0331271235460799,
+    0.4244320288005021
    ],
-   "percentile": 58.4,
+   "percentile": 60.6,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -2629,10 +2700,10 @@
    "lens": "q4 Inverse \u2212\u03b8",
    "stat": -0.09434,
    "bar": [
-    -0.9758428755896125,
-    1.00201211994398
+    -0.9924375564198584,
+    0.9662184027681278
    ],
-   "percentile": 38.0,
+   "percentile": 37.4,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -2643,8 +2714,8 @@
    "eq": "flat",
    "lens": "q1 Regular",
    "stat": 0.0279,
-   "bar": 0.06912040026889478,
-   "percentile": 18.4,
+   "bar": 0.07058215040292093,
+   "percentile": 16.4,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -2657,9 +2728,9 @@
    "stat": 0.80769,
    "bar": [
     0.6538461538461539,
-    0.894326923076923
+    0.9038461538461539
    ],
-   "percentile": 61.4,
+   "percentile": 61.6,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -2671,10 +2742,10 @@
    "lens": "q3 Superposed |\u03b8|",
    "stat": 1.45646,
    "bar": [
-    1.3000561654154352,
-    1.9988533870663012
+    1.297012528594173,
+    2.01884977960136
    ],
-   "percentile": 7.6,
+   "percentile": 8.2,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -2686,8 +2757,8 @@
    "lens": "q4 Inverse \u2212\u03b8",
    "stat": 1.11153,
    "bar": [
-    -1.5989262515928735,
-    1.7515705986932137
+    -1.5182987700751032,
+    1.600412637930828
    ],
    "percentile": 97.4,
    "passed": false,
@@ -2700,8 +2771,8 @@
    "eq": "curve",
    "lens": "q1 Regular",
    "stat": 0.03346,
-   "bar": 0.0727151473540332,
-   "percentile": 34.4,
+   "bar": 0.07193622228696307,
+   "percentile": 32.6,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -2713,10 +2784,10 @@
    "lens": "q2 Quarter turn",
    "stat": 0.82692,
    "bar": [
-    0.6633653846153846,
-    0.9038461538461539
+    0.6441346153846154,
+    0.9135576923076922
    ],
-   "percentile": 68.2,
+   "percentile": 68.0,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -2728,10 +2799,10 @@
    "lens": "q3 Superposed |\u03b8|",
    "stat": 1.43649,
    "bar": [
-    1.2894235867275423,
-    1.9956778576006102
+    1.3349799204722224,
+    1.9772330309742685
    ],
-   "percentile": 7.4,
+   "percentile": 6.4,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -2743,10 +2814,10 @@
    "lens": "q4 Inverse \u2212\u03b8",
    "stat": 1.10168,
    "bar": [
-    -1.622999217452747,
-    1.5526998434381578
+    -1.6288116236618166,
+    1.50453173794511
    ],
-   "percentile": 96.4,
+   "percentile": 97.0,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -2756,9 +2827,9 @@
    "dataset": "D12",
    "eq": "flat",
    "lens": "q1 Regular",
-   "stat": 0.02715,
-   "bar": 0.07054999903744269,
-   "percentile": 14.4,
+   "stat": 0.02703,
+   "bar": 0.07551982179273664,
+   "percentile": 10.8,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -2768,12 +2839,12 @@
    "dataset": "D12",
    "eq": "flat",
    "lens": "q2 Quarter turn",
-   "stat": 0.71186,
+   "stat": 0.70339,
    "bar": [
-    0.6440677966101694,
-    0.8220338983050848
+    0.652542372881356,
+    0.8135593220338984
    ],
-   "percentile": 23.0,
+   "percentile": 18.4,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -2783,12 +2854,12 @@
    "dataset": "D12",
    "eq": "flat",
    "lens": "q3 Superposed |\u03b8|",
-   "stat": 1.24782,
+   "stat": 1.25297,
    "bar": [
-    0.8664516724044711,
-    1.4481841327757166
+    0.8757639898681234,
+    1.4417685134102636
    ],
-   "percentile": 81.4,
+   "percentile": 84.6,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -2798,24 +2869,34 @@
    "dataset": "D12",
    "eq": "flat",
    "lens": "q4 Inverse \u2212\u03b8",
-   "stat": -0.63776,
+   "stat": 3.34681,
    "bar": [
-    -1.0477448823769233,
-    1.1392352314654335
+    -1.057003977306155,
+    1.1765364081647138
    ],
-   "percentile": 6.8,
-   "passed": false,
+   "percentile": 100.0,
+   "passed": true,
    "fake_arm_passed": false,
-   "sided": "both"
+   "sided": "both",
+   "max": {
+    "jinxes": {
+     "power outage": true,
+     "static": true,
+     "one bad shot": true,
+     "short day": true
+    },
+    "broke": [],
+    "standing": "sturdy (Max couldn't break it)"
+   }
   },
   {
    "step": 93,
    "dataset": "D12",
    "eq": "curve",
    "lens": "q1 Regular",
-   "stat": 0.03036,
-   "bar": 0.07298630166390634,
-   "percentile": 32.2,
+   "stat": 0.03028,
+   "bar": 0.07305385023285167,
+   "percentile": 29.2,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -2825,12 +2906,12 @@
    "dataset": "D12",
    "eq": "curve",
    "lens": "q2 Quarter turn",
-   "stat": 0.74576,
+   "stat": 0.73729,
    "bar": [
-    0.6779661016949152,
-    0.8389830508474576
+    0.6610169491525424,
+    0.8517372881355932
    ],
-   "percentile": 33.2,
+   "percentile": 30.4,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -2840,12 +2921,12 @@
    "dataset": "D12",
    "eq": "curve",
    "lens": "q3 Superposed |\u03b8|",
-   "stat": 1.27659,
+   "stat": 1.28759,
    "bar": [
-    0.8938276658173904,
-    1.4500440299762214
+    0.873413494691343,
+    1.45550935168653
    ],
-   "percentile": 80.0,
+   "percentile": 84.4,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -2855,15 +2936,26 @@
    "dataset": "D12",
    "eq": "curve",
    "lens": "q4 Inverse \u2212\u03b8",
-   "stat": -0.75865,
+   "stat": 3.12527,
    "bar": [
-    -1.240521175627411,
-    0.977375301153206
+    -1.1139467898312858,
+    1.05323283933266
    ],
-   "percentile": 3.8,
-   "passed": false,
+   "percentile": 100.0,
+   "passed": true,
    "fake_arm_passed": false,
-   "sided": "both"
+   "sided": "both",
+   "max": {
+    "jinxes": {
+     "power outage": true,
+     "static": true,
+     "one bad shot": true,
+     "short day": true,
+     "eq nudge": true
+    },
+    "broke": [],
+    "standing": "sturdy (Max couldn't break it)"
+   }
   },
   {
    "step": 97,
@@ -2871,7 +2963,7 @@
    "eq": "flat",
    "lens": "q1 Regular",
    "stat": 0.03913,
-   "bar": 0.0912991135353541,
+   "bar": 0.09255286404574611,
    "percentile": 46.0,
    "passed": false,
    "fake_arm_passed": false,
@@ -2884,8 +2976,8 @@
    "lens": "q2 Quarter turn",
    "stat": 0.60227,
    "bar": [
-    0.5772727272727273,
-    0.6909318181818181
+    0.575,
+    0.6943295454545455
    ],
    "percentile": 5.6,
    "passed": false,
@@ -2899,8 +2991,8 @@
    "lens": "q3 Superposed |\u03b8|",
    "stat": 0.28039,
    "bar": [
-    0.5355944014518834,
-    0.9038733477672728
+    0.5386059544331208,
+    0.8965038150003183
    ],
    "percentile": 0.0,
    "passed": true,
@@ -2926,8 +3018,8 @@
    "lens": "q4 Inverse \u2212\u03b8",
    "stat": 30.73038,
    "bar": [
-    -0.6297889231650982,
-    0.5583964295404633
+    -0.5790011718148376,
+    0.5758042035257371
    ],
    "percentile": 100.0,
    "passed": true,
@@ -2940,8 +3032,8 @@
    "eq": "curve",
    "lens": "q1 Regular",
    "stat": 0.03933,
-   "bar": 0.09388708853476978,
-   "percentile": 49.8,
+   "bar": 0.0934158059517673,
+   "percentile": 49.2,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -2953,8 +3045,8 @@
    "lens": "q2 Quarter turn",
    "stat": 0.57045,
    "bar": [
-    0.5863409090909091,
-    0.69775
+    0.5817954545454546,
+    0.698875
    ],
    "percentile": 0.0,
    "passed": true,
@@ -2962,16 +3054,17 @@
    "sided": "both",
    "max": {
     "jinxes": {
-     "power outage": true,
+     "power outage": false,
      "static": true,
      "one bad shot": true,
      "short day": false,
      "eq nudge": true
     },
     "broke": [
+     "power outage",
      "short day"
     ],
-    "standing": "luck pile (broke on short day)"
+    "standing": "luck pile (broke on power outage, short day)"
    }
   },
   {
@@ -2981,8 +3074,8 @@
    "lens": "q3 Superposed |\u03b8|",
    "stat": 0.29338,
    "bar": [
-    0.5429445606747819,
-    0.9671512044223972
+    0.5509305625126464,
+    0.9782190178026707
    ],
    "percentile": 0.0,
    "passed": true,
@@ -3009,8 +3102,8 @@
    "lens": "q4 Inverse \u2212\u03b8",
    "stat": 30.36935,
    "bar": [
-    -0.6040172543986041,
-    0.5210376013716461
+    -0.5595367295675167,
+    0.5202736668072704
    ],
    "percentile": 100.0,
    "passed": true,
@@ -3018,16 +3111,17 @@
    "sided": "both",
    "max": {
     "jinxes": {
-     "power outage": true,
+     "power outage": false,
      "static": true,
      "one bad shot": true,
      "short day": false,
      "eq nudge": true
     },
     "broke": [
+     "power outage",
      "short day"
     ],
-    "standing": "luck pile (broke on short day)"
+    "standing": "luck pile (broke on power outage, short day)"
    }
   },
   {
@@ -3036,8 +3130,8 @@
    "eq": "flat",
    "lens": "q1 Regular",
    "stat": 0.03712,
-   "bar": 0.0870460583906096,
-   "percentile": 38.4,
+   "bar": 0.079602985427148,
+   "percentile": 39.8,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -3050,9 +3144,9 @@
    "stat": 0.78846,
    "bar": [
     0.6923076923076923,
-    0.9135576923076922
+    0.9038461538461539
    ],
-   "percentile": 32.4,
+   "percentile": 30.2,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -3064,10 +3158,10 @@
    "lens": "q3 Superposed |\u03b8|",
    "stat": 1.49954,
    "bar": [
-    1.30442154707395,
-    2.05808692737855
+    1.3202803538139425,
+    2.028366693682505
    ],
-   "percentile": 18.0,
+   "percentile": 16.6,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -3079,8 +3173,8 @@
    "lens": "q4 Inverse \u2212\u03b8",
    "stat": 1.40638,
    "bar": [
-    -1.547817753843697,
-    1.4048260509190191
+    -1.6081921466914295,
+    1.3564501873772419
    ],
    "percentile": 99.4,
    "passed": true,
@@ -3088,17 +3182,17 @@
    "sided": "both",
    "max": {
     "jinxes": {
-     "power outage": true,
-     "static": false,
+     "power outage": false,
+     "static": true,
      "one bad shot": false,
      "short day": false
     },
     "broke": [
-     "static",
+     "power outage",
      "one bad shot",
      "short day"
     ],
-    "standing": "luck pile (broke on static, one bad shot, short day)"
+    "standing": "luck pile (broke on power outage, one bad shot, short day)"
    }
   },
   {
@@ -3107,8 +3201,8 @@
    "eq": "curve",
    "lens": "q1 Regular",
    "stat": 0.03967,
-   "bar": 0.08795539696824438,
-   "percentile": 39.4,
+   "bar": 0.09051362940644471,
+   "percentile": 39.2,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -3120,10 +3214,10 @@
    "lens": "q2 Quarter turn",
    "stat": 0.76923,
    "bar": [
-    0.7115384615384616,
+    0.7018269230769231,
     0.9230769230769231
    ],
-   "percentile": 11.4,
+   "percentile": 11.0,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -3135,10 +3229,10 @@
    "lens": "q3 Superposed |\u03b8|",
    "stat": 1.52437,
    "bar": [
-    1.2435430313411764,
-    2.019781821848378
+    1.2973678084863716,
+    2.0098790245609455
    ],
-   "percentile": 28.0,
+   "percentile": 27.8,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -3150,10 +3244,10 @@
    "lens": "q4 Inverse \u2212\u03b8",
    "stat": 1.42228,
    "bar": [
-    -1.6009741250669114,
-    1.9652484128775918
+    -1.6176066084514975,
+    1.7454413155554456
    ],
-   "percentile": 98.8,
+   "percentile": 98.2,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -3163,9 +3257,9 @@
    "dataset": "D15",
    "eq": "flat",
    "lens": "q1 Regular",
-   "stat": 0.02006,
-   "bar": 0.08423737861129235,
-   "percentile": 4.8,
+   "stat": 0.02018,
+   "bar": 0.08345065501264148,
+   "percentile": 4.2,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -3177,10 +3271,10 @@
    "lens": "q2 Quarter turn",
    "stat": 0.66102,
    "bar": [
-    0.6058898305084746,
+    0.6016949152542372,
     0.7966101694915254
    ],
-   "percentile": 6.8,
+   "percentile": 6.0,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -3190,12 +3284,12 @@
    "dataset": "D15",
    "eq": "flat",
    "lens": "q3 Superposed |\u03b8|",
-   "stat": 0.92349,
+   "stat": 0.92983,
    "bar": [
-    0.8441766401001389,
-    1.381764649504405
+    0.8705232352135798,
+    1.395353926088956
    ],
-   "percentile": 4.2,
+   "percentile": 5.4,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -3205,10 +3299,10 @@
    "dataset": "D15",
    "eq": "flat",
    "lens": "q4 Inverse \u2212\u03b8",
-   "stat": -3.10522,
+   "stat": -2.40271,
    "bar": [
-    -0.9523673507842813,
-    1.203126033140049
+    -1.0415091755730383,
+    1.1886292291543339
    ],
    "percentile": 0.0,
    "passed": true,
@@ -3232,9 +3326,9 @@
    "dataset": "D15",
    "eq": "curve",
    "lens": "q1 Regular",
-   "stat": 0.016,
-   "bar": 0.08134533488860525,
-   "percentile": 4.2,
+   "stat": 0.01611,
+   "bar": 0.07937134501753564,
+   "percentile": 3.4,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -3244,12 +3338,12 @@
    "dataset": "D15",
    "eq": "curve",
    "lens": "q2 Quarter turn",
-   "stat": 0.70339,
+   "stat": 0.72034,
    "bar": [
-    0.6185593220338983,
-    0.8178389830508475
+    0.6313135593220339,
+    0.8305084745762712
    ],
-   "percentile": 19.6,
+   "percentile": 36.4,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -3259,12 +3353,12 @@
    "dataset": "D15",
    "eq": "curve",
    "lens": "q3 Superposed |\u03b8|",
-   "stat": 0.97405,
+   "stat": 0.98587,
    "bar": [
-    0.9084148873853072,
-    1.4424511428351685
+    0.9270669786028559,
+    1.4654632380434656
    ],
-   "percentile": 3.8,
+   "percentile": 4.0,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -3274,10 +3368,10 @@
    "dataset": "D15",
    "eq": "curve",
    "lens": "q4 Inverse \u2212\u03b8",
-   "stat": -3.17436,
+   "stat": -2.55907,
    "bar": [
-    -1.1571724026283243,
-    1.0822355714192013
+    -1.2031139780899278,
+    1.090687260193428
    ],
    "percentile": 0.0,
    "passed": true,
@@ -3287,12 +3381,14 @@
     "jinxes": {
      "power outage": true,
      "static": true,
-     "one bad shot": true,
+     "one bad shot": false,
      "short day": true,
      "eq nudge": true
     },
-    "broke": [],
-    "standing": "sturdy (Max couldn't break it)"
+    "broke": [
+     "one bad shot"
+    ],
+    "standing": "luck pile (broke on one bad shot)"
    }
   },
   {
@@ -3300,9 +3396,9 @@
    "dataset": "D16",
    "eq": "flat",
    "lens": "q1 Regular",
-   "stat": 0.06866,
-   "bar": 0.0735248130026657,
-   "percentile": 97.4,
+   "stat": 0.06794,
+   "bar": 0.07361046754013631,
+   "percentile": 96.6,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -3315,9 +3411,9 @@
    "stat": 0.73729,
    "bar": [
     0.6440677966101694,
-    0.8178389830508475
+    0.8135593220338984
    ],
-   "percentile": 49.0,
+   "percentile": 48.8,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -3327,12 +3423,12 @@
    "dataset": "D16",
    "eq": "flat",
    "lens": "q3 Superposed |\u03b8|",
-   "stat": 1.08668,
+   "stat": 1.07692,
    "bar": [
-    0.9183187188214645,
-    1.418894972273194
+    0.9374651598327408,
+    1.3972650870812946
    ],
-   "percentile": 22.4,
+   "percentile": 20.4,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -3342,24 +3438,36 @@
    "dataset": "D16",
    "eq": "flat",
    "lens": "q4 Inverse \u2212\u03b8",
-   "stat": 0.57339,
+   "stat": 3.15722,
    "bar": [
-    -1.1776809123220748,
-    0.9834650613367931
+    -1.1072814896670198,
+    1.0158765114584047
    ],
-   "percentile": 92.2,
-   "passed": false,
+   "percentile": 100.0,
+   "passed": true,
    "fake_arm_passed": false,
-   "sided": "both"
+   "sided": "both",
+   "max": {
+    "jinxes": {
+     "power outage": true,
+     "static": true,
+     "one bad shot": false,
+     "short day": true
+    },
+    "broke": [
+     "one bad shot"
+    ],
+    "standing": "luck pile (broke on one bad shot)"
+   }
   },
   {
    "step": 125,
    "dataset": "D16",
    "eq": "curve",
    "lens": "q1 Regular",
-   "stat": 0.05363,
-   "bar": 0.06035208560440099,
-   "percentile": 96.4,
+   "stat": 0.05302,
+   "bar": 0.06181625692627472,
+   "percentile": 94.6,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -3369,12 +3477,12 @@
    "dataset": "D16",
    "eq": "curve",
    "lens": "q2 Quarter turn",
-   "stat": 0.72881,
+   "stat": 0.73729,
    "bar": [
-    0.6482627118644068,
-    0.8347881355932203
+    0.6610169491525424,
+    0.8389830508474576
    ],
-   "percentile": 19.0,
+   "percentile": 26.2,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -3384,12 +3492,12 @@
    "dataset": "D16",
    "eq": "curve",
    "lens": "q3 Superposed |\u03b8|",
-   "stat": 1.14835,
+   "stat": 1.13667,
    "bar": [
-    0.9484287549530359,
-    1.4492178251545642
+    0.9603829611276266,
+    1.4616208744330597
    ],
-   "percentile": 29.8,
+   "percentile": 26.6,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -3399,15 +3507,28 @@
    "dataset": "D16",
    "eq": "curve",
    "lens": "q4 Inverse \u2212\u03b8",
-   "stat": 0.47885,
+   "stat": 3.05327,
    "bar": [
-    -1.050103575265627,
-    1.1809480586328323
+    -1.0470896007624853,
+    1.1806677894307658
    ],
-   "percentile": 86.8,
-   "passed": false,
+   "percentile": 100.0,
+   "passed": true,
    "fake_arm_passed": false,
-   "sided": "both"
+   "sided": "both",
+   "max": {
+    "jinxes": {
+     "power outage": true,
+     "static": true,
+     "one bad shot": false,
+     "short day": true,
+     "eq nudge": true
+    },
+    "broke": [
+     "one bad shot"
+    ],
+    "standing": "luck pile (broke on one bad shot)"
+   }
   },
   {
    "step": 129,
@@ -3415,8 +3536,8 @@
    "eq": "flat",
    "lens": "q1 Regular",
    "stat": 0.03977,
-   "bar": 0.06687901976244026,
-   "percentile": 65.4,
+   "bar": 0.0651429448415307,
+   "percentile": 62.2,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -3431,7 +3552,7 @@
     0.6923076923076923,
     0.9423076923076923
    ],
-   "percentile": 13.8,
+   "percentile": 14.0,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -3443,10 +3564,10 @@
    "lens": "q3 Superposed |\u03b8|",
    "stat": 1.43051,
    "bar": [
-    1.403654428056399,
-    2.0396741422139137
+    1.3880707126171516,
+    2.07175187369458
    ],
-   "percentile": 1.6,
+   "percentile": 1.0,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -3458,8 +3579,8 @@
    "lens": "q4 Inverse \u2212\u03b8",
    "stat": 2.81455,
    "bar": [
-    -1.5525053132509972,
-    1.229676891347332
+    -1.4506857845533565,
+    1.4894070017927084
    ],
    "percentile": 100.0,
    "passed": true,
@@ -3485,8 +3606,8 @@
    "eq": "curve",
    "lens": "q1 Regular",
    "stat": 0.04438,
-   "bar": 0.070166646187265,
-   "percentile": 72.2,
+   "bar": 0.06988029107329322,
+   "percentile": 72.6,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -3499,9 +3620,9 @@
    "stat": 0.76923,
    "bar": [
     0.6923076923076923,
-    0.9230769230769231
+    0.9327884615384615
    ],
-   "percentile": 9.0,
+   "percentile": 9.6,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -3513,28 +3634,13 @@
    "lens": "q3 Superposed |\u03b8|",
    "stat": 1.37215,
    "bar": [
-    1.3741976303556902,
-    2.082834978505093
+    1.3119645582443276,
+    2.0859309323914497
    ],
-   "percentile": 0.6,
-   "passed": true,
+   "percentile": 1.4,
+   "passed": false,
    "fake_arm_passed": false,
-   "sided": "both",
-   "max": {
-    "jinxes": {
-     "power outage": true,
-     "static": true,
-     "one bad shot": false,
-     "short day": false,
-     "eq nudge": false
-    },
-    "broke": [
-     "one bad shot",
-     "short day",
-     "eq nudge"
-    ],
-    "standing": "luck pile (broke on one bad shot, short day, eq nudge)"
-   }
+   "sided": "both"
   },
   {
    "step": 136,
@@ -3543,8 +3649,8 @@
    "lens": "q4 Inverse \u2212\u03b8",
    "stat": 2.88793,
    "bar": [
-    -1.5202184403110246,
-    1.3980041650224595
+    -1.5166590632638723,
+    1.6547614255790433
    ],
    "percentile": 100.0,
    "passed": true,
@@ -3571,8 +3677,8 @@
    "eq": "flat",
    "lens": "q1 Regular",
    "stat": 0.02738,
-   "bar": 0.08341102094301586,
-   "percentile": 3.4,
+   "bar": 0.08366531143145228,
+   "percentile": 7.2,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -3584,10 +3690,10 @@
    "lens": "q2 Quarter turn",
    "stat": 0.78846,
    "bar": [
-    0.6730769230769231,
+    0.6923076923076923,
     0.9038461538461539
    ],
-   "percentile": 37.8,
+   "percentile": 42.0,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -3599,10 +3705,10 @@
    "lens": "q3 Superposed |\u03b8|",
    "stat": 1.7597,
    "bar": [
-    1.3431864000257072,
-    2.1070370391647586
+    1.3987204812357543,
+    2.1719025715470313
    ],
-   "percentile": 47.4,
+   "percentile": 45.4,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -3614,10 +3720,10 @@
    "lens": "q4 Inverse \u2212\u03b8",
    "stat": 0.65826,
    "bar": [
-    -1.1853758611841012,
-    1.5479847770164576
+    -1.195378929970822,
+    1.4587835320742382
    ],
-   "percentile": 90.4,
+   "percentile": 89.2,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -3628,8 +3734,8 @@
    "eq": "curve",
    "lens": "q1 Regular",
    "stat": 0.02657,
-   "bar": 0.08773969760468835,
-   "percentile": 3.4,
+   "bar": 0.08107620444220831,
+   "percentile": 2.8,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -3641,10 +3747,10 @@
    "lens": "q2 Quarter turn",
    "stat": 0.80769,
    "bar": [
-    0.6825961538461539,
+    0.6730769230769231,
     0.9038461538461539
    ],
-   "percentile": 50.2,
+   "percentile": 51.0,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -3656,12 +3762,12 @@
    "lens": "q3 Superposed |\u03b8|",
    "stat": 1.70689,
    "bar": [
-    1.3097987075928326,
-    2.09786761431751
+    1.3098910804069255,
+    2.1124829803139833
    ],
-   "percentile": 43.0,
+   "percentile": 45.2,
    "passed": false,
-   "fake_arm_passed": true,
+   "fake_arm_passed": false,
    "sided": "both"
   },
   {
@@ -3671,10 +3777,10 @@
    "lens": "q4 Inverse \u2212\u03b8",
    "stat": 0.70373,
    "bar": [
-    -1.7578572585387326,
-    1.9115248367233209
+    -1.7167900004692014,
+    1.8889063926095682
    ],
-   "percentile": 87.6,
+   "percentile": 89.4,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -3684,9 +3790,9 @@
    "dataset": "D19",
    "eq": "flat",
    "lens": "q1 Regular",
-   "stat": 0.02458,
-   "bar": 0.09234451831067553,
-   "percentile": 34.2,
+   "stat": 0.02448,
+   "bar": 0.091529908050218,
+   "percentile": 34.0,
    "passed": false,
    "fake_arm_passed": true,
    "sided": "up"
@@ -3696,10 +3802,10 @@
    "dataset": "D19",
    "eq": "flat",
    "lens": "q2 Quarter turn",
-   "stat": 0.55,
+   "stat": 0.55102,
    "bar": [
-    0.5488522727272728,
-    0.7
+    0.5487301587301587,
+    0.7018253968253968
    ],
    "percentile": 0.6,
    "passed": false,
@@ -3711,10 +3817,10 @@
    "dataset": "D19",
    "eq": "flat",
    "lens": "q3 Superposed |\u03b8|",
-   "stat": 0.239,
+   "stat": 0.23911,
    "bar": [
-    0.24860052507373173,
-    0.6900951923077333
+    0.24706929233385555,
+    0.6954435120165401
    ],
    "percentile": 0.4,
    "passed": true,
@@ -3740,10 +3846,10 @@
    "dataset": "D19",
    "eq": "flat",
    "lens": "q4 Inverse \u2212\u03b8",
-   "stat": -12.24111,
+   "stat": -12.25649,
    "bar": [
-    -0.598837054427849,
-    0.6641774160789392
+    -0.5955339379602023,
+    0.6585938643989275
    ],
    "percentile": 0.0,
    "passed": true,
@@ -3765,9 +3871,9 @@
    "dataset": "D19",
    "eq": "curve",
    "lens": "q1 Regular",
-   "stat": 0.02482,
-   "bar": 0.10430114837648521,
-   "percentile": 34.8,
+   "stat": 0.02472,
+   "bar": 0.10089641509238172,
+   "percentile": 36.2,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -3777,27 +3883,41 @@
    "dataset": "D19",
    "eq": "curve",
    "lens": "q2 Quarter turn",
-   "stat": 0.54318,
+   "stat": 0.54422,
    "bar": [
-    0.5431590909090909,
-    0.6988977272727273
+    0.5521428571428572,
+    0.6995578231292516
    ],
-   "percentile": 0.6,
-   "passed": false,
+   "percentile": 0.2,
+   "passed": true,
    "fake_arm_passed": false,
-   "sided": "both"
+   "sided": "both",
+   "max": {
+    "jinxes": {
+     "power outage": true,
+     "static": true,
+     "one bad shot": false,
+     "short day": false,
+     "eq nudge": true
+    },
+    "broke": [
+     "one bad shot",
+     "short day"
+    ],
+    "standing": "luck pile (broke on one bad shot, short day)"
+   }
   },
   {
    "step": 151,
    "dataset": "D19",
    "eq": "curve",
    "lens": "q3 Superposed |\u03b8|",
-   "stat": 0.25452,
+   "stat": 0.25641,
    "bar": [
-    0.30235412574704734,
-    0.7197763619396095
+    0.3034634399952543,
+    0.7195932260930409
    ],
-   "percentile": 0.0,
+   "percentile": 0.2,
    "passed": true,
    "fake_arm_passed": false,
    "sided": "both",
@@ -3805,15 +3925,16 @@
     "jinxes": {
      "power outage": true,
      "static": false,
-     "one bad shot": true,
+     "one bad shot": false,
      "short day": false,
      "eq nudge": true
     },
     "broke": [
      "static",
+     "one bad shot",
      "short day"
     ],
-    "standing": "luck pile (broke on static, short day)"
+    "standing": "luck pile (broke on static, one bad shot, short day)"
    }
   },
   {
@@ -3821,10 +3942,10 @@
    "dataset": "D19",
    "eq": "curve",
    "lens": "q4 Inverse \u2212\u03b8",
-   "stat": -12.18622,
+   "stat": -12.20614,
    "bar": [
-    -0.598721366587302,
-    0.5608230019027319
+    -0.5710977952715854,
+    0.5128175914829611
    ],
    "percentile": 0.0,
    "passed": true,
@@ -3848,8 +3969,8 @@
    "eq": "flat",
    "lens": "q1 Regular",
    "stat": 0.03518,
-   "bar": 0.0743673582180736,
-   "percentile": 42.8,
+   "bar": 0.06958951000763304,
+   "percentile": 42.2,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -3861,10 +3982,10 @@
    "lens": "q2 Quarter turn",
    "stat": 0.75,
    "bar": [
-    0.6249038461538462,
+    0.6056730769230769,
     0.8653846153846154
    ],
-   "percentile": 44.2,
+   "percentile": 40.4,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -3876,10 +3997,10 @@
    "lens": "q3 Superposed |\u03b8|",
    "stat": 1.60172,
    "bar": [
-    1.2457203076786292,
-    2.0516115085639868
+    1.2293251066810558,
+    2.060643915499397
    ],
-   "percentile": 45.0,
+   "percentile": 42.6,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -3891,10 +4012,10 @@
    "lens": "q4 Inverse \u2212\u03b8",
    "stat": -0.49445,
    "bar": [
-    -1.307390147445102,
-    1.3574589218459399
+    -1.2959458318690302,
+    1.454065710959624
    ],
-   "percentile": 19.4,
+   "percentile": 19.0,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -3905,8 +4026,8 @@
    "eq": "curve",
    "lens": "q1 Regular",
    "stat": 0.0409,
-   "bar": 0.07660228141797253,
-   "percentile": 58.2,
+   "bar": 0.08055334924866413,
+   "percentile": 61.6,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -3919,7 +4040,7 @@
    "stat": 0.73077,
    "bar": [
     0.6346153846153846,
-    0.894326923076923
+    0.8750961538461538
    ],
    "percentile": 18.4,
    "passed": false,
@@ -3933,10 +4054,10 @@
    "lens": "q3 Superposed |\u03b8|",
    "stat": 1.60661,
    "bar": [
-    1.1949487606586104,
-    2.0671271528685056
+    1.1707598405816844,
+    2.0409372770340597
    ],
-   "percentile": 44.4,
+   "percentile": 43.2,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -3948,10 +4069,10 @@
    "lens": "q4 Inverse \u2212\u03b8",
    "stat": -0.51093,
    "bar": [
-    -1.5488949682455075,
-    1.8053732936244855
+    -1.735638095772899,
+    1.4175601334737278
    ],
-   "percentile": 17.8,
+   "percentile": 18.2,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -3961,9 +4082,9 @@
    "dataset": "D21",
    "eq": "flat",
    "lens": "q1 Regular",
-   "stat": 0.03932,
-   "bar": 0.06314640400253517,
-   "percentile": 67.8,
+   "stat": 0.03863,
+   "bar": 0.05985038324913742,
+   "percentile": 64.2,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -3973,12 +4094,12 @@
    "dataset": "D21",
    "eq": "flat",
    "lens": "q2 Quarter turn",
-   "stat": 0.81356,
+   "stat": 0.77966,
    "bar": [
-    0.711864406779661,
-    0.8728813559322034
+    0.7075847457627119,
+    0.8771610169491525
    ],
-   "percentile": 62.8,
+   "percentile": 26.4,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -3988,10 +4109,10 @@
    "dataset": "D21",
    "eq": "flat",
    "lens": "q3 Superposed |\u03b8|",
-   "stat": 1.04145,
+   "stat": 1.03479,
    "bar": [
-    0.9216459050191511,
-    1.3401489897245715
+    0.9066656528807502,
+    1.353747834144125
    ],
    "percentile": 17.8,
    "passed": false,
@@ -4003,377 +4124,10 @@
    "dataset": "D21",
    "eq": "flat",
    "lens": "q4 Inverse \u2212\u03b8",
-   "stat": 0.27088,
+   "stat": 5.45981,
    "bar": [
-    -1.0133408357734977,
-    0.9636891287025523
-   ],
-   "percentile": 74.0,
-   "passed": false,
-   "fake_arm_passed": false,
-   "sided": "both"
-  },
-  {
-   "step": 165,
-   "dataset": "D21",
-   "eq": "curve",
-   "lens": "q1 Regular",
-   "stat": 0.03228,
-   "bar": 0.06659080488575943,
-   "percentile": 41.4,
-   "passed": false,
-   "fake_arm_passed": false,
-   "sided": "up"
-  },
-  {
-   "step": 166,
-   "dataset": "D21",
-   "eq": "curve",
-   "lens": "q2 Quarter turn",
-   "stat": 0.80508,
-   "bar": [
-    0.7330084745762712,
-    0.8813559322033898
-   ],
-   "percentile": 29.6,
-   "passed": false,
-   "fake_arm_passed": false,
-   "sided": "both"
-  },
-  {
-   "step": 167,
-   "dataset": "D21",
-   "eq": "curve",
-   "lens": "q3 Superposed |\u03b8|",
-   "stat": 1.06065,
-   "bar": [
-    0.9456381592952886,
-    1.3444076190112173
-   ],
-   "percentile": 18.4,
-   "passed": false,
-   "fake_arm_passed": false,
-   "sided": "both"
-  },
-  {
-   "step": 168,
-   "dataset": "D21",
-   "eq": "curve",
-   "lens": "q4 Inverse \u2212\u03b8",
-   "stat": 0.15687,
-   "bar": [
-    -0.9652748459776631,
-    1.1157251468034377
-   ],
-   "percentile": 65.6,
-   "passed": false,
-   "fake_arm_passed": false,
-   "sided": "both"
-  },
-  {
-   "step": 169,
-   "dataset": "D22",
-   "eq": "flat",
-   "lens": "q1 Regular",
-   "stat": 0.05067,
-   "bar": 0.09984756043790419,
-   "percentile": 78.0,
-   "passed": false,
-   "fake_arm_passed": false,
-   "sided": "up"
-  },
-  {
-   "step": 170,
-   "dataset": "D22",
-   "eq": "flat",
-   "lens": "q2 Quarter turn",
-   "stat": 0.58182,
-   "bar": [
-    0.5352159090909091,
-    0.6659090909090909
-   ],
-   "percentile": 28.8,
-   "passed": false,
-   "fake_arm_passed": false,
-   "sided": "both"
-  },
-  {
-   "step": 171,
-   "dataset": "D22",
-   "eq": "flat",
-   "lens": "q3 Superposed |\u03b8|",
-   "stat": 0.68485,
-   "bar": [
-    0.4741847960089637,
-    1.1858279164421521
-   ],
-   "percentile": 10.6,
-   "passed": false,
-   "fake_arm_passed": false,
-   "sided": "both"
-  },
-  {
-   "step": 172,
-   "dataset": "D22",
-   "eq": "flat",
-   "lens": "q4 Inverse \u2212\u03b8",
-   "stat": -0.29185,
-   "bar": [
-    -0.5417528027858693,
-    0.5754207028266742
-   ],
-   "percentile": 8.8,
-   "passed": false,
-   "fake_arm_passed": false,
-   "sided": "both"
-  },
-  {
-   "step": 173,
-   "dataset": "D22",
-   "eq": "curve",
-   "lens": "q1 Regular",
-   "stat": 0.05069,
-   "bar": 0.09820111422127614,
-   "percentile": 75.4,
-   "passed": false,
-   "fake_arm_passed": false,
-   "sided": "up"
-  },
-  {
-   "step": 174,
-   "dataset": "D22",
-   "eq": "curve",
-   "lens": "q2 Quarter turn",
-   "stat": 0.58636,
-   "bar": [
-    0.5374886363636364,
-    0.6773181818181817
-   ],
-   "percentile": 27.4,
-   "passed": false,
-   "fake_arm_passed": false,
-   "sided": "both"
-  },
-  {
-   "step": 175,
-   "dataset": "D22",
-   "eq": "curve",
-   "lens": "q3 Superposed |\u03b8|",
-   "stat": 0.71083,
-   "bar": [
-    0.5208304849788262,
-    1.1872025631182956
-   ],
-   "percentile": 9.4,
-   "passed": false,
-   "fake_arm_passed": false,
-   "sided": "both"
-  },
-  {
-   "step": 176,
-   "dataset": "D22",
-   "eq": "curve",
-   "lens": "q4 Inverse \u2212\u03b8",
-   "stat": -0.29524,
-   "bar": [
-    -0.6170119913720715,
-    0.4974283644976665
-   ],
-   "percentile": 9.8,
-   "passed": false,
-   "fake_arm_passed": true,
-   "sided": "both"
-  },
-  {
-   "step": 177,
-   "dataset": "D23",
-   "eq": "flat",
-   "lens": "q1 Regular",
-   "stat": 0.02403,
-   "bar": 0.08971929990576516,
-   "percentile": 15.4,
-   "passed": false,
-   "fake_arm_passed": false,
-   "sided": "up"
-  },
-  {
-   "step": 178,
-   "dataset": "D23",
-   "eq": "flat",
-   "lens": "q2 Quarter turn",
-   "stat": 0.67797,
-   "bar": [
-    0.6016949152542372,
-    0.7924152542372881
-   ],
-   "percentile": 25.8,
-   "passed": false,
-   "fake_arm_passed": false,
-   "sided": "both"
-  },
-  {
-   "step": 179,
-   "dataset": "D23",
-   "eq": "flat",
-   "lens": "q3 Superposed |\u03b8|",
-   "stat": 0.884,
-   "bar": [
-    0.8482779585170341,
-    1.4940928588581366
-   ],
-   "percentile": 2.2,
-   "passed": false,
-   "fake_arm_passed": false,
-   "sided": "both"
-  },
-  {
-   "step": 180,
-   "dataset": "D23",
-   "eq": "flat",
-   "lens": "q4 Inverse \u2212\u03b8",
-   "stat": -2.9779,
-   "bar": [
-    -1.168309948937059,
-    1.0866060659101993
-   ],
-   "percentile": 0.0,
-   "passed": true,
-   "fake_arm_passed": false,
-   "sided": "both",
-   "max": {
-    "jinxes": {
-     "power outage": true,
-     "static": true,
-     "one bad shot": false,
-     "short day": true
-    },
-    "broke": [
-     "one bad shot"
-    ],
-    "standing": "luck pile (broke on one bad shot)"
-   }
-  },
-  {
-   "step": 181,
-   "dataset": "D23",
-   "eq": "curve",
-   "lens": "q1 Regular",
-   "stat": 0.01934,
-   "bar": 0.0773040421109181,
-   "percentile": 11.8,
-   "passed": false,
-   "fake_arm_passed": false,
-   "sided": "up"
-  },
-  {
-   "step": 182,
-   "dataset": "D23",
-   "eq": "curve",
-   "lens": "q2 Quarter turn",
-   "stat": 0.68644,
-   "bar": [
-    0.6186440677966102,
-    0.8305084745762712
-   ],
-   "percentile": 18.6,
-   "passed": false,
-   "fake_arm_passed": false,
-   "sided": "both"
-  },
-  {
-   "step": 183,
-   "dataset": "D23",
-   "eq": "curve",
-   "lens": "q3 Superposed |\u03b8|",
-   "stat": 0.93637,
-   "bar": [
-    0.8850695460715131,
-    1.4963821684692915
-   ],
-   "percentile": 3.2,
-   "passed": false,
-   "fake_arm_passed": false,
-   "sided": "both"
-  },
-  {
-   "step": 184,
-   "dataset": "D23",
-   "eq": "curve",
-   "lens": "q4 Inverse \u2212\u03b8",
-   "stat": -3.04652,
-   "bar": [
-    -1.1088482834664324,
-    1.0403118450309086
-   ],
-   "percentile": 0.0,
-   "passed": true,
-   "fake_arm_passed": false,
-   "sided": "both",
-   "max": {
-    "jinxes": {
-     "power outage": true,
-     "static": true,
-     "one bad shot": false,
-     "short day": true,
-     "eq nudge": true
-    },
-    "broke": [
-     "one bad shot"
-    ],
-    "standing": "luck pile (broke on one bad shot)"
-   }
-  },
-  {
-   "step": 185,
-   "dataset": "D24",
-   "eq": "flat",
-   "lens": "q1 Regular",
-   "stat": 0.00526,
-   "bar": 0.10801623513757334,
-   "percentile": 1.2,
-   "passed": false,
-   "fake_arm_passed": false,
-   "sided": "up"
-  },
-  {
-   "step": 186,
-   "dataset": "D24",
-   "eq": "flat",
-   "lens": "q2 Quarter turn",
-   "stat": 0.56913,
-   "bar": [
-    0.527503355704698,
-    0.623496644295302
-   ],
-   "percentile": 39.6,
-   "passed": false,
-   "fake_arm_passed": false,
-   "sided": "both"
-  },
-  {
-   "step": 187,
-   "dataset": "D24",
-   "eq": "flat",
-   "lens": "q3 Superposed |\u03b8|",
-   "stat": 0.33814,
-   "bar": [
-    0.24967266835913607,
-    0.7248999330530248
-   ],
-   "percentile": 7.0,
-   "passed": false,
-   "fake_arm_passed": false,
-   "sided": "both"
-  },
-  {
-   "step": 188,
-   "dataset": "D24",
-   "eq": "flat",
-   "lens": "q4 Inverse \u2212\u03b8",
-   "stat": 0.90297,
-   "bar": [
-    -0.3768853302607916,
-    0.4424570601130801
+    -0.9973259787267629,
+    0.9911491665173475
    ],
    "percentile": 100.0,
    "passed": true,
@@ -4391,13 +4145,391 @@
    }
   },
   {
+   "step": 165,
+   "dataset": "D21",
+   "eq": "curve",
+   "lens": "q1 Regular",
+   "stat": 0.03173,
+   "bar": 0.0625540500602612,
+   "percentile": 41.8,
+   "passed": false,
+   "fake_arm_passed": false,
+   "sided": "up"
+  },
+  {
+   "step": 166,
+   "dataset": "D21",
+   "eq": "curve",
+   "lens": "q2 Quarter turn",
+   "stat": 0.78814,
+   "bar": [
+    0.7245338983050847,
+    0.8898305084745762
+   ],
+   "percentile": 16.8,
+   "passed": false,
+   "fake_arm_passed": false,
+   "sided": "both"
+  },
+  {
+   "step": 167,
+   "dataset": "D21",
+   "eq": "curve",
+   "lens": "q3 Superposed |\u03b8|",
+   "stat": 1.06674,
+   "bar": [
+    0.9289783079699092,
+    1.3521262574747284
+   ],
+   "percentile": 21.0,
+   "passed": false,
+   "fake_arm_passed": false,
+   "sided": "both"
+  },
+  {
+   "step": 168,
+   "dataset": "D21",
+   "eq": "curve",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "stat": 5.13171,
+   "bar": [
+    -1.0041329431240162,
+    1.1493045959150023
+   ],
+   "percentile": 100.0,
+   "passed": true,
+   "fake_arm_passed": false,
+   "sided": "both",
+   "max": {
+    "jinxes": {
+     "power outage": true,
+     "static": true,
+     "one bad shot": true,
+     "short day": true,
+     "eq nudge": true
+    },
+    "broke": [],
+    "standing": "sturdy (Max couldn't break it)"
+   }
+  },
+  {
+   "step": 169,
+   "dataset": "D22",
+   "eq": "flat",
+   "lens": "q1 Regular",
+   "stat": 0.05067,
+   "bar": 0.095473161174223,
+   "percentile": 78.6,
+   "passed": false,
+   "fake_arm_passed": false,
+   "sided": "up"
+  },
+  {
+   "step": 170,
+   "dataset": "D22",
+   "eq": "flat",
+   "lens": "q2 Quarter turn",
+   "stat": 0.58182,
+   "bar": [
+    0.5374886363636364,
+    0.6670568181818182
+   ],
+   "percentile": 29.0,
+   "passed": false,
+   "fake_arm_passed": false,
+   "sided": "both"
+  },
+  {
+   "step": 171,
+   "dataset": "D22",
+   "eq": "flat",
+   "lens": "q3 Superposed |\u03b8|",
+   "stat": 0.68485,
+   "bar": [
+    0.46834286820205434,
+    1.1994821750226887
+   ],
+   "percentile": 10.2,
+   "passed": false,
+   "fake_arm_passed": false,
+   "sided": "both"
+  },
+  {
+   "step": 172,
+   "dataset": "D22",
+   "eq": "flat",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "stat": -0.29185,
+   "bar": [
+    -0.5272480269792691,
+    0.5720426241329905
+   ],
+   "percentile": 10.0,
+   "passed": false,
+   "fake_arm_passed": false,
+   "sided": "both"
+  },
+  {
+   "step": 173,
+   "dataset": "D22",
+   "eq": "curve",
+   "lens": "q1 Regular",
+   "stat": 0.05069,
+   "bar": 0.09570427503766052,
+   "percentile": 75.6,
+   "passed": false,
+   "fake_arm_passed": false,
+   "sided": "up"
+  },
+  {
+   "step": 174,
+   "dataset": "D22",
+   "eq": "curve",
+   "lens": "q2 Quarter turn",
+   "stat": 0.58636,
+   "bar": [
+    0.5386136363636363,
+    0.675
+   ],
+   "percentile": 26.4,
+   "passed": false,
+   "fake_arm_passed": false,
+   "sided": "both"
+  },
+  {
+   "step": 175,
+   "dataset": "D22",
+   "eq": "curve",
+   "lens": "q3 Superposed |\u03b8|",
+   "stat": 0.71083,
+   "bar": [
+    0.5215746570286883,
+    1.1823810211488879
+   ],
+   "percentile": 10.8,
+   "passed": false,
+   "fake_arm_passed": false,
+   "sided": "both"
+  },
+  {
+   "step": 176,
+   "dataset": "D22",
+   "eq": "curve",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "stat": -0.29524,
+   "bar": [
+    -0.6000732563271389,
+    0.5041998298380116
+   ],
+   "percentile": 10.4,
+   "passed": false,
+   "fake_arm_passed": true,
+   "sided": "both"
+  },
+  {
+   "step": 177,
+   "dataset": "D23",
+   "eq": "flat",
+   "lens": "q1 Regular",
+   "stat": 0.02433,
+   "bar": 0.09120839820638636,
+   "percentile": 9.4,
+   "passed": false,
+   "fake_arm_passed": false,
+   "sided": "up"
+  },
+  {
+   "step": 178,
+   "dataset": "D23",
+   "eq": "flat",
+   "lens": "q2 Quarter turn",
+   "stat": 0.70339,
+   "bar": [
+    0.6058898305084746,
+    0.7669915254237288
+   ],
+   "percentile": 54.6,
+   "passed": false,
+   "fake_arm_passed": false,
+   "sided": "both"
+  },
+  {
+   "step": 179,
+   "dataset": "D23",
+   "eq": "flat",
+   "lens": "q3 Superposed |\u03b8|",
+   "stat": 0.89431,
+   "bar": [
+    0.8098004861041592,
+    1.470789780166494
+   ],
+   "percentile": 3.4,
+   "passed": false,
+   "fake_arm_passed": false,
+   "sided": "both"
+  },
+  {
+   "step": 180,
+   "dataset": "D23",
+   "eq": "flat",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "stat": -1.04621,
+   "bar": [
+    -1.1268520236456894,
+    1.005860220459171
+   ],
+   "percentile": 1.4,
+   "passed": false,
+   "fake_arm_passed": false,
+   "sided": "both"
+  },
+  {
+   "step": 181,
+   "dataset": "D23",
+   "eq": "curve",
+   "lens": "q1 Regular",
+   "stat": 0.01962,
+   "bar": 0.08417302469088785,
+   "percentile": 8.2,
+   "passed": false,
+   "fake_arm_passed": false,
+   "sided": "up"
+  },
+  {
+   "step": 182,
+   "dataset": "D23",
+   "eq": "curve",
+   "lens": "q2 Quarter turn",
+   "stat": 0.69492,
+   "bar": [
+    0.6016949152542372,
+    0.8008898305084745
+   ],
+   "percentile": 30.8,
+   "passed": false,
+   "fake_arm_passed": false,
+   "sided": "both"
+  },
+  {
+   "step": 183,
+   "dataset": "D23",
+   "eq": "curve",
+   "lens": "q3 Superposed |\u03b8|",
+   "stat": 0.95569,
+   "bar": [
+    0.9027222054948418,
+    1.440429421826392
+   ],
+   "percentile": 4.2,
+   "passed": false,
+   "fake_arm_passed": false,
+   "sided": "both"
+  },
+  {
+   "step": 184,
+   "dataset": "D23",
+   "eq": "curve",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "stat": -1.28689,
+   "bar": [
+    -0.9659290907070572,
+    1.2799130384407291
+   ],
+   "percentile": 0.2,
+   "passed": true,
+   "fake_arm_passed": false,
+   "sided": "both",
+   "max": {
+    "jinxes": {
+     "power outage": true,
+     "static": false,
+     "one bad shot": true,
+     "short day": true,
+     "eq nudge": true
+    },
+    "broke": [
+     "static"
+    ],
+    "standing": "luck pile (broke on static)"
+   }
+  },
+  {
+   "step": 185,
+   "dataset": "D24",
+   "eq": "flat",
+   "lens": "q1 Regular",
+   "stat": 0.00526,
+   "bar": 0.10695951855432498,
+   "percentile": 1.8,
+   "passed": false,
+   "fake_arm_passed": false,
+   "sided": "up"
+  },
+  {
+   "step": 186,
+   "dataset": "D24",
+   "eq": "flat",
+   "lens": "q2 Quarter turn",
+   "stat": 0.56913,
+   "bar": [
+    0.5268389261744966,
+    0.625503355704698
+   ],
+   "percentile": 39.0,
+   "passed": false,
+   "fake_arm_passed": false,
+   "sided": "both"
+  },
+  {
+   "step": 187,
+   "dataset": "D24",
+   "eq": "flat",
+   "lens": "q3 Superposed |\u03b8|",
+   "stat": 0.33814,
+   "bar": [
+    0.24346677919942453,
+    0.7262687094472924
+   ],
+   "percentile": 6.2,
+   "passed": false,
+   "fake_arm_passed": false,
+   "sided": "both"
+  },
+  {
+   "step": 188,
+   "dataset": "D24",
+   "eq": "flat",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "stat": 0.90297,
+   "bar": [
+    -0.3885670945526471,
+    0.4133718435241228
+   ],
+   "percentile": 100.0,
+   "passed": true,
+   "fake_arm_passed": false,
+   "sided": "both",
+   "max": {
+    "jinxes": {
+     "power outage": true,
+     "static": false,
+     "one bad shot": true,
+     "short day": true
+    },
+    "broke": [
+     "static"
+    ],
+    "standing": "luck pile (broke on static)"
+   }
+  },
+  {
    "step": 189,
    "dataset": "D24",
    "eq": "curve",
    "lens": "q1 Regular",
    "stat": 0.00523,
-   "bar": 0.10148873810189042,
-   "percentile": 1.0,
+   "bar": 0.10410486063677535,
+   "percentile": 0.6,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -4409,10 +4541,10 @@
    "lens": "q2 Quarter turn",
    "stat": 0.54899,
    "bar": [
-    0.5295234899328859,
-    0.6423154362416108
+    0.5342281879194631,
+    0.6409597315436242
    ],
-   "percentile": 8.8,
+   "percentile": 8.6,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -4424,8 +4556,8 @@
    "lens": "q3 Superposed |\u03b8|",
    "stat": 0.35471,
    "bar": [
-    0.2689278489328084,
-    0.7622141857587716
+    0.27327616982575503,
+    0.7715638780808248
    ],
    "percentile": 6.0,
    "passed": false,
@@ -4439,8 +4571,8 @@
    "lens": "q4 Inverse \u2212\u03b8",
    "stat": 0.88577,
    "bar": [
-    -0.47020434544367506,
-    0.4288399559493463
+    -0.45719389884093165,
+    0.43226473311722435
    ],
    "percentile": 100.0,
    "passed": true,
@@ -4465,9 +4597,9 @@
    "dataset": "D25",
    "eq": "flat",
    "lens": "q1 Regular",
-   "stat": 0.02116,
-   "bar": 0.05457382945503543,
-   "percentile": 21.4,
+   "stat": 0.02095,
+   "bar": 0.053408637752074564,
+   "percentile": 18.4,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -4479,10 +4611,10 @@
    "lens": "q2 Quarter turn",
    "stat": 0.75424,
    "bar": [
-    0.6652118644067797,
-    0.8517372881355932
+    0.6736864406779661,
+    0.847457627118644
    ],
-   "percentile": 30.2,
+   "percentile": 30.6,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -4492,12 +4624,12 @@
    "dataset": "D25",
    "eq": "flat",
    "lens": "q3 Superposed |\u03b8|",
-   "stat": 1.29359,
+   "stat": 1.29035,
    "bar": [
-    1.0833058692088133,
-    1.5994409227164623
+    1.1241158993069746,
+    1.5999158626071142
    ],
-   "percentile": 26.4,
+   "percentile": 24.4,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -4507,12 +4639,12 @@
    "dataset": "D25",
    "eq": "flat",
    "lens": "q4 Inverse \u2212\u03b8",
-   "stat": -0.92833,
+   "stat": -0.15717,
    "bar": [
-    -1.0741061729788943,
-    1.0476419507197563
+    -1.0886512340247623,
+    1.0827170386398728
    ],
-   "percentile": 1.8,
+   "percentile": 35.8,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -4522,9 +4654,9 @@
    "dataset": "D25",
    "eq": "curve",
    "lens": "q1 Regular",
-   "stat": 0.01738,
-   "bar": 0.050207359862022134,
-   "percentile": 11.2,
+   "stat": 0.0172,
+   "bar": 0.047015182596801534,
+   "percentile": 8.0,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -4536,10 +4668,10 @@
    "lens": "q2 Quarter turn",
    "stat": 0.80508,
    "bar": [
-    0.7033898305084746,
-    0.8856355932203389
+    0.6991101694915255,
+    0.8686864406779661
    ],
-   "percentile": 61.6,
+   "percentile": 64.0,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -4549,12 +4681,12 @@
    "dataset": "D25",
    "eq": "curve",
    "lens": "q3 Superposed |\u03b8|",
-   "stat": 1.33535,
+   "stat": 1.33865,
    "bar": [
-    1.1293799371870892,
-    1.5894433252695304
+    1.1294568791054647,
+    1.5872301993905649
    ],
-   "percentile": 31.0,
+   "percentile": 35.2,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -4564,12 +4696,12 @@
    "dataset": "D25",
    "eq": "curve",
    "lens": "q4 Inverse \u2212\u03b8",
-   "stat": -0.95632,
+   "stat": -0.29356,
    "bar": [
-    -0.9880295468013301,
-    1.0694235341992786
+    -0.9323555198318529,
+    1.0687671824302312
    ],
-   "percentile": 1.0,
+   "percentile": 25.4,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -4579,9 +4711,9 @@
    "dataset": "D26",
    "eq": "flat",
    "lens": "q1 Regular",
-   "stat": 0.02488,
-   "bar": 0.07476830126578891,
-   "percentile": 16.0,
+   "stat": 0.02533,
+   "bar": 0.06788530153389419,
+   "percentile": 13.8,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -4591,12 +4723,12 @@
    "dataset": "D26",
    "eq": "flat",
    "lens": "q2 Quarter turn",
-   "stat": 0.71186,
+   "stat": 0.70339,
    "bar": [
-    0.652542372881356,
-    0.8220338983050848
+    0.635593220338983,
+    0.8135593220338984
    ],
-   "percentile": 21.0,
+   "percentile": 15.4,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -4606,12 +4738,12 @@
    "dataset": "D26",
    "eq": "flat",
    "lens": "q3 Superposed |\u03b8|",
-   "stat": 1.05459,
+   "stat": 1.0638,
    "bar": [
-    0.9379558608212445,
-    1.5039096007912398
+    0.9436469558111186,
+    1.4812995967922522
    ],
-   "percentile": 8.8,
+   "percentile": 10.8,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -4621,12 +4753,12 @@
    "dataset": "D26",
    "eq": "flat",
    "lens": "q4 Inverse \u2212\u03b8",
-   "stat": -1.31073,
+   "stat": 3.65134,
    "bar": [
-    -0.9931484720604924,
-    1.2176815028117893
+    -1.0489039119203103,
+    1.1261036408158294
    ],
-   "percentile": 0.0,
+   "percentile": 100.0,
    "passed": true,
    "fake_arm_passed": false,
    "sided": "both",
@@ -4648,9 +4780,9 @@
    "dataset": "D26",
    "eq": "curve",
    "lens": "q1 Regular",
-   "stat": 0.02468,
-   "bar": 0.059637543924211604,
-   "percentile": 21.6,
+   "stat": 0.02516,
+   "bar": 0.06108115003040093,
+   "percentile": 15.6,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -4660,14 +4792,14 @@
    "dataset": "D26",
    "eq": "curve",
    "lens": "q2 Quarter turn",
-   "stat": 0.71186,
+   "stat": 0.73729,
    "bar": [
-    0.6779661016949152,
-    0.8347881355932203
+    0.6736864406779661,
+    0.8432627118644067
    ],
-   "percentile": 5.2,
+   "percentile": 25.4,
    "passed": false,
-   "fake_arm_passed": false,
+   "fake_arm_passed": true,
    "sided": "both"
   },
   {
@@ -4675,12 +4807,12 @@
    "dataset": "D26",
    "eq": "curve",
    "lens": "q3 Superposed |\u03b8|",
-   "stat": 1.10838,
+   "stat": 1.11628,
    "bar": [
-    0.9813781986778497,
-    1.4873124429550926
+    0.9533368531312354,
+    1.4808543257945983
    ],
-   "percentile": 12.2,
+   "percentile": 11.6,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -4690,12 +4822,12 @@
    "dataset": "D26",
    "eq": "curve",
    "lens": "q4 Inverse \u2212\u03b8",
-   "stat": -1.39716,
+   "stat": 3.44154,
    "bar": [
-    -1.0785795500948483,
-    1.2840481398879544
+    -1.072862536988196,
+    1.173909185259509
    ],
-   "percentile": 0.0,
+   "percentile": 100.0,
    "passed": true,
    "fake_arm_passed": false,
    "sided": "both",
@@ -4705,13 +4837,12 @@
      "static": true,
      "one bad shot": false,
      "short day": true,
-     "eq nudge": false
+     "eq nudge": true
     },
     "broke": [
-     "one bad shot",
-     "eq nudge"
+     "one bad shot"
     ],
-    "standing": "luck pile (broke on one bad shot, eq nudge)"
+    "standing": "luck pile (broke on one bad shot)"
    }
   },
   {
@@ -4720,8 +4851,8 @@
    "eq": "flat",
    "lens": "q1 Regular",
    "stat": 0.03451,
-   "bar": 0.07714056037670337,
-   "percentile": 26.8,
+   "bar": 0.07590162023284687,
+   "percentile": 25.8,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -4736,7 +4867,7 @@
     0.6923076923076923,
     0.894326923076923
    ],
-   "percentile": 45.4,
+   "percentile": 45.2,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -4748,10 +4879,10 @@
    "lens": "q3 Superposed |\u03b8|",
    "stat": 1.65248,
    "bar": [
-    1.4624766825331283,
-    2.201915770794397
+    1.4634514902091338,
+    2.238098598260575
    ],
-   "percentile": 6.6,
+   "percentile": 6.8,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -4763,10 +4894,10 @@
    "lens": "q4 Inverse \u2212\u03b8",
    "stat": 1.43148,
    "bar": [
-    -1.4245854291741453,
-    1.4653754961089849
+    -1.4170159799234883,
+    1.6929101243737765
    ],
-   "percentile": 99.4,
+   "percentile": 98.8,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -4777,8 +4908,8 @@
    "eq": "curve",
    "lens": "q1 Regular",
    "stat": 0.03913,
-   "bar": 0.07277701430902352,
-   "percentile": 45.0,
+   "bar": 0.07679924846609108,
+   "percentile": 43.2,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -4791,9 +4922,9 @@
    "stat": 0.84615,
    "bar": [
     0.6730769230769231,
-    0.9230769230769231
+    0.9038461538461539
    ],
-   "percentile": 74.2,
+   "percentile": 71.6,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -4805,10 +4936,10 @@
    "lens": "q3 Superposed |\u03b8|",
    "stat": 1.60251,
    "bar": [
-    1.4871443612240494,
-    2.1873375711613354
+    1.4842875609358457,
+    2.1817789558032943
    ],
-   "percentile": 6.2,
+   "percentile": 6.4,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -4820,28 +4951,13 @@
    "lens": "q4 Inverse \u2212\u03b8",
    "stat": 1.50681,
    "bar": [
-    -1.4147841713356077,
-    1.4839186188771694
+    -1.2876386209310249,
+    1.534903925524486
    ],
-   "percentile": 99.4,
-   "passed": true,
+   "percentile": 99.2,
+   "passed": false,
    "fake_arm_passed": false,
-   "sided": "both",
-   "max": {
-    "jinxes": {
-     "power outage": true,
-     "static": false,
-     "one bad shot": false,
-     "short day": false,
-     "eq nudge": true
-    },
-    "broke": [
-     "static",
-     "one bad shot",
-     "short day"
-    ],
-    "standing": "luck pile (broke on static, one bad shot, short day)"
-   }
+   "sided": "both"
   },
   {
    "step": 217,
@@ -4849,8 +4965,8 @@
    "eq": "flat",
    "lens": "q1 Regular",
    "stat": 0.02673,
-   "bar": 0.0945266341200194,
-   "percentile": 26.8,
+   "bar": 0.09318279972595574,
+   "percentile": 26.0,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -4862,10 +4978,10 @@
    "lens": "q2 Quarter turn",
    "stat": 0.61962,
    "bar": [
-    0.5476814516129032,
-    0.6485282258064515
+    0.5456720430107527,
+    0.6438172043010753
    ],
-   "percentile": 85.0,
+   "percentile": 83.6,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -4877,10 +4993,10 @@
    "lens": "q3 Superposed |\u03b8|",
    "stat": 0.49207,
    "bar": [
-    0.37062358430443476,
-    0.7108958214369322
+    0.36587045890761816,
+    0.702564081628548
    ],
-   "percentile": 29.2,
+   "percentile": 29.0,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -4892,10 +5008,10 @@
    "lens": "q4 Inverse \u2212\u03b8",
    "stat": 0.30704,
    "bar": [
-    -0.45993610653992695,
-    0.4772118749738468
+    -0.47128419996448156,
+    0.4505102101833287
    ],
-   "percentile": 97.0,
+   "percentile": 96.2,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -4906,8 +5022,8 @@
    "eq": "curve",
    "lens": "q1 Regular",
    "stat": 0.027,
-   "bar": 0.10839501295560398,
-   "percentile": 23.0,
+   "bar": 0.11010718891606236,
+   "percentile": 23.2,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -4919,10 +5035,10 @@
    "lens": "q2 Quarter turn",
    "stat": 0.61425,
    "bar": [
-    0.5517405913978494,
-    0.657271505376344
+    0.5557728494623655,
+    0.6599596774193548
    ],
-   "percentile": 66.6,
+   "percentile": 68.0,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -4934,10 +5050,10 @@
    "lens": "q3 Superposed |\u03b8|",
    "stat": 0.51532,
    "bar": [
-    0.35336096479419893,
-    0.7695801780581563
+    0.35089578801239946,
+    0.7616083933681375
    ],
-   "percentile": 29.2,
+   "percentile": 28.6,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -4949,10 +5065,10 @@
    "lens": "q4 Inverse \u2212\u03b8",
    "stat": 0.30016,
    "bar": [
-    -0.46187157477671276,
-    0.4467909524286425
+    -0.4814839741437938,
+    0.4560138724449092
    ],
-   "percentile": 95.8,
+   "percentile": 95.0,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -4963,8 +5079,8 @@
    "eq": "flat",
    "lens": "q1 Regular",
    "stat": 0.02175,
-   "bar": 0.06917042841276894,
-   "percentile": 0.4,
+   "bar": 0.07027595458139456,
+   "percentile": 1.0,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -4976,10 +5092,10 @@
    "lens": "q2 Quarter turn",
    "stat": 0.86538,
    "bar": [
-    0.6923076923076923,
-    0.9230769230769231
+    0.6633653846153846,
+    0.9038461538461539
    ],
-   "percentile": 87.2,
+   "percentile": 85.6,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -4991,10 +5107,10 @@
    "lens": "q3 Superposed |\u03b8|",
    "stat": 1.61263,
    "bar": [
-    1.3702319643883145,
-    2.0735134829518156
+    1.3999662866321534,
+    2.074184933717033
    ],
-   "percentile": 23.2,
+   "percentile": 20.4,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -5006,26 +5122,26 @@
    "lens": "q4 Inverse \u2212\u03b8",
    "stat": 1.6988,
    "bar": [
-    -1.4895813705321452,
-    1.5853652053792744
+    -1.4645530586413216,
+    1.4682585881788994
    ],
-   "percentile": 99.6,
+   "percentile": 100.0,
    "passed": true,
    "fake_arm_passed": false,
    "sided": "both",
    "max": {
     "jinxes": {
-     "power outage": false,
-     "static": true,
+     "power outage": true,
+     "static": false,
      "one bad shot": false,
      "short day": false
     },
     "broke": [
-     "power outage",
+     "static",
      "one bad shot",
      "short day"
     ],
-    "standing": "luck pile (broke on power outage, one bad shot, short day)"
+    "standing": "luck pile (broke on static, one bad shot, short day)"
    }
   },
   {
@@ -5034,8 +5150,8 @@
    "eq": "curve",
    "lens": "q1 Regular",
    "stat": 0.02499,
-   "bar": 0.0717975275132956,
-   "percentile": 2.4,
+   "bar": 0.06947793494626202,
+   "percentile": 1.6,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -5048,9 +5164,9 @@
    "stat": 0.86538,
    "bar": [
     0.7115384615384616,
-    0.9423076923076923
+    0.9327884615384615
    ],
-   "percentile": 77.6,
+   "percentile": 75.8,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -5062,10 +5178,10 @@
    "lens": "q3 Superposed |\u03b8|",
    "stat": 1.6006,
    "bar": [
-    1.3180069741102585,
-    2.021265381902367
+    1.3500034151283922,
+    2.0069737271732726
    ],
-   "percentile": 26.4,
+   "percentile": 24.8,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -5077,8 +5193,8 @@
    "lens": "q4 Inverse \u2212\u03b8",
    "stat": 1.72479,
    "bar": [
-    -1.5481505623548553,
-    1.3439619875960167
+    -1.4987362373821413,
+    1.59201721198646
    ],
    "percentile": 100.0,
    "passed": true,
@@ -5105,8 +5221,8 @@
    "eq": "flat",
    "lens": "q1 Regular",
    "stat": 0.04576,
-   "bar": 0.08247562334867467,
-   "percentile": 69.0,
+   "bar": 0.08665418869448142,
+   "percentile": 72.2,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -5118,10 +5234,10 @@
    "lens": "q2 Quarter turn",
    "stat": 0.69231,
    "bar": [
-    0.5961538461538461,
-    0.8750961538461538
+    0.6054807692307692,
+    0.8846153846153846
    ],
-   "percentile": 16.8,
+   "percentile": 15.0,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -5133,10 +5249,10 @@
    "lens": "q3 Superposed |\u03b8|",
    "stat": 1.11244,
    "bar": [
-    1.0394611855175315,
-    1.8773451256165878
+    1.0836340770736792,
+    1.8963551788400987
    ],
-   "percentile": 1.6,
+   "percentile": 0.8,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -5148,12 +5264,12 @@
    "lens": "q4 Inverse \u2212\u03b8",
    "stat": -0.03012,
    "bar": [
-    -1.3657933857846645,
-    1.6046459463311629
+    -1.4746320753947888,
+    1.637246721794392
    ],
-   "percentile": 49.2,
+   "percentile": 48.6,
    "passed": false,
-   "fake_arm_passed": true,
+   "fake_arm_passed": false,
    "sided": "both"
   },
   {
@@ -5162,8 +5278,8 @@
    "eq": "curve",
    "lens": "q1 Regular",
    "stat": 0.04397,
-   "bar": 0.07814776508411082,
-   "percentile": 70.2,
+   "bar": 0.07863683952710311,
+   "percentile": 66.0,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -5175,10 +5291,10 @@
    "lens": "q2 Quarter turn",
    "stat": 0.69231,
    "bar": [
-    0.6153846153846154,
+    0.6346153846153846,
     0.8846153846153846
    ],
-   "percentile": 6.6,
+   "percentile": 5.2,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -5190,8 +5306,8 @@
    "lens": "q3 Superposed |\u03b8|",
    "stat": 1.09728,
    "bar": [
-    1.0912496042537423,
-    1.9018994904493014
+    1.0900160025375234,
+    1.9668973935075424
    ],
    "percentile": 0.6,
    "passed": false,
@@ -5205,10 +5321,10 @@
    "lens": "q4 Inverse \u2212\u03b8",
    "stat": -0.02469,
    "bar": [
-    -1.5645135885281682,
-    1.7291035520853957
+    -1.5443099744946887,
+    1.4440370500447879
    ],
-   "percentile": 48.2,
+   "percentile": 47.4,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -5219,8 +5335,8 @@
    "eq": "flat",
    "lens": "q1 Regular",
    "stat": 0.01978,
-   "bar": 0.10135241452790617,
-   "percentile": 10.4,
+   "bar": 0.10205061700367934,
+   "percentile": 10.6,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -5232,8 +5348,8 @@
    "lens": "q2 Quarter turn",
    "stat": 0.54324,
    "bar": [
-    0.5493175675675676,
-    0.6493310810810811
+    0.5486486486486486,
+    0.6472972972972973
    ],
    "percentile": 0.2,
    "passed": true,
@@ -5260,8 +5376,8 @@
    "lens": "q3 Superposed |\u03b8|",
    "stat": 0.3515,
    "bar": [
-    0.33881970203058215,
-    0.7268597566787213
+    0.336121009974519,
+    0.7340495171606793
    ],
    "percentile": 1.0,
    "passed": false,
@@ -5275,8 +5391,8 @@
    "lens": "q4 Inverse \u2212\u03b8",
    "stat": -1.34646,
    "bar": [
-    -0.4806160610390098,
-    0.42611020838196
+    -0.47207326520282644,
+    0.4172984848294794
    ],
    "percentile": 0.0,
    "passed": true,
@@ -5302,7 +5418,7 @@
    "eq": "curve",
    "lens": "q1 Regular",
    "stat": 0.01985,
-   "bar": 0.1046424566270514,
+   "bar": 0.10549745925944146,
    "percentile": 11.2,
    "passed": false,
    "fake_arm_passed": false,
@@ -5315,10 +5431,10 @@
    "lens": "q2 Quarter turn",
    "stat": 0.54459,
    "bar": [
-    0.5493175675675676,
-    0.6466283783783784
+    0.549304054054054,
+    0.6513648648648649
    ],
-   "percentile": 0.4,
+   "percentile": 0.2,
    "passed": true,
    "fake_arm_passed": false,
    "sided": "both",
@@ -5345,8 +5461,8 @@
    "lens": "q3 Superposed |\u03b8|",
    "stat": 0.37542,
    "bar": [
-    0.34938884505894285,
-    0.7929168255875666
+    0.3532927849023364,
+    0.8035685631968471
    ],
    "percentile": 1.2,
    "passed": false,
@@ -5360,8 +5476,8 @@
    "lens": "q4 Inverse \u2212\u03b8",
    "stat": -1.36963,
    "bar": [
-    -0.4109956977025602,
-    0.4648591320525107
+    -0.42379015857183644,
+    0.44528999263096897
    ],
    "percentile": 0.0,
    "passed": true,
@@ -5388,10 +5504,10 @@
    "eq": "flat",
    "lens": "q1 Regular",
    "stat": 0.03342,
-   "bar": 0.0758815088742609,
-   "percentile": 32.4,
+   "bar": 0.07202560881765208,
+   "percentile": 32.6,
    "passed": false,
-   "fake_arm_passed": false,
+   "fake_arm_passed": true,
    "sided": "up"
   },
   {
@@ -5401,10 +5517,10 @@
    "lens": "q2 Quarter turn",
    "stat": 0.86538,
    "bar": [
-    0.7115384615384616,
-    0.9423076923076923
+    0.6633653846153846,
+    0.9327884615384615
    ],
-   "percentile": 79.0,
+   "percentile": 78.2,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -5416,10 +5532,10 @@
    "lens": "q3 Superposed |\u03b8|",
    "stat": 1.5516,
    "bar": [
-    1.3260745015958757,
-    2.0365136689836936
+    1.3607223075261317,
+    2.031280923510481
    ],
-   "percentile": 18.8,
+   "percentile": 17.8,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -5431,8 +5547,8 @@
    "lens": "q4 Inverse \u2212\u03b8",
    "stat": 1.93129,
    "bar": [
-    -1.5393131800337745,
-    1.7717706718599047
+    -1.6493324044266793,
+    1.5343729588077477
    ],
    "percentile": 99.8,
    "passed": true,
@@ -5458,8 +5574,8 @@
    "eq": "curve",
    "lens": "q1 Regular",
    "stat": 0.02688,
-   "bar": 0.08094507403011834,
-   "percentile": 5.4,
+   "bar": 0.07279861833505101,
+   "percentile": 4.4,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -5471,10 +5587,10 @@
    "lens": "q2 Quarter turn",
    "stat": 0.84615,
    "bar": [
-    0.7210576923076923,
+    0.7018269230769231,
     0.9423076923076923
    ],
-   "percentile": 50.2,
+   "percentile": 55.0,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -5486,8 +5602,8 @@
    "lens": "q3 Superposed |\u03b8|",
    "stat": 1.54391,
    "bar": [
-    1.2883907003455384,
-    1.9834248102937788
+    1.2916519800419137,
+    2.0106954428929718
    ],
    "percentile": 21.8,
    "passed": false,
@@ -5501,8 +5617,8 @@
    "lens": "q4 Inverse \u2212\u03b8",
    "stat": 1.96659,
    "bar": [
-    -1.3716746629818868,
-    1.463354772792107
+    -1.3791044882413641,
+    1.4501929916406573
    ],
    "percentile": 100.0,
    "passed": true,
@@ -5530,10 +5646,10 @@
    "eq": "flat",
    "lens": "q1 Regular",
    "stat": 0.04587,
-   "bar": 0.08427679301546508,
+   "bar": 0.09031337391535056,
    "percentile": 50.6,
    "passed": false,
-   "fake_arm_passed": false,
+   "fake_arm_passed": true,
    "sided": "up"
   },
   {
@@ -5543,12 +5659,12 @@
    "lens": "q2 Quarter turn",
    "stat": 0.84615,
    "bar": [
-    0.7402884615384615,
-    0.97125
+    0.7307692307692307,
+    0.9615384615384616
    ],
-   "percentile": 30.4,
+   "percentile": 31.6,
    "passed": false,
-   "fake_arm_passed": true,
+   "fake_arm_passed": false,
    "sided": "both"
   },
   {
@@ -5558,10 +5674,10 @@
    "lens": "q3 Superposed |\u03b8|",
    "stat": 1.45829,
    "bar": [
-    1.3515087712333977,
-    2.0494331045139873
+    1.3769436954032095,
+    2.0382838115220605
    ],
-   "percentile": 3.6,
+   "percentile": 4.6,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -5573,24 +5689,25 @@
    "lens": "q4 Inverse \u2212\u03b8",
    "stat": 1.92465,
    "bar": [
-    -1.3729349055756468,
-    1.683437956802341
+    -1.7858684896896018,
+    1.5463781748677594
    ],
-   "percentile": 100.0,
+   "percentile": 99.8,
    "passed": true,
    "fake_arm_passed": false,
    "sided": "both",
    "max": {
     "jinxes": {
-     "power outage": true,
+     "power outage": false,
      "static": true,
      "one bad shot": false,
      "short day": true
     },
     "broke": [
+     "power outage",
      "one bad shot"
     ],
-    "standing": "luck pile (broke on one bad shot)"
+    "standing": "luck pile (broke on power outage, one bad shot)"
    }
   },
   {
@@ -5599,8 +5716,8 @@
    "eq": "curve",
    "lens": "q1 Regular",
    "stat": 0.05047,
-   "bar": 0.09327676136519313,
-   "percentile": 56.4,
+   "bar": 0.09659944466709053,
+   "percentile": 58.4,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -5613,9 +5730,9 @@
    "stat": 0.86538,
    "bar": [
     0.75,
-    0.9615384615384616
+    0.9807692307692307
    ],
-   "percentile": 33.0,
+   "percentile": 32.4,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -5627,10 +5744,10 @@
    "lens": "q3 Superposed |\u03b8|",
    "stat": 1.40143,
    "bar": [
-    1.3716801191324905,
-    2.001469415670061
+    1.3248123321211027,
+    2.003352330472057
    ],
-   "percentile": 1.2,
+   "percentile": 2.2,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -5642,10 +5759,10 @@
    "lens": "q4 Inverse \u2212\u03b8",
    "stat": 1.94129,
    "bar": [
-    -1.5196163521746513,
-    1.6651421134430533
+    -1.4211521356693868,
+    1.638422487590794
    ],
-   "percentile": 100.0,
+   "percentile": 99.8,
    "passed": true,
    "fake_arm_passed": false,
    "sided": "both",
@@ -5669,8 +5786,8 @@
    "eq": "flat",
    "lens": "q1 Regular",
    "stat": 0.03903,
-   "bar": 0.07045849442674501,
-   "percentile": 50.0,
+   "bar": 0.06695871823482759,
+   "percentile": 53.8,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -5683,9 +5800,9 @@
    "stat": 0.76923,
    "bar": [
     0.6730769230769231,
-    0.9230769230769231
+    0.9038461538461539
    ],
-   "percentile": 20.6,
+   "percentile": 16.8,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -5697,8 +5814,8 @@
    "lens": "q3 Superposed |\u03b8|",
    "stat": 1.4593,
    "bar": [
-    1.4781994202751891,
-    2.284894086536711
+    1.4601183288359079,
+    2.27021572585365
    ],
    "percentile": 0.6,
    "passed": true,
@@ -5706,16 +5823,17 @@
    "sided": "both",
    "max": {
     "jinxes": {
-     "power outage": true,
+     "power outage": false,
      "static": true,
      "one bad shot": false,
      "short day": false
     },
     "broke": [
+     "power outage",
      "one bad shot",
      "short day"
     ],
-    "standing": "luck pile (broke on one bad shot, short day)"
+    "standing": "luck pile (broke on power outage, one bad shot, short day)"
    }
   },
   {
@@ -5725,8 +5843,8 @@
    "lens": "q4 Inverse \u2212\u03b8",
    "stat": 3.13573,
    "bar": [
-    -1.3777181149882,
-    1.5795144692752152
+    -1.5163283154299927,
+    1.5419966373092948
    ],
    "percentile": 100.0,
    "passed": true,
@@ -5752,8 +5870,8 @@
    "eq": "curve",
    "lens": "q1 Regular",
    "stat": 0.04197,
-   "bar": 0.07383319251119803,
-   "percentile": 54.8,
+   "bar": 0.0748136487604004,
+   "percentile": 55.6,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "up"
@@ -5765,10 +5883,10 @@
    "lens": "q2 Quarter turn",
    "stat": 0.78846,
    "bar": [
-    0.6923076923076923,
+    0.6730769230769231,
     0.9230769230769231
    ],
-   "percentile": 24.2,
+   "percentile": 24.4,
    "passed": false,
    "fake_arm_passed": false,
    "sided": "both"
@@ -5780,26 +5898,27 @@
    "lens": "q3 Superposed |\u03b8|",
    "stat": 1.39556,
    "bar": [
-    1.461792275866806,
-    2.2091318924595256
+    1.4213702030948594,
+    2.2377107082866274
    ],
-   "percentile": 0.0,
+   "percentile": 0.2,
    "passed": true,
    "fake_arm_passed": false,
    "sided": "both",
    "max": {
     "jinxes": {
      "power outage": true,
-     "static": true,
+     "static": false,
      "one bad shot": false,
      "short day": false,
      "eq nudge": true
     },
     "broke": [
+     "static",
      "one bad shot",
      "short day"
     ],
-    "standing": "luck pile (broke on one bad shot, short day)"
+    "standing": "luck pile (broke on static, one bad shot, short day)"
    }
   },
   {
@@ -5809,8 +5928,8 @@
    "lens": "q4 Inverse \u2212\u03b8",
    "stat": 3.22002,
    "bar": [
-    -1.6562685152459038,
-    1.2850948768460992
+    -1.4365990994453517,
+    1.3275234334809272
    ],
    "percentile": 100.0,
    "passed": true,

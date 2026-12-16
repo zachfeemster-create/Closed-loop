@@ -1,6 +1,6 @@
 {
  "kind": "nightly",
- "ran_at": "2026-12-16T03:44:42+00:00",
+ "ran_at": "2026-12-16T18:57:06+00:00",
  "feeds_ok": [
   "fred",
   "worldbank",
@@ -13,45 +13,50 @@
  ],
  "notes": [],
  "headlines": [
-  "New JUNO paper on arXiv: Impact of light sterile neutrinos in JUNO and the mass ordering determination (2612.23152v1, 2026-12-14). Check it against the locked \u0394m\u00b221 bet.",
-  "Survivor: FRED PAYEMS | q4 Inverse \u2212\u03b8 | curve (sturdy (Max couldn't break it)), held 23 night(s) running.",
-  "Survivor: FRED VIXCLS | q4 Inverse \u2212\u03b8 | curve (sturdy (Max couldn't break it)), held 5 night(s) running.",
-  "Survivor: WSPR 15m | q4 Inverse \u2212\u03b8 | curve (sturdy (Max couldn't break it)), held 2 night(s) running.",
-  "Survivor: FRED INDPRO | q4 Inverse \u2212\u03b8 | flat (sturdy (Max couldn't break it)), held 9 night(s) running.",
-  "Survivor: FRED INDPRO | q4 Inverse \u2212\u03b8 | curve (sturdy (Max couldn't break it)), held 48 night(s) running.",
-  "Survivor: FRED T10Y2Y | q4 Inverse \u2212\u03b8 | flat (sturdy (Max couldn't break it)), held 4 night(s) running.",
-  "Luck pile: WB growth Mexico | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on power outage, static, one bad shot, short day).",
-  "Luck pile: WB growth Mexico | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on one bad shot, short day, eq nudge).",
+  "Survivor: FRED PAYEMS | q4 Inverse \u2212\u03b8 | flat (sturdy (Max couldn't break it)), held 1 night(s) running.",
+  "Survivor: FRED VIXCLS | q3 Superposed |\u03b8| | flat (sturdy (Max couldn't break it)), held 1 night(s) running.",
+  "Survivor: FRED VIXCLS | q3 Superposed |\u03b8| | curve (sturdy (Max couldn't break it)), held 1 night(s) running.",
+  "Survivor: FRED VIXCLS | q4 Inverse \u2212\u03b8 | curve (sturdy (Max couldn't break it)), held 6 night(s) running.",
+  "Survivor: WSPR 30m | q4 Inverse \u2212\u03b8 | flat (sturdy (Max couldn't break it)), held 1 night(s) running.",
+  "Survivor: WSPR 30m | q4 Inverse \u2212\u03b8 | curve (sturdy (Max couldn't break it)), held 1 night(s) running.",
+  "Survivor: FRED INDPRO | q4 Inverse \u2212\u03b8 | flat (sturdy (Max couldn't break it)), held 10 night(s) running.",
+  "Survivor: FRED INDPRO | q4 Inverse \u2212\u03b8 | curve (sturdy (Max couldn't break it)), held 49 night(s) running.",
+  "Survivor: WSPR 40m | q4 Inverse \u2212\u03b8 | flat (sturdy (Max couldn't break it)), held 1 night(s) running.",
+  "Survivor: WSPR 40m | q4 Inverse \u2212\u03b8 | curve (sturdy (Max couldn't break it)), held 1 night(s) running.",
+  "Luck pile: WSPR 10m | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on power outage, one bad shot).",
+  "Luck pile: WSPR 10m | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on one bad shot).",
+  "Luck pile: WB growth Mexico | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on one bad shot, short day).",
+  "Luck pile: WB growth Mexico | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on one bad shot, short day).",
   "Luck pile: FRED PAYEMS | q3 Superposed |\u03b8| | flat: luck pile (broke on short day).",
-  "Luck pile: FRED PAYEMS | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on power outage).",
   "Luck pile: FRED PAYEMS | q2 Quarter turn | curve: luck pile (broke on power outage, short day).",
   "Luck pile: FRED PAYEMS | q3 Superposed |\u03b8| | curve: luck pile (broke on short day).",
-  "Luck pile: WB growth Indonesia | q3 Superposed |\u03b8| | flat: luck pile (broke on short day).",
+  "Luck pile: FRED PAYEMS | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on power outage).",
+  "Luck pile: WB growth Indonesia | q3 Superposed |\u03b8| | flat: luck pile (broke on power outage, static, short day).",
   "Luck pile: WB growth Indonesia | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on one bad shot).",
-  "Luck pile: WB growth Indonesia | q3 Superposed |\u03b8| | curve: luck pile (broke on static, short day).",
+  "Luck pile: WB growth Indonesia | q3 Superposed |\u03b8| | curve: luck pile (broke on short day).",
   "Luck pile: WB growth Indonesia | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on one bad shot).",
-  "Luck pile: FRED VIXCLS | q3 Superposed |\u03b8| | flat: luck pile (broke on static).",
   "Luck pile: FRED VIXCLS | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on power outage).",
-  "Luck pile: FRED VIXCLS | q3 Superposed |\u03b8| | curve: luck pile (broke on static).",
   "Luck pile: FRED UNRATE | q3 Superposed |\u03b8| | flat: luck pile (broke on short day).",
   "Luck pile: FRED UNRATE | q4 Inverse \u2212\u03b8 | flat: frame trip (fake arm passed).",
-  "Luck pile: FRED UNRATE | q2 Quarter turn | curve: luck pile (broke on short day).",
+  "Luck pile: FRED UNRATE | q2 Quarter turn | curve: luck pile (broke on power outage, short day).",
   "Luck pile: FRED UNRATE | q3 Superposed |\u03b8| | curve: luck pile (broke on short day).",
-  "Luck pile: FRED UNRATE | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on short day).",
-  "Luck pile: WB growth United States | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on static, one bad shot, short day).",
+  "Luck pile: FRED UNRATE | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on power outage, short day).",
+  "Luck pile: WB growth United States | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on power outage, one bad shot, short day).",
   "Luck pile: WSPR 15m | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on one bad shot).",
+  "Luck pile: WSPR 15m | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on one bad shot).",
+  "Luck pile: WSPR 80m | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on one bad shot).",
+  "Luck pile: WSPR 80m | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on one bad shot).",
   "Luck pile: WB growth United Kingdom | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on one bad shot, short day).",
-  "Luck pile: WB growth United Kingdom | q3 Superposed |\u03b8| | curve: luck pile (broke on one bad shot, short day, eq nudge).",
   "Luck pile: WB growth United Kingdom | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on one bad shot, short day).",
   "Luck pile: FRED INDPRO | q3 Superposed |\u03b8| | flat: luck pile (broke on static, one bad shot, short day).",
-  "Luck pile: FRED INDPRO | q3 Superposed |\u03b8| | curve: luck pile (broke on static, short day).",
-  "Luck pile: WSPR 17m | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on one bad shot).",
-  "Luck pile: WSPR 17m | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on one bad shot).",
+  "Luck pile: FRED INDPRO | q2 Quarter turn | curve: luck pile (broke on one bad shot, short day).",
+  "Luck pile: FRED INDPRO | q3 Superposed |\u03b8| | curve: luck pile (broke on static, one bad shot, short day).",
+  "Luck pile: WSPR 17m | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on static).",
+  "Luck pile: FRED T10Y2Y | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on static).",
   "Luck pile: FRED T10Y2Y | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on static).",
   "Luck pile: WSPR 20m | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on one bad shot).",
-  "Luck pile: WSPR 20m | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on one bad shot, eq nudge).",
-  "Luck pile: WB growth India | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on static, one bad shot, short day).",
-  "Luck pile: WB growth Korea, Rep. | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on power outage, one bad shot, short day).",
+  "Luck pile: WSPR 20m | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on one bad shot).",
+  "Luck pile: WB growth Korea, Rep. | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on static, one bad shot, short day).",
   "Luck pile: WB growth Korea, Rep. | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on one bad shot, short day).",
   "Luck pile: FRED DCOILWTICO | q2 Quarter turn | flat: luck pile (broke on power outage, short day).",
   "Luck pile: FRED DCOILWTICO | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on one bad shot, short day).",
@@ -59,25 +64,24 @@
   "Luck pile: FRED DCOILWTICO | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on one bad shot, short day).",
   "Luck pile: WB growth Canada | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on one bad shot, short day).",
   "Luck pile: WB growth Canada | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on power outage, one bad shot, short day).",
-  "Luck pile: WB growth Germany | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on one bad shot).",
+  "Luck pile: WB growth Germany | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on power outage, one bad shot).",
   "Luck pile: WB growth Germany | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on one bad shot).",
-  "Luck pile: WB growth France | q3 Superposed |\u03b8| | flat: luck pile (broke on one bad shot, short day).",
+  "Luck pile: WB growth France | q3 Superposed |\u03b8| | flat: luck pile (broke on power outage, one bad shot, short day).",
   "Luck pile: WB growth France | q4 Inverse \u2212\u03b8 | flat: luck pile (broke on one bad shot, short day).",
-  "Luck pile: WB growth France | q3 Superposed |\u03b8| | curve: luck pile (broke on one bad shot, short day).",
+  "Luck pile: WB growth France | q3 Superposed |\u03b8| | curve: luck pile (broke on static, one bad shot, short day).",
   "Luck pile: WB growth France | q4 Inverse \u2212\u03b8 | curve: luck pile (broke on short day).",
-  "Dropped: FRED VIXCLS | q3 Superposed |\u03b8| | curve stopped surviving after 15 night(s).",
-  "Dropped: FRED PAYEMS | q4 Inverse \u2212\u03b8 | flat stopped surviving after 9 night(s).",
-  "Dropped: FRED VIXCLS | q4 Inverse \u2212\u03b8 | flat stopped surviving after 5 night(s).",
-  "Dropped: FRED VIXCLS | q3 Superposed |\u03b8| | flat stopped surviving after 1 night(s)."
+  "Dropped: FRED PAYEMS | q4 Inverse \u2212\u03b8 | curve stopped surviving after 23 night(s).",
+  "Dropped: FRED T10Y2Y | q4 Inverse \u2212\u03b8 | flat stopped surviving after 4 night(s).",
+  "Dropped: WSPR 15m | q4 Inverse \u2212\u03b8 | curve stopped surviving after 2 night(s)."
  ],
  "fresh_rows": {
   "FRED UNRATE": 0,
-  "FRED INDPRO": 0,
+  "FRED INDPRO": 1,
   "FRED CPIAUCSL": 0,
   "FRED PAYEMS": 0,
   "FRED HOUST": 0,
-  "FRED DGS10": 1,
-  "FRED T10Y2Y": 1,
+  "FRED DGS10": 0,
+  "FRED T10Y2Y": 0,
   "FRED DCOILWTICO": 0,
   "FRED VIXCLS": 1,
   "WB growth Australia": 0,
@@ -111,6 +115,22 @@
    "dataset": "D06",
    "name": "FRED PAYEMS",
    "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "flat",
+   "percentile": 0.0,
+   "standing": "sturdy (Max couldn't break it)"
+  },
+  {
+   "dataset": "D09",
+   "name": "FRED VIXCLS",
+   "lens": "q3 Superposed |\u03b8|",
+   "eq": "flat",
+   "percentile": 0.0,
+   "standing": "sturdy (Max couldn't break it)"
+  },
+  {
+   "dataset": "D09",
+   "name": "FRED VIXCLS",
+   "lens": "q3 Superposed |\u03b8|",
    "eq": "curve",
    "percentile": 0.0,
    "standing": "sturdy (Max couldn't break it)"
@@ -124,11 +144,19 @@
    "standing": "sturdy (Max couldn't break it)"
   },
   {
-   "dataset": "D15",
-   "name": "WSPR 15m",
+   "dataset": "D12",
+   "name": "WSPR 30m",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "flat",
+   "percentile": 100.0,
+   "standing": "sturdy (Max couldn't break it)"
+  },
+  {
+   "dataset": "D12",
+   "name": "WSPR 30m",
    "lens": "q4 Inverse \u2212\u03b8",
    "eq": "curve",
-   "percentile": 0.0,
+   "percentile": 100.0,
    "standing": "sturdy (Max couldn't break it)"
   },
   {
@@ -148,22 +176,46 @@
    "standing": "sturdy (Max couldn't break it)"
   },
   {
-   "dataset": "D24",
-   "name": "FRED T10Y2Y",
+   "dataset": "D21",
+   "name": "WSPR 40m",
    "lens": "q4 Inverse \u2212\u03b8",
    "eq": "flat",
+   "percentile": 100.0,
+   "standing": "sturdy (Max couldn't break it)"
+  },
+  {
+   "dataset": "D21",
+   "name": "WSPR 40m",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "curve",
    "percentile": 100.0,
    "standing": "sturdy (Max couldn't break it)"
   }
  ],
  "luck_pile": [
   {
+   "dataset": "D02",
+   "name": "WSPR 10m",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "flat",
+   "percentile": 99.6,
+   "why": "luck pile (broke on power outage, one bad shot)"
+  },
+  {
+   "dataset": "D02",
+   "name": "WSPR 10m",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "curve",
+   "percentile": 99.8,
+   "why": "luck pile (broke on one bad shot)"
+  },
+  {
    "dataset": "D03",
    "name": "WB growth Mexico",
    "lens": "q4 Inverse \u2212\u03b8",
    "eq": "flat",
    "percentile": 99.8,
-   "why": "luck pile (broke on power outage, static, one bad shot, short day)"
+   "why": "luck pile (broke on one bad shot, short day)"
   },
   {
    "dataset": "D03",
@@ -171,7 +223,7 @@
    "lens": "q4 Inverse \u2212\u03b8",
    "eq": "curve",
    "percentile": 99.6,
-   "why": "luck pile (broke on one bad shot, short day, eq nudge)"
+   "why": "luck pile (broke on one bad shot, short day)"
   },
   {
    "dataset": "D06",
@@ -180,14 +232,6 @@
    "eq": "flat",
    "percentile": 0.0,
    "why": "luck pile (broke on short day)"
-  },
-  {
-   "dataset": "D06",
-   "name": "FRED PAYEMS",
-   "lens": "q4 Inverse \u2212\u03b8",
-   "eq": "flat",
-   "percentile": 0.0,
-   "why": "luck pile (broke on power outage)"
   },
   {
    "dataset": "D06",
@@ -206,12 +250,20 @@
    "why": "luck pile (broke on short day)"
   },
   {
+   "dataset": "D06",
+   "name": "FRED PAYEMS",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "curve",
+   "percentile": 0.0,
+   "why": "luck pile (broke on power outage)"
+  },
+  {
    "dataset": "D07",
    "name": "WB growth Indonesia",
    "lens": "q3 Superposed |\u03b8|",
    "eq": "flat",
    "percentile": 0.0,
-   "why": "luck pile (broke on short day)"
+   "why": "luck pile (broke on power outage, static, short day)"
   },
   {
    "dataset": "D07",
@@ -227,7 +279,7 @@
    "lens": "q3 Superposed |\u03b8|",
    "eq": "curve",
    "percentile": 0.0,
-   "why": "luck pile (broke on static, short day)"
+   "why": "luck pile (broke on short day)"
   },
   {
    "dataset": "D07",
@@ -240,26 +292,10 @@
   {
    "dataset": "D09",
    "name": "FRED VIXCLS",
-   "lens": "q3 Superposed |\u03b8|",
-   "eq": "flat",
-   "percentile": 0.0,
-   "why": "luck pile (broke on static)"
-  },
-  {
-   "dataset": "D09",
-   "name": "FRED VIXCLS",
    "lens": "q4 Inverse \u2212\u03b8",
    "eq": "flat",
    "percentile": 100.0,
    "why": "luck pile (broke on power outage)"
-  },
-  {
-   "dataset": "D09",
-   "name": "FRED VIXCLS",
-   "lens": "q3 Superposed |\u03b8|",
-   "eq": "curve",
-   "percentile": 0.0,
-   "why": "luck pile (broke on static)"
   },
   {
    "dataset": "D13",
@@ -283,7 +319,7 @@
    "lens": "q2 Quarter turn",
    "eq": "curve",
    "percentile": 0.0,
-   "why": "luck pile (broke on short day)"
+   "why": "luck pile (broke on power outage, short day)"
   },
   {
    "dataset": "D13",
@@ -299,7 +335,7 @@
    "lens": "q4 Inverse \u2212\u03b8",
    "eq": "curve",
    "percentile": 100.0,
-   "why": "luck pile (broke on short day)"
+   "why": "luck pile (broke on power outage, short day)"
   },
   {
    "dataset": "D14",
@@ -307,7 +343,7 @@
    "lens": "q4 Inverse \u2212\u03b8",
    "eq": "flat",
    "percentile": 99.4,
-   "why": "luck pile (broke on static, one bad shot, short day)"
+   "why": "luck pile (broke on power outage, one bad shot, short day)"
   },
   {
    "dataset": "D15",
@@ -318,20 +354,36 @@
    "why": "luck pile (broke on one bad shot)"
   },
   {
+   "dataset": "D15",
+   "name": "WSPR 15m",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "curve",
+   "percentile": 0.0,
+   "why": "luck pile (broke on one bad shot)"
+  },
+  {
+   "dataset": "D16",
+   "name": "WSPR 80m",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "flat",
+   "percentile": 100.0,
+   "why": "luck pile (broke on one bad shot)"
+  },
+  {
+   "dataset": "D16",
+   "name": "WSPR 80m",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "curve",
+   "percentile": 100.0,
+   "why": "luck pile (broke on one bad shot)"
+  },
+  {
    "dataset": "D17",
    "name": "WB growth United Kingdom",
    "lens": "q4 Inverse \u2212\u03b8",
    "eq": "flat",
    "percentile": 100.0,
    "why": "luck pile (broke on one bad shot, short day)"
-  },
-  {
-   "dataset": "D17",
-   "name": "WB growth United Kingdom",
-   "lens": "q3 Superposed |\u03b8|",
-   "eq": "curve",
-   "percentile": 0.6,
-   "why": "luck pile (broke on one bad shot, short day, eq nudge)"
   },
   {
    "dataset": "D17",
@@ -352,26 +404,34 @@
   {
    "dataset": "D19",
    "name": "FRED INDPRO",
+   "lens": "q2 Quarter turn",
+   "eq": "curve",
+   "percentile": 0.2,
+   "why": "luck pile (broke on one bad shot, short day)"
+  },
+  {
+   "dataset": "D19",
+   "name": "FRED INDPRO",
    "lens": "q3 Superposed |\u03b8|",
    "eq": "curve",
-   "percentile": 0.0,
-   "why": "luck pile (broke on static, short day)"
-  },
-  {
-   "dataset": "D23",
-   "name": "WSPR 17m",
-   "lens": "q4 Inverse \u2212\u03b8",
-   "eq": "flat",
-   "percentile": 0.0,
-   "why": "luck pile (broke on one bad shot)"
+   "percentile": 0.2,
+   "why": "luck pile (broke on static, one bad shot, short day)"
   },
   {
    "dataset": "D23",
    "name": "WSPR 17m",
    "lens": "q4 Inverse \u2212\u03b8",
    "eq": "curve",
-   "percentile": 0.0,
-   "why": "luck pile (broke on one bad shot)"
+   "percentile": 0.2,
+   "why": "luck pile (broke on static)"
+  },
+  {
+   "dataset": "D24",
+   "name": "FRED T10Y2Y",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "flat",
+   "percentile": 100.0,
+   "why": "luck pile (broke on static)"
   },
   {
    "dataset": "D24",
@@ -386,7 +446,7 @@
    "name": "WSPR 20m",
    "lens": "q4 Inverse \u2212\u03b8",
    "eq": "flat",
-   "percentile": 0.0,
+   "percentile": 100.0,
    "why": "luck pile (broke on one bad shot)"
   },
   {
@@ -394,24 +454,16 @@
    "name": "WSPR 20m",
    "lens": "q4 Inverse \u2212\u03b8",
    "eq": "curve",
-   "percentile": 0.0,
-   "why": "luck pile (broke on one bad shot, eq nudge)"
-  },
-  {
-   "dataset": "D27",
-   "name": "WB growth India",
-   "lens": "q4 Inverse \u2212\u03b8",
-   "eq": "curve",
-   "percentile": 99.4,
-   "why": "luck pile (broke on static, one bad shot, short day)"
+   "percentile": 100.0,
+   "why": "luck pile (broke on one bad shot)"
   },
   {
    "dataset": "D29",
    "name": "WB growth Korea, Rep.",
    "lens": "q4 Inverse \u2212\u03b8",
    "eq": "flat",
-   "percentile": 99.6,
-   "why": "luck pile (broke on power outage, one bad shot, short day)"
+   "percentile": 100.0,
+   "why": "luck pile (broke on static, one bad shot, short day)"
   },
   {
    "dataset": "D29",
@@ -442,7 +494,7 @@
    "name": "FRED DCOILWTICO",
    "lens": "q2 Quarter turn",
    "eq": "curve",
-   "percentile": 0.4,
+   "percentile": 0.2,
    "why": "luck pile (broke on static, short day, eq nudge)"
   },
   {
@@ -474,15 +526,15 @@
    "name": "WB growth Germany",
    "lens": "q4 Inverse \u2212\u03b8",
    "eq": "flat",
-   "percentile": 100.0,
-   "why": "luck pile (broke on one bad shot)"
+   "percentile": 99.8,
+   "why": "luck pile (broke on power outage, one bad shot)"
   },
   {
    "dataset": "D33",
    "name": "WB growth Germany",
    "lens": "q4 Inverse \u2212\u03b8",
    "eq": "curve",
-   "percentile": 100.0,
+   "percentile": 99.8,
    "why": "luck pile (broke on one bad shot)"
   },
   {
@@ -491,7 +543,7 @@
    "lens": "q3 Superposed |\u03b8|",
    "eq": "flat",
    "percentile": 0.6,
-   "why": "luck pile (broke on one bad shot, short day)"
+   "why": "luck pile (broke on power outage, one bad shot, short day)"
   },
   {
    "dataset": "D34",
@@ -506,8 +558,8 @@
    "name": "WB growth France",
    "lens": "q3 Superposed |\u03b8|",
    "eq": "curve",
-   "percentile": 0.0,
-   "why": "luck pile (broke on one bad shot, short day)"
+   "percentile": 0.2,
+   "why": "luck pile (broke on static, one bad shot, short day)"
   },
   {
    "dataset": "D34",
@@ -526,7 +578,7 @@
   },
   "D02": {
    "name": "WSPR 10m",
-   "passes": 0,
+   "passes": 2,
    "passes_after_correction": 0
   },
   "D03": {
@@ -576,8 +628,8 @@
   },
   "D12": {
    "name": "WSPR 30m",
-   "passes": 0,
-   "passes_after_correction": 0
+   "passes": 2,
+   "passes_after_correction": 2
   },
   "D13": {
    "name": "FRED UNRATE",
@@ -596,12 +648,12 @@
   },
   "D16": {
    "name": "WSPR 80m",
-   "passes": 0,
-   "passes_after_correction": 0
+   "passes": 2,
+   "passes_after_correction": 2
   },
   "D17": {
    "name": "WB growth United Kingdom",
-   "passes": 3,
+   "passes": 2,
    "passes_after_correction": 2
   },
   "D18": {
@@ -611,8 +663,8 @@
   },
   "D19": {
    "name": "FRED INDPRO",
-   "passes": 4,
-   "passes_after_correction": 3
+   "passes": 5,
+   "passes_after_correction": 2
   },
   "D20": {
    "name": "WB growth Brazil",
@@ -621,8 +673,8 @@
   },
   "D21": {
    "name": "WSPR 40m",
-   "passes": 0,
-   "passes_after_correction": 0
+   "passes": 2,
+   "passes_after_correction": 2
   },
   "D22": {
    "name": "FRED HOUST",
@@ -631,8 +683,8 @@
   },
   "D23": {
    "name": "WSPR 17m",
-   "passes": 2,
-   "passes_after_correction": 2
+   "passes": 1,
+   "passes_after_correction": 0
   },
   "D24": {
    "name": "FRED T10Y2Y",
@@ -651,7 +703,7 @@
   },
   "D27": {
    "name": "WB growth India",
-   "passes": 1,
+   "passes": 0,
    "passes_after_correction": 0
   },
   "D28": {
@@ -662,7 +714,7 @@
   "D29": {
    "name": "WB growth Korea, Rep.",
    "passes": 2,
-   "passes_after_correction": 1
+   "passes_after_correction": 2
   },
   "D30": {
    "name": "WB growth China",
@@ -682,116 +734,115 @@
   "D33": {
    "name": "WB growth Germany",
    "passes": 2,
-   "passes_after_correction": 2
+   "passes_after_correction": 0
   },
   "D34": {
    "name": "WB growth France",
    "passes": 4,
-   "passes_after_correction": 3
+   "passes_after_correction": 2
   }
  },
  "max_notes": [
   {
+   "step": 204,
+   "kind": "static",
+   "line": "Good thing nobody's running a blender next to the antenna.",
+   "note": "D26 / q4 Inverse \u2212\u03b8 / flat: still passes after static (percentile 100.0).",
+   "survived": true
+  },
+  {
+   "step": 204,
+   "kind": "one bad shot",
+   "line": "Glad we never take a bad shot. That'd be crazy.",
+   "note": "D26 / q4 Inverse \u2212\u03b8 / flat: BROKE after one bad shot (percentile 72.5).",
+   "survived": false
+  },
+  {
+   "step": 204,
+   "kind": "short day",
+   "line": "We'll definitely have time to finish the whole run.",
+   "note": "D26 / q4 Inverse \u2212\u03b8 / flat: still passes after short day (percentile 100.0).",
+   "survived": true
+  },
+  {
+   "step": 206,
+   "kind": "frame trip",
+   "line": "Huh. The fake one passed too. That's fine. That's totally fine.",
+   "note": "D26 / q2 Quarter turn / curve: the fake arm passed too, so this tunnel's frame is suspect; a pass here doesn't count."
+  },
+  {
+   "step": 208,
+   "kind": "power outage",
+   "line": "HEY, it's not like the power's gonna go out or anything.",
+   "note": "D26 / q4 Inverse \u2212\u03b8 / curve: still passes after power outage (percentile 100.0).",
+   "survived": true
+  },
+  {
    "step": 208,
    "kind": "static",
    "line": "Good thing nobody's running a blender next to the antenna.",
-   "note": "D26 / q4 Inverse \u2212\u03b8 / curve: still passes after static (percentile 0.0).",
+   "note": "D26 / q4 Inverse \u2212\u03b8 / curve: still passes after static (percentile 100.0).",
    "survived": true
   },
   {
    "step": 208,
    "kind": "one bad shot",
    "line": "Glad we never take a bad shot. That'd be crazy.",
-   "note": "D26 / q4 Inverse \u2212\u03b8 / curve: BROKE after one bad shot (percentile 28.5).",
+   "note": "D26 / q4 Inverse \u2212\u03b8 / curve: BROKE after one bad shot (percentile 76.0).",
    "survived": false
   },
   {
    "step": 208,
    "kind": "short day",
    "line": "We'll definitely have time to finish the whole run.",
-   "note": "D26 / q4 Inverse \u2212\u03b8 / curve: still passes after short day (percentile 0.5).",
+   "note": "D26 / q4 Inverse \u2212\u03b8 / curve: still passes after short day (percentile 100.0).",
    "survived": true
   },
   {
    "step": 208,
    "kind": "eq nudge",
    "line": "Nobody's gonna bump the knobs. Nobody ever bumps the knobs.",
-   "note": "D26 / q4 Inverse \u2212\u03b8 / curve: BROKE after eq nudge (percentile 1.0).",
-   "survived": false
+   "note": "D26 / q4 Inverse \u2212\u03b8 / curve: still passes after eq nudge (percentile 100.0).",
+   "survived": true
   },
   {
    "step": 212,
    "kind": "near miss",
    "line": "So close. Not like that's how every luck-pile story starts.",
-   "note": "D27 / q4 Inverse \u2212\u03b8 / flat sat at the 99.4th percentile, just under the bar. Watching it, not counting it."
+   "note": "D27 / q4 Inverse \u2212\u03b8 / flat sat at the 98.8th percentile, just under the bar. Watching it, not counting it."
   },
   {
    "step": 216,
-   "kind": "power outage",
-   "line": "HEY, it's not like the power's gonna go out or anything.",
-   "note": "D27 / q4 Inverse \u2212\u03b8 / curve: still passes after power outage (percentile 100.0).",
-   "survived": true
-  },
-  {
-   "step": 216,
-   "kind": "static",
-   "line": "Good thing nobody's running a blender next to the antenna.",
-   "note": "D27 / q4 Inverse \u2212\u03b8 / curve: BROKE after static (percentile 98.5).",
-   "survived": false
-  },
-  {
-   "step": 216,
-   "kind": "one bad shot",
-   "line": "Glad we never take a bad shot. That'd be crazy.",
-   "note": "D27 / q4 Inverse \u2212\u03b8 / curve: BROKE after one bad shot (percentile 64.0).",
-   "survived": false
-  },
-  {
-   "step": 216,
-   "kind": "short day",
-   "line": "We'll definitely have time to finish the whole run.",
-   "note": "D27 / q4 Inverse \u2212\u03b8 / curve: BROKE after short day (percentile 72.5).",
-   "survived": false
-  },
-  {
-   "step": 216,
-   "kind": "eq nudge",
-   "line": "Nobody's gonna bump the knobs. Nobody ever bumps the knobs.",
-   "note": "D27 / q4 Inverse \u2212\u03b8 / curve: still passes after eq nudge (percentile 100.0).",
-   "survived": true
-  },
-  {
-   "step": 216,
-   "kind": "flip",
-   "line": "Funny how the EQ moved that one. Wonder which band it was hiding in.",
-   "note": "D27 / q4 Inverse \u2212\u03b8: failed flat, passed with the EQ curve. The pattern lives in (or is hidden by) the bands you moved."
+   "kind": "near miss",
+   "line": "So close. Not like that's how every luck-pile story starts.",
+   "note": "D27 / q4 Inverse \u2212\u03b8 / curve sat at the 99.2th percentile, just under the bar. Watching it, not counting it."
   },
   {
    "step": 228,
    "kind": "power outage",
    "line": "HEY, it's not like the power's gonna go out or anything.",
-   "note": "D29 / q4 Inverse \u2212\u03b8 / flat: BROKE after power outage (percentile 99.0).",
-   "survived": false
+   "note": "D29 / q4 Inverse \u2212\u03b8 / flat: still passes after power outage (percentile 100.0).",
+   "survived": true
   },
   {
    "step": 228,
    "kind": "static",
    "line": "Good thing nobody's running a blender next to the antenna.",
-   "note": "D29 / q4 Inverse \u2212\u03b8 / flat: still passes after static (percentile 99.5).",
-   "survived": true
+   "note": "D29 / q4 Inverse \u2212\u03b8 / flat: BROKE after static (percentile 99.0).",
+   "survived": false
   },
   {
    "step": 228,
    "kind": "one bad shot",
    "line": "Glad we never take a bad shot. That'd be crazy.",
-   "note": "D29 / q4 Inverse \u2212\u03b8 / flat: BROKE after one bad shot (percentile 39.5).",
+   "note": "D29 / q4 Inverse \u2212\u03b8 / flat: BROKE after one bad shot (percentile 42.5).",
    "survived": false
   },
   {
    "step": 228,
    "kind": "short day",
    "line": "We'll definitely have time to finish the whole run.",
-   "note": "D29 / q4 Inverse \u2212\u03b8 / flat: BROKE after short day (percentile 98.5).",
+   "note": "D29 / q4 Inverse \u2212\u03b8 / flat: BROKE after short day (percentile 96.0).",
    "survived": false
   },
   {
@@ -812,7 +863,7 @@
    "step": 232,
    "kind": "one bad shot",
    "line": "Glad we never take a bad shot. That'd be crazy.",
-   "note": "D29 / q4 Inverse \u2212\u03b8 / curve: BROKE after one bad shot (percentile 48.5).",
+   "note": "D29 / q4 Inverse \u2212\u03b8 / curve: BROKE after one bad shot (percentile 42.0).",
    "survived": false
   },
   {
@@ -830,10 +881,10 @@
    "survived": true
   },
   {
-   "step": 236,
-   "kind": "frame trip",
-   "line": "Huh. The fake one passed too. That's fine. That's totally fine.",
-   "note": "D30 / q4 Inverse \u2212\u03b8 / flat: the fake arm passed too, so this tunnel's frame is suspect; a pass here doesn't count."
+   "step": 235,
+   "kind": "near miss",
+   "line": "So close. Not like that's how every luck-pile story starts.",
+   "note": "D30 / q3 Superposed |\u03b8| / flat sat at the 0.8th percentile, just under the bar. Watching it, not counting it."
   },
   {
    "step": 239,
@@ -845,14 +896,14 @@
    "step": 242,
    "kind": "power outage",
    "line": "HEY, it's not like the power's gonna go out or anything.",
-   "note": "D31 / q2 Quarter turn / flat: BROKE after power outage (percentile 9.5).",
+   "note": "D31 / q2 Quarter turn / flat: BROKE after power outage (percentile 2.5).",
    "survived": false
   },
   {
    "step": 242,
    "kind": "static",
    "line": "Good thing nobody's running a blender next to the antenna.",
-   "note": "D31 / q2 Quarter turn / flat: still passes after static (percentile 0.5).",
+   "note": "D31 / q2 Quarter turn / flat: still passes after static (percentile 0.0).",
    "survived": true
   },
   {
@@ -866,7 +917,7 @@
    "step": 242,
    "kind": "short day",
    "line": "We'll definitely have time to finish the whole run.",
-   "note": "D31 / q2 Quarter turn / flat: BROKE after short day (percentile 79.5).",
+   "note": "D31 / q2 Quarter turn / flat: BROKE after short day (percentile 76.5).",
    "survived": false
   },
   {
@@ -893,14 +944,14 @@
    "step": 244,
    "kind": "one bad shot",
    "line": "Glad we never take a bad shot. That'd be crazy.",
-   "note": "D31 / q4 Inverse \u2212\u03b8 / flat: BROKE after one bad shot (percentile 6.5).",
+   "note": "D31 / q4 Inverse \u2212\u03b8 / flat: BROKE after one bad shot (percentile 10.5).",
    "survived": false
   },
   {
    "step": 244,
    "kind": "short day",
    "line": "We'll definitely have time to finish the whole run.",
-   "note": "D31 / q4 Inverse \u2212\u03b8 / flat: BROKE after short day (percentile 64.5).",
+   "note": "D31 / q4 Inverse \u2212\u03b8 / flat: BROKE after short day (percentile 67.5).",
    "survived": false
   },
   {
@@ -914,21 +965,21 @@
    "step": 246,
    "kind": "static",
    "line": "Good thing nobody's running a blender next to the antenna.",
-   "note": "D31 / q2 Quarter turn / curve: BROKE after static (percentile 8.0).",
+   "note": "D31 / q2 Quarter turn / curve: BROKE after static (percentile 7.0).",
    "survived": false
   },
   {
    "step": 246,
    "kind": "one bad shot",
    "line": "Glad we never take a bad shot. That'd be crazy.",
-   "note": "D31 / q2 Quarter turn / curve: still passes after one bad shot (percentile 0.0).",
+   "note": "D31 / q2 Quarter turn / curve: still passes after one bad shot (percentile 0.5).",
    "survived": true
   },
   {
    "step": 246,
    "kind": "short day",
    "line": "We'll definitely have time to finish the whole run.",
-   "note": "D31 / q2 Quarter turn / curve: BROKE after short day (percentile 82.5).",
+   "note": "D31 / q2 Quarter turn / curve: BROKE after short day (percentile 82.0).",
    "survived": false
   },
   {
@@ -955,21 +1006,21 @@
    "step": 248,
    "kind": "static",
    "line": "Good thing nobody's running a blender next to the antenna.",
-   "note": "D31 / q4 Inverse \u2212\u03b8 / curve: still passes after static (percentile 0.5).",
+   "note": "D31 / q4 Inverse \u2212\u03b8 / curve: still passes after static (percentile 0.0).",
    "survived": true
   },
   {
    "step": 248,
    "kind": "one bad shot",
    "line": "Glad we never take a bad shot. That'd be crazy.",
-   "note": "D31 / q4 Inverse \u2212\u03b8 / curve: BROKE after one bad shot (percentile 9.0).",
+   "note": "D31 / q4 Inverse \u2212\u03b8 / curve: BROKE after one bad shot (percentile 8.0).",
    "survived": false
   },
   {
    "step": 248,
    "kind": "short day",
    "line": "We'll definitely have time to finish the whole run.",
-   "note": "D31 / q4 Inverse \u2212\u03b8 / curve: BROKE after short day (percentile 88.0).",
+   "note": "D31 / q4 Inverse \u2212\u03b8 / curve: BROKE after short day (percentile 89.0).",
    "survived": false
   },
   {
@@ -980,24 +1031,30 @@
    "survived": true
   },
   {
+   "step": 249,
+   "kind": "frame trip",
+   "line": "Huh. The fake one passed too. That's fine. That's totally fine.",
+   "note": "D32 / q1 Regular / flat: the fake arm passed too, so this tunnel's frame is suspect; a pass here doesn't count."
+  },
+  {
    "step": 252,
    "kind": "power outage",
    "line": "HEY, it's not like the power's gonna go out or anything.",
-   "note": "D32 / q4 Inverse \u2212\u03b8 / flat: still passes after power outage (percentile 100.0).",
+   "note": "D32 / q4 Inverse \u2212\u03b8 / flat: still passes after power outage (percentile 99.5).",
    "survived": true
   },
   {
    "step": 252,
    "kind": "static",
    "line": "Good thing nobody's running a blender next to the antenna.",
-   "note": "D32 / q4 Inverse \u2212\u03b8 / flat: still passes after static (percentile 99.5).",
+   "note": "D32 / q4 Inverse \u2212\u03b8 / flat: still passes after static (percentile 100.0).",
    "survived": true
   },
   {
    "step": 252,
    "kind": "one bad shot",
    "line": "Glad we never take a bad shot. That'd be crazy.",
-   "note": "D32 / q4 Inverse \u2212\u03b8 / flat: BROKE after one bad shot (percentile 52.0).",
+   "note": "D32 / q4 Inverse \u2212\u03b8 / flat: BROKE after one bad shot (percentile 53.5).",
    "survived": false
   },
   {
@@ -1011,28 +1068,28 @@
    "step": 256,
    "kind": "power outage",
    "line": "HEY, it's not like the power's gonna go out or anything.",
-   "note": "D32 / q4 Inverse \u2212\u03b8 / curve: BROKE after power outage (percentile 93.5).",
+   "note": "D32 / q4 Inverse \u2212\u03b8 / curve: BROKE after power outage (percentile 99.0).",
    "survived": false
   },
   {
    "step": 256,
    "kind": "static",
    "line": "Good thing nobody's running a blender next to the antenna.",
-   "note": "D32 / q4 Inverse \u2212\u03b8 / curve: still passes after static (percentile 99.5).",
+   "note": "D32 / q4 Inverse \u2212\u03b8 / curve: still passes after static (percentile 100.0).",
    "survived": true
   },
   {
    "step": 256,
    "kind": "one bad shot",
    "line": "Glad we never take a bad shot. That'd be crazy.",
-   "note": "D32 / q4 Inverse \u2212\u03b8 / curve: BROKE after one bad shot (percentile 57.0).",
+   "note": "D32 / q4 Inverse \u2212\u03b8 / curve: BROKE after one bad shot (percentile 62.0).",
    "survived": false
   },
   {
    "step": 256,
    "kind": "short day",
    "line": "We'll definitely have time to finish the whole run.",
-   "note": "D32 / q4 Inverse \u2212\u03b8 / curve: BROKE after short day (percentile 76.0).",
+   "note": "D32 / q4 Inverse \u2212\u03b8 / curve: BROKE after short day (percentile 68.5).",
    "survived": false
   },
   {
@@ -1043,17 +1100,17 @@
    "survived": true
   },
   {
-   "step": 258,
+   "step": 257,
    "kind": "frame trip",
    "line": "Huh. The fake one passed too. That's fine. That's totally fine.",
-   "note": "D33 / q2 Quarter turn / flat: the fake arm passed too, so this tunnel's frame is suspect; a pass here doesn't count."
+   "note": "D33 / q1 Regular / flat: the fake arm passed too, so this tunnel's frame is suspect; a pass here doesn't count."
   },
   {
    "step": 260,
    "kind": "power outage",
    "line": "HEY, it's not like the power's gonna go out or anything.",
-   "note": "D33 / q4 Inverse \u2212\u03b8 / flat: still passes after power outage (percentile 100.0).",
-   "survived": true
+   "note": "D33 / q4 Inverse \u2212\u03b8 / flat: BROKE after power outage (percentile 98.0).",
+   "survived": false
   },
   {
    "step": 260,
@@ -1066,7 +1123,7 @@
    "step": 260,
    "kind": "one bad shot",
    "line": "Glad we never take a bad shot. That'd be crazy.",
-   "note": "D33 / q4 Inverse \u2212\u03b8 / flat: BROKE after one bad shot (percentile 97.5).",
+   "note": "D33 / q4 Inverse \u2212\u03b8 / flat: BROKE after one bad shot (percentile 94.5).",
    "survived": false
   },
   {
@@ -1075,12 +1132,6 @@
    "line": "We'll definitely have time to finish the whole run.",
    "note": "D33 / q4 Inverse \u2212\u03b8 / flat: still passes after short day (percentile 100.0).",
    "survived": true
-  },
-  {
-   "step": 263,
-   "kind": "near miss",
-   "line": "So close. Not like that's how every luck-pile story starts.",
-   "note": "D33 / q3 Superposed |\u03b8| / curve sat at the 1.2th percentile, just under the bar. Watching it, not counting it."
   },
   {
    "step": 264,
@@ -1100,14 +1151,14 @@
    "step": 264,
    "kind": "one bad shot",
    "line": "Glad we never take a bad shot. That'd be crazy.",
-   "note": "D33 / q4 Inverse \u2212\u03b8 / curve: BROKE after one bad shot (percentile 96.5).",
+   "note": "D33 / q4 Inverse \u2212\u03b8 / curve: BROKE after one bad shot (percentile 97.0).",
    "survived": false
   },
   {
    "step": 264,
    "kind": "short day",
    "line": "We'll definitely have time to finish the whole run.",
-   "note": "D33 / q4 Inverse \u2212\u03b8 / curve: still passes after short day (percentile 100.0).",
+   "note": "D33 / q4 Inverse \u2212\u03b8 / curve: still passes after short day (percentile 99.5).",
    "survived": true
   },
   {
@@ -1121,8 +1172,8 @@
    "step": 267,
    "kind": "power outage",
    "line": "HEY, it's not like the power's gonna go out or anything.",
-   "note": "D34 / q3 Superposed |\u03b8| / flat: still passes after power outage (percentile 0.5).",
-   "survived": true
+   "note": "D34 / q3 Superposed |\u03b8| / flat: BROKE after power outage (percentile 1.0).",
+   "survived": false
   },
   {
    "step": 267,
@@ -1135,14 +1186,14 @@
    "step": 267,
    "kind": "one bad shot",
    "line": "Glad we never take a bad shot. That'd be crazy.",
-   "note": "D34 / q3 Superposed |\u03b8| / flat: BROKE after one bad shot (percentile 6.5).",
+   "note": "D34 / q3 Superposed |\u03b8| / flat: BROKE after one bad shot (percentile 4.0).",
    "survived": false
   },
   {
    "step": 267,
    "kind": "short day",
    "line": "We'll definitely have time to finish the whole run.",
-   "note": "D34 / q3 Superposed |\u03b8| / flat: BROKE after short day (percentile 3.5).",
+   "note": "D34 / q3 Superposed |\u03b8| / flat: BROKE after short day (percentile 7.0).",
    "survived": false
   },
   {
@@ -1163,14 +1214,14 @@
    "step": 268,
    "kind": "one bad shot",
    "line": "Glad we never take a bad shot. That'd be crazy.",
-   "note": "D34 / q4 Inverse \u2212\u03b8 / flat: BROKE after one bad shot (percentile 2.5).",
+   "note": "D34 / q4 Inverse \u2212\u03b8 / flat: BROKE after one bad shot (percentile 2.0).",
    "survived": false
   },
   {
    "step": 268,
    "kind": "short day",
    "line": "We'll definitely have time to finish the whole run.",
-   "note": "D34 / q4 Inverse \u2212\u03b8 / flat: BROKE after short day (percentile 92.0).",
+   "note": "D34 / q4 Inverse \u2212\u03b8 / flat: BROKE after short day (percentile 92.5).",
    "survived": false
   },
   {
@@ -1184,21 +1235,21 @@
    "step": 271,
    "kind": "static",
    "line": "Good thing nobody's running a blender next to the antenna.",
-   "note": "D34 / q3 Superposed |\u03b8| / curve: still passes after static (percentile 0.0).",
-   "survived": true
+   "note": "D34 / q3 Superposed |\u03b8| / curve: BROKE after static (percentile 3.0).",
+   "survived": false
   },
   {
    "step": 271,
    "kind": "one bad shot",
    "line": "Glad we never take a bad shot. That'd be crazy.",
-   "note": "D34 / q3 Superposed |\u03b8| / curve: BROKE after one bad shot (percentile 7.5).",
+   "note": "D34 / q3 Superposed |\u03b8| / curve: BROKE after one bad shot (percentile 4.5).",
    "survived": false
   },
   {
    "step": 271,
    "kind": "short day",
    "line": "We'll definitely have time to finish the whole run.",
-   "note": "D34 / q3 Superposed |\u03b8| / curve: BROKE after short day (percentile 4.5).",
+   "note": "D34 / q3 Superposed |\u03b8| / curve: BROKE after short day (percentile 5.5).",
    "survived": false
   },
   {
@@ -1226,14 +1277,14 @@
    "step": 272,
    "kind": "one bad shot",
    "line": "Glad we never take a bad shot. That'd be crazy.",
-   "note": "D34 / q4 Inverse \u2212\u03b8 / curve: still passes after one bad shot (percentile 0.5).",
+   "note": "D34 / q4 Inverse \u2212\u03b8 / curve: still passes after one bad shot (percentile 0.0).",
    "survived": true
   },
   {
    "step": 272,
    "kind": "short day",
    "line": "We'll definitely have time to finish the whole run.",
-   "note": "D34 / q4 Inverse \u2212\u03b8 / curve: BROKE after short day (percentile 82.0).",
+   "note": "D34 / q4 Inverse \u2212\u03b8 / curve: BROKE after short day (percentile 91.0).",
    "survived": false
   },
   {
