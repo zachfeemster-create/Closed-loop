@@ -1,15 +1,10 @@
 {
  "kind": "weekly",
- "ran_at": "2026-12-14T01:07:55+00:00",
+ "ran_at": "2026-12-20T15:20:12+00:00",
  "window_days": 120,
  "headlines": [
-  "Cross-feed bunching PASSED: busiest days 2026-11-12, 2026-10-23, 2026-11-16. Check it against the calendar before trusting it.",
-  "Luck pile this week: 61 items, by lens {'q4 Inverse \u2212\u03b8': 39, 'q3 Superposed |\u03b8|': 16, 'q2 Quarter turn': 6}. 32 cleared the strict 99.9 bar (Max's jinxes still broke them, so they stay in the pile; strong-but-fragile usually means one big event).",
-  "Held 5 of 7 nights: FRED VIXCLS | q3 Superposed |\u03b8| | curve. Ready to lock as a lead and test on the next weeks.",
-  "Held 5 of 7 nights: FRED INDPRO | q4 Inverse \u2212\u03b8 | flat. Ready to lock as a lead and test on the next weeks.",
-  "Held 5 of 7 nights: FRED INDPRO | q4 Inverse \u2212\u03b8 | curve. Ready to lock as a lead and test on the next weeks.",
-  "Held 5 of 7 nights: FRED PAYEMS | q4 Inverse \u2212\u03b8 | flat. Ready to lock as a lead and test on the next weeks.",
-  "Held 5 of 7 nights: FRED PAYEMS | q4 Inverse \u2212\u03b8 | curve. Ready to lock as a lead and test on the next weeks."
+  "Cross-feed bunching PASSED: busiest days 2026-09-25, 2026-10-12, 2026-11-23. Check it against the calendar before trusting it.",
+  "Luck pile this week: 64 items, by lens {'q4 Inverse \u2212\u03b8': 44, 'q3 Superposed |\u03b8|': 14, 'q2 Quarter turn': 6}. 31 cleared the strict 99.9 bar (Max's jinxes still broke them, so they stay in the pile; strong-but-fragile usually means one big event)."
  ],
  "cross_feed": {
   "series": [
@@ -33,29 +28,29 @@
   "lead": {
    "question": "Does one series move first?",
    "stat": "largest |lead|",
-   "real": 0.19158,
-   "bar": 0.28187,
-   "percentile": 79.33333333333333,
+   "real": 0.2124,
+   "bar": 0.28669,
+   "percentile": 87.33333333333333,
    "verdict": "no",
    "details": {
     "rows_used": 84,
     "strongest": "WSPR 10m",
     "strongest_direction": "lags",
     "lead_by_series": {
-     "FRED DGS10": 0.0975,
-     "FRED T10Y2Y": -0.0742,
-     "FRED DCOILWTICO": -0.0012,
-     "FRED VIXCLS": -0.0987,
-     "WSPR 160m": 0.155,
-     "WSPR 80m": 0.0717,
-     "WSPR 60m": 0.029,
-     "WSPR 40m": 0.0535,
-     "WSPR 30m": -0.0286,
-     "WSPR 20m": 0.0423,
-     "WSPR 17m": 0.002,
-     "WSPR 15m": 0.0478,
-     "WSPR 12m": -0.1044,
-     "WSPR 10m": -0.1916
+     "FRED DGS10": 0.0655,
+     "FRED T10Y2Y": -0.0931,
+     "FRED DCOILWTICO": 0.0168,
+     "FRED VIXCLS": -0.0712,
+     "WSPR 160m": 0.1584,
+     "WSPR 80m": 0.0659,
+     "WSPR 60m": 0.04,
+     "WSPR 40m": 0.0425,
+     "WSPR 30m": -0.0089,
+     "WSPR 20m": 0.0434,
+     "WSPR 17m": 0.0096,
+     "WSPR 15m": 0.0512,
+     "WSPR 12m": -0.1076,
+     "WSPR 10m": -0.2124
     }
    },
    "notes": []
@@ -63,20 +58,20 @@
   "bunching": {
    "question": "Do the leftover turns bunch at the same moments?",
    "stat": "bunching (variance / mean of turns per step)",
-   "real": 1.7095,
-   "bar": 1.1848,
+   "real": 1.5036,
+   "bar": 1.2217,
    "percentile": 100.0,
    "verdict": "PASS",
    "details": {
-    "traffic_components_removed": 2,
+    "traffic_components_removed": 3,
     "busiest_rows": [
-     63,
-     49,
+     24,
+     35,
      65
     ],
     "busiest_counts": [
-     11,
-     10,
+     8,
+     8,
      7
     ]
    },
@@ -89,13 +84,13 @@
   "drift": {
    "question": "Do the links between series keep shifting over time?",
    "stat": "R1 recurrence (low = drift)",
-   "real": 0.55273,
-   "bar": 0.41694,
-   "percentile": 13.666666666666666,
+   "real": 0.60384,
+   "bar": 0.48768,
+   "percentile": 19.333333333333332,
    "verdict": "no",
    "details": {
-    "R2_decay": 0.10322,
-    "R2_bar": 0.29596,
+    "R2_decay": 0.19943,
+    "R2_bar": 0.35865,
     "R2_passed": false,
     "series": 14,
     "rows": 85
@@ -108,30 +103,317 @@
   }
  },
  "lens_of_time": {
-  "WSPR 80m": 0.1166,
-  "FRED VIXCLS": 0.0917,
-  "FRED DCOILWTICO": 0.0885,
-  "WSPR 160m": 0.0839,
-  "WSPR 20m": 0.0452,
-  "WSPR 17m": 0.0436,
-  "WSPR 12m": 0.0432,
-  "FRED T10Y2Y": 0.0378,
-  "WSPR 30m": 0.031,
-  "WSPR 40m": 0.0288,
-  "WSPR 15m": 0.0267,
-  "WSPR 10m": 0.0249,
-  "FRED DGS10": 0.0169,
-  "WSPR 60m": 0.0087
+  "FRED VIXCLS": 0.0737,
+  "FRED DCOILWTICO": 0.0666,
+  "WSPR 15m": 0.066,
+  "WSPR 40m": 0.0656,
+  "WSPR 160m": 0.0628,
+  "WSPR 12m": 0.0616,
+  "WSPR 20m": 0.0582,
+  "FRED DGS10": 0.0386,
+  "WSPR 80m": 0.0372,
+  "FRED T10Y2Y": 0.037,
+  "WSPR 17m": 0.035,
+  "WSPR 10m": 0.0264,
+  "WSPR 30m": 0.0236,
+  "WSPR 60m": 0.0224
  },
  "luck_pass": [
+  {
+   "name": "WB growth Mexico",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "curve",
+   "nights_in_pile": 4,
+   "why": [
+    "luck pile (broke on one bad shot, short day)",
+    "luck pile (broke on power outage, one bad shot, short day, eq nudge)",
+    "luck pile (broke on power outage, static, one bad shot, short day)"
+   ],
+   "strict_percentile": 99.1,
+   "strict_pass": false
+  },
+  {
+   "name": "WSPR 80m",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "flat",
+   "nights_in_pile": 4,
+   "why": [
+    "luck pile (broke on one bad shot)"
+   ],
+   "strict_percentile": 100.0,
+   "strict_pass": true
+  },
+  {
+   "name": "WSPR 80m",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "curve",
+   "nights_in_pile": 5,
+   "why": [
+    "luck pile (broke on one bad shot)"
+   ],
+   "strict_percentile": 100.0,
+   "strict_pass": true
+  },
+  {
+   "name": "WSPR 17m",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "flat",
+   "nights_in_pile": 3,
+   "why": [
+    "luck pile (broke on one bad shot)"
+   ],
+   "strict_percentile": 0.0,
+   "strict_pass": false
+  },
+  {
+   "name": "WSPR 17m",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "curve",
+   "nights_in_pile": 5,
+   "why": [
+    "luck pile (broke on one bad shot)",
+    "luck pile (broke on power outage, one bad shot)",
+    "luck pile (broke on power outage, static)",
+    "luck pile (broke on static)"
+   ],
+   "strict_percentile": 0.0,
+   "strict_pass": true
+  },
+  {
+   "name": "WB growth United Kingdom",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "flat",
+   "nights_in_pile": 5,
+   "why": [
+    "luck pile (broke on one bad shot, short day)",
+    "luck pile (broke on short day)"
+   ],
+   "strict_percentile": 100.0,
+   "strict_pass": true
+  },
+  {
+   "name": "WB growth United Kingdom",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "curve",
+   "nights_in_pile": 5,
+   "why": [
+    "frame trip (fake arm passed)",
+    "luck pile (broke on one bad shot, short day)",
+    "luck pile (broke on short day)"
+   ],
+   "strict_percentile": 100.0,
+   "strict_pass": true
+  },
+  {
+   "name": "WB growth China",
+   "lens": "q3 Superposed |\u03b8|",
+   "eq": "curve",
+   "nights_in_pile": 4,
+   "why": [
+    "luck pile (broke on power outage, one bad shot, short day)",
+    "luck pile (broke on power outage, static, one bad shot, short day)",
+    "luck pile (broke on static, one bad shot, short day)",
+    "luck pile (broke on static, one bad shot, short day, eq nudge)"
+   ],
+   "strict_percentile": 0.3,
+   "strict_pass": false
+  },
+  {
+   "name": "WB growth Korea, Rep.",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "flat",
+   "nights_in_pile": 5,
+   "why": [
+    "luck pile (broke on one bad shot, short day)",
+    "luck pile (broke on power outage, one bad shot)",
+    "luck pile (broke on power outage, one bad shot, short day)",
+    "luck pile (broke on power outage, static, one bad shot, short day)",
+    "luck pile (broke on static, one bad shot, short day)"
+   ],
+   "strict_percentile": 99.7,
+   "strict_pass": false
+  },
+  {
+   "name": "WB growth Korea, Rep.",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "curve",
+   "nights_in_pile": 5,
+   "why": [
+    "luck pile (broke on one bad shot)",
+    "luck pile (broke on one bad shot, short day)"
+   ],
+   "strict_percentile": 99.6,
+   "strict_pass": false
+  },
+  {
+   "name": "WSPR 20m",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "flat",
+   "nights_in_pile": 6,
+   "why": [
+    "luck pile (broke on one bad shot)",
+    "luck pile (broke on one bad shot, short day)",
+    "luck pile (broke on power outage, static, one bad shot, short day)",
+    "luck pile (broke on static, one bad shot)",
+    "luck pile (broke on static, one bad shot, short day)"
+   ],
+   "strict_percentile": 99.8,
+   "strict_pass": false
+  },
+  {
+   "name": "WSPR 20m",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "curve",
+   "nights_in_pile": 4,
+   "why": [
+    "luck pile (broke on one bad shot)",
+    "luck pile (broke on one bad shot, short day, eq nudge)",
+    "luck pile (broke on power outage, one bad shot)",
+    "luck pile (broke on short day)"
+   ],
+   "strict_percentile": 99.7,
+   "strict_pass": false
+  },
+  {
+   "name": "WB growth France",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "flat",
+   "nights_in_pile": 5,
+   "why": [
+    "luck pile (broke on one bad shot, short day)"
+   ],
+   "strict_percentile": 100.0,
+   "strict_pass": true
+  },
+  {
+   "name": "WB growth France",
+   "lens": "q3 Superposed |\u03b8|",
+   "eq": "curve",
+   "nights_in_pile": 5,
+   "why": [
+    "luck pile (broke on one bad shot, short day)",
+    "luck pile (broke on power outage, one bad shot, short day)",
+    "luck pile (broke on static, one bad shot, short day)"
+   ],
+   "strict_percentile": 0.2,
+   "strict_pass": false
+  },
+  {
+   "name": "WB growth France",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "curve",
+   "nights_in_pile": 5,
+   "why": [
+    "luck pile (broke on one bad shot, short day)",
+    "luck pile (broke on short day)"
+   ],
+   "strict_percentile": 100.0,
+   "strict_pass": true
+  },
+  {
+   "name": "WB growth Germany",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "flat",
+   "nights_in_pile": 5,
+   "why": [
+    "luck pile (broke on one bad shot)",
+    "luck pile (broke on power outage, one bad shot)"
+   ],
+   "strict_percentile": 99.8,
+   "strict_pass": false
+  },
+  {
+   "name": "WB growth Germany",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "curve",
+   "nights_in_pile": 5,
+   "why": [
+    "luck pile (broke on one bad shot)",
+    "luck pile (broke on one bad shot, eq nudge)",
+    "luck pile (broke on power outage, one bad shot)"
+   ],
+   "strict_percentile": 100.0,
+   "strict_pass": true
+  },
+  {
+   "name": "WB growth India",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "flat",
+   "nights_in_pile": 2,
+   "why": [
+    "luck pile (broke on power outage, one bad shot, short day)"
+   ],
+   "strict_percentile": 99.5,
+   "strict_pass": false
+  },
+  {
+   "name": "WB growth South Africa",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "flat",
+   "nights_in_pile": 2,
+   "why": [
+    "luck pile (broke on power outage, one bad shot, short day)",
+    "luck pile (broke on power outage, static, one bad shot, short day)"
+   ],
+   "strict_percentile": 99.2,
+   "strict_pass": false
+  },
+  {
+   "name": "WSPR 40m",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "flat",
+   "nights_in_pile": 3,
+   "why": [
+    "luck pile (broke on one bad shot)"
+   ],
+   "strict_percentile": 100.0,
+   "strict_pass": true
+  },
+  {
+   "name": "WSPR 40m",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "curve",
+   "nights_in_pile": 3,
+   "why": [
+    "luck pile (broke on one bad shot)"
+   ],
+   "strict_percentile": 100.0,
+   "strict_pass": false
+  },
+  {
+   "name": "WB growth Canada",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "flat",
+   "nights_in_pile": 5,
+   "why": [
+    "luck pile (broke on one bad shot, short day)",
+    "luck pile (broke on power outage, static, one bad shot, short day)"
+   ],
+   "strict_percentile": 99.6,
+   "strict_pass": false
+  },
+  {
+   "name": "WB growth Canada",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "curve",
+   "nights_in_pile": 5,
+   "why": [
+    "luck pile (broke on one bad shot, short day)",
+    "luck pile (broke on power outage, one bad shot, short day)",
+    "luck pile (broke on static, one bad shot, short day)"
+   ],
+   "strict_percentile": 99.6,
+   "strict_pass": false
+  },
   {
    "name": "WB growth Indonesia",
    "lens": "q3 Superposed |\u03b8|",
    "eq": "flat",
-   "nights_in_pile": 4,
+   "nights_in_pile": 5,
    "why": [
-    "luck pile (broke on power outage, short day)",
+    "luck pile (broke on power outage, static, short day)",
     "luck pile (broke on short day)",
+    "luck pile (broke on static)",
     "luck pile (broke on static, short day)"
    ],
    "strict_percentile": 0.0,
@@ -141,7 +423,7 @@
    "name": "WB growth Indonesia",
    "lens": "q4 Inverse \u2212\u03b8",
    "eq": "flat",
-   "nights_in_pile": 4,
+   "nights_in_pile": 5,
    "why": [
     "luck pile (broke on one bad shot)"
    ],
@@ -152,371 +434,175 @@
    "name": "WB growth Indonesia",
    "lens": "q3 Superposed |\u03b8|",
    "eq": "curve",
-   "nights_in_pile": 4,
+   "nights_in_pile": 5,
    "why": [
-    "luck pile (broke on power outage, static, one bad shot, short day)",
+    "luck pile (broke on power outage, static, short day)",
+    "luck pile (broke on short day)",
     "luck pile (broke on static, one bad shot, short day)",
-    "luck pile (broke on static, short day)"
+    "luck pile (broke on static, one bad shot, short day, eq nudge)"
    ],
-   "strict_percentile": 0.0,
-   "strict_pass": true
+   "strict_percentile": 0.2,
+   "strict_pass": false
   },
   {
    "name": "WB growth Indonesia",
    "lens": "q4 Inverse \u2212\u03b8",
    "eq": "curve",
-   "nights_in_pile": 4,
+   "nights_in_pile": 5,
    "why": [
     "luck pile (broke on one bad shot)",
     "luck pile (broke on power outage, one bad shot)"
    ],
-   "strict_percentile": 0.1,
+   "strict_percentile": 0.0,
    "strict_pass": true
   },
   {
-   "name": "FRED VIXCLS",
-   "lens": "q3 Superposed |\u03b8|",
+   "name": "WSPR 15m",
+   "lens": "q4 Inverse \u2212\u03b8",
    "eq": "flat",
-   "nights_in_pile": 4,
+   "nights_in_pile": 6,
    "why": [
-    "luck pile (broke on one bad shot)",
-    "luck pile (broke on static)"
+    "luck pile (broke on one bad shot)"
    ],
    "strict_percentile": 0.0,
    "strict_pass": true
   },
   {
-   "name": "WB growth Canada",
-   "lens": "q4 Inverse \u2212\u03b8",
-   "eq": "flat",
-   "nights_in_pile": 4,
-   "why": [
-    "luck pile (broke on one bad shot, short day)",
-    "luck pile (broke on static, one bad shot, short day)"
-   ],
-   "strict_percentile": 99.9,
-   "strict_pass": false
-  },
-  {
-   "name": "WB growth Canada",
-   "lens": "q4 Inverse \u2212\u03b8",
-   "eq": "curve",
-   "nights_in_pile": 4,
-   "why": [
-    "luck pile (broke on one bad shot, short day)",
-    "luck pile (broke on power outage, one bad shot, short day)"
-   ],
-   "strict_percentile": 99.9,
-   "strict_pass": false
-  },
-  {
-   "name": "WB growth France",
-   "lens": "q3 Superposed |\u03b8|",
-   "eq": "flat",
-   "nights_in_pile": 4,
-   "why": [
-    "luck pile (broke on one bad shot, short day)",
-    "luck pile (broke on power outage, one bad shot, short day)",
-    "luck pile (broke on power outage, static, one bad shot, short day)"
-   ],
-   "strict_percentile": 0.3,
-   "strict_pass": false
-  },
-  {
-   "name": "WB growth France",
-   "lens": "q4 Inverse \u2212\u03b8",
-   "eq": "flat",
-   "nights_in_pile": 4,
-   "why": [
-    "luck pile (broke on one bad shot, short day)",
-    "luck pile (broke on power outage, one bad shot, short day)",
-    "luck pile (broke on short day)"
-   ],
-   "strict_percentile": 100.0,
-   "strict_pass": true
-  },
-  {
-   "name": "WB growth France",
-   "lens": "q3 Superposed |\u03b8|",
-   "eq": "curve",
-   "nights_in_pile": 4,
-   "why": [
-    "luck pile (broke on one bad shot, short day)",
-    "luck pile (broke on power outage, one bad shot, short day)"
-   ],
-   "strict_percentile": 0.1,
-   "strict_pass": true
-  },
-  {
-   "name": "WB growth France",
-   "lens": "q4 Inverse \u2212\u03b8",
-   "eq": "curve",
-   "nights_in_pile": 4,
-   "why": [
-    "luck pile (broke on one bad shot, short day)"
-   ],
-   "strict_percentile": 100.0,
-   "strict_pass": true
-  },
-  {
-   "name": "FRED UNRATE",
-   "lens": "q3 Superposed |\u03b8|",
-   "eq": "flat",
-   "nights_in_pile": 5,
-   "why": [
-    "luck pile (broke on power outage, short day)",
-    "luck pile (broke on short day)",
-    "luck pile (broke on static, short day)"
-   ],
-   "strict_percentile": 0.0,
-   "strict_pass": true
-  },
-  {
-   "name": "FRED UNRATE",
-   "lens": "q2 Quarter turn",
-   "eq": "curve",
-   "nights_in_pile": 5,
-   "why": [
-    "luck pile (broke on one bad shot, short day)",
-    "luck pile (broke on power outage, short day)",
-    "luck pile (broke on short day)"
-   ],
-   "strict_percentile": 0.1,
-   "strict_pass": true
-  },
-  {
-   "name": "FRED UNRATE",
-   "lens": "q3 Superposed |\u03b8|",
-   "eq": "curve",
-   "nights_in_pile": 5,
-   "why": [
-    "luck pile (broke on power outage, short day)",
-    "luck pile (broke on short day)"
-   ],
-   "strict_percentile": 0.0,
-   "strict_pass": true
-  },
-  {
-   "name": "FRED UNRATE",
+   "name": "WSPR 15m",
    "lens": "q4 Inverse \u2212\u03b8",
    "eq": "curve",
    "nights_in_pile": 5,
    "why": [
-    "luck pile (broke on short day)"
-   ],
-   "strict_percentile": 100.0,
-   "strict_pass": true
-  },
-  {
-   "name": "FRED DCOILWTICO",
-   "lens": "q2 Quarter turn",
-   "eq": "flat",
-   "nights_in_pile": 1,
-   "why": [
-    "luck pile (broke on power outage, static, short day)"
-   ],
-   "strict_percentile": 0.6,
-   "strict_pass": false
-  },
-  {
-   "name": "FRED DCOILWTICO",
-   "lens": "q4 Inverse \u2212\u03b8",
-   "eq": "flat",
-   "nights_in_pile": 5,
-   "why": [
-    "luck pile (broke on one bad shot)",
-    "luck pile (broke on one bad shot, short day)",
-    "luck pile (broke on power outage, one bad shot, short day)",
-    "luck pile (broke on static, one bad shot, short day)"
-   ],
-   "strict_percentile": 0.0,
-   "strict_pass": true
-  },
-  {
-   "name": "FRED DCOILWTICO",
-   "lens": "q2 Quarter turn",
-   "eq": "curve",
-   "nights_in_pile": 4,
-   "why": [
-    "luck pile (broke on power outage, static, short day)",
-    "luck pile (broke on power outage, static, short day, eq nudge)",
-    "luck pile (broke on short day)",
-    "luck pile (broke on static, short day)"
-   ],
-   "strict_percentile": 0.3,
-   "strict_pass": false
-  },
-  {
-   "name": "FRED DCOILWTICO",
-   "lens": "q4 Inverse \u2212\u03b8",
-   "eq": "curve",
-   "nights_in_pile": 5,
-   "why": [
-    "luck pile (broke on one bad shot)",
-    "luck pile (broke on one bad shot, short day)"
-   ],
-   "strict_percentile": 0.0,
-   "strict_pass": true
-  },
-  {
-   "name": "WB growth China",
-   "lens": "q3 Superposed |\u03b8|",
-   "eq": "curve",
-   "nights_in_pile": 4,
-   "why": [
-    "luck pile (broke on one bad shot, short day)",
-    "luck pile (broke on power outage, one bad shot, short day)",
-    "luck pile (broke on power outage, static, one bad shot, short day)",
-    "luck pile (broke on static, one bad shot, short day)"
-   ],
-   "strict_percentile": 0.4,
-   "strict_pass": false
-  },
-  {
-   "name": "WB growth United Kingdom",
-   "lens": "q4 Inverse \u2212\u03b8",
-   "eq": "flat",
-   "nights_in_pile": 4,
-   "why": [
-    "luck pile (broke on one bad shot, short day)",
-    "luck pile (broke on power outage, one bad shot, short day)"
-   ],
-   "strict_percentile": 100.0,
-   "strict_pass": true
-  },
-  {
-   "name": "WB growth United Kingdom",
-   "lens": "q4 Inverse \u2212\u03b8",
-   "eq": "curve",
-   "nights_in_pile": 4,
-   "why": [
-    "luck pile (broke on one bad shot)",
-    "luck pile (broke on one bad shot, short day)",
-    "luck pile (broke on power outage, one bad shot, short day)"
-   ],
-   "strict_percentile": 100.0,
-   "strict_pass": true
-  },
-  {
-   "name": "WSPR 10m",
-   "lens": "q4 Inverse \u2212\u03b8",
-   "eq": "flat",
-   "nights_in_pile": 3,
-   "why": [
-    "luck pile (broke on one bad shot)",
-    "luck pile (broke on static, one bad shot)"
-   ],
-   "strict_percentile": 100.0,
-   "strict_pass": true
-  },
-  {
-   "name": "WSPR 10m",
-   "lens": "q4 Inverse \u2212\u03b8",
-   "eq": "curve",
-   "nights_in_pile": 3,
-   "why": [
-    "frame trip (fake arm passed)",
     "luck pile (broke on one bad shot)",
     "luck pile (broke on power outage, one bad shot)"
    ],
+   "strict_percentile": 0.0,
+   "strict_pass": true
+  },
+  {
+   "name": "WSPR 30m",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "flat",
+   "nights_in_pile": 3,
+   "why": [
+    "luck pile (broke on one bad shot)"
+   ],
    "strict_percentile": 100.0,
    "strict_pass": true
   },
   {
-   "name": "WB growth Korea, Rep.",
+   "name": "WSPR 30m",
    "lens": "q4 Inverse \u2212\u03b8",
-   "eq": "flat",
-   "nights_in_pile": 4,
+   "eq": "curve",
+   "nights_in_pile": 3,
    "why": [
-    "luck pile (broke on one bad shot, short day)",
-    "luck pile (broke on power outage, one bad shot)",
-    "luck pile (broke on power outage, static, one bad shot, short day)"
+    "luck pile (broke on one bad shot)"
    ],
-   "strict_percentile": 99.9,
+   "strict_percentile": 100.0,
    "strict_pass": true
-  },
-  {
-   "name": "WB growth Korea, Rep.",
-   "lens": "q4 Inverse \u2212\u03b8",
-   "eq": "curve",
-   "nights_in_pile": 4,
-   "why": [
-    "luck pile (broke on one bad shot, short day)",
-    "luck pile (broke on one bad shot, short day, eq nudge)"
-   ],
-   "strict_percentile": 99.8,
-   "strict_pass": false
-  },
-  {
-   "name": "WSPR 12m",
-   "lens": "q4 Inverse \u2212\u03b8",
-   "eq": "curve",
-   "nights_in_pile": 2,
-   "why": [
-    "luck pile (broke on one bad shot)",
-    "luck pile (broke on power outage, one bad shot, short day)"
-   ],
-   "strict_percentile": 99.5,
-   "strict_pass": false
   },
   {
    "name": "WB growth India",
    "lens": "q4 Inverse \u2212\u03b8",
    "eq": "curve",
-   "nights_in_pile": 1,
+   "nights_in_pile": 3,
    "why": [
-    "luck pile (broke on power outage, static, one bad shot, short day)"
-   ],
-   "strict_percentile": 99.3,
-   "strict_pass": false
-  },
-  {
-   "name": "WB growth South Africa",
-   "lens": "q4 Inverse \u2212\u03b8",
-   "eq": "curve",
-   "nights_in_pile": 1,
-   "why": [
-    "luck pile (broke on static, one bad shot, short day)"
+    "luck pile (broke on one bad shot, short day)",
+    "luck pile (broke on static, one bad shot, short day, eq nudge)"
    ],
    "strict_percentile": 99.5,
    "strict_pass": false
   },
   {
-   "name": "WB growth Mexico",
+   "name": "WB growth United States",
    "lens": "q4 Inverse \u2212\u03b8",
-   "eq": "curve",
-   "nights_in_pile": 3,
+   "eq": "flat",
+   "nights_in_pile": 2,
    "why": [
-    "luck pile (broke on one bad shot, short day)",
-    "luck pile (broke on power outage, static, one bad shot, short day)",
-    "luck pile (broke on static, one bad shot, short day, eq nudge)"
+    "luck pile (broke on power outage, one bad shot, short day)"
    ],
-   "strict_percentile": 99.6,
+   "strict_percentile": 99.2,
    "strict_pass": false
   },
   {
-   "name": "WB growth Germany",
+   "name": "WB growth Mexico",
    "lens": "q4 Inverse \u2212\u03b8",
    "eq": "flat",
    "nights_in_pile": 4,
    "why": [
-    "luck pile (broke on one bad shot)",
-    "luck pile (broke on static, one bad shot)"
+    "luck pile (broke on one bad shot, short day)",
+    "luck pile (broke on power outage, one bad shot, short day)"
    ],
-   "strict_percentile": 99.9,
+   "strict_percentile": 99.7,
+   "strict_pass": false
+  },
+  {
+   "name": "WB growth France",
+   "lens": "q3 Superposed |\u03b8|",
+   "eq": "flat",
+   "nights_in_pile": 4,
+   "why": [
+    "luck pile (broke on one bad shot, short day)",
+    "luck pile (broke on power outage, one bad shot, short day)"
+   ],
+   "strict_percentile": 0.3,
+   "strict_pass": false
+  },
+  {
+   "name": "WB growth China",
+   "lens": "q3 Superposed |\u03b8|",
+   "eq": "flat",
+   "nights_in_pile": 1,
+   "why": [
+    "luck pile (broke on static, one bad shot, short day)"
+   ],
+   "strict_percentile": 0.9,
+   "strict_pass": false
+  },
+  {
+   "name": "FRED T10Y2Y",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "flat",
+   "nights_in_pile": 3,
+   "why": [
+    "luck pile (broke on static)"
+   ],
+   "strict_percentile": 100.0,
    "strict_pass": true
   },
   {
-   "name": "WB growth Germany",
+   "name": "FRED T10Y2Y",
    "lens": "q4 Inverse \u2212\u03b8",
    "eq": "curve",
    "nights_in_pile": 4,
    "why": [
-    "luck pile (broke on one bad shot)",
-    "luck pile (broke on one bad shot, short day)"
+    "luck pile (broke on static)"
    ],
    "strict_percentile": 100.0,
    "strict_pass": true
+  },
+  {
+   "name": "WB growth United States",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "curve",
+   "nights_in_pile": 1,
+   "why": [
+    "luck pile (broke on static, one bad shot, short day, eq nudge)"
+   ],
+   "strict_percentile": 98.8,
+   "strict_pass": false
+  },
+  {
+   "name": "FRED INDPRO",
+   "lens": "q3 Superposed |\u03b8|",
+   "eq": "flat",
+   "nights_in_pile": 4,
+   "why": [
+    "luck pile (broke on static, one bad shot, short day)",
+    "luck pile (broke on static, short day)"
+   ],
+   "strict_percentile": 0.8,
+   "strict_pass": false
   },
   {
    "name": "FRED INDPRO",
@@ -524,11 +610,10 @@
    "eq": "curve",
    "nights_in_pile": 4,
    "why": [
-    "luck pile (broke on power outage, one bad shot, short day)",
-    "luck pile (broke on power outage, static, one bad shot, short day)",
+    "luck pile (broke on one bad shot, short day)",
     "luck pile (broke on static, one bad shot, short day)"
    ],
-   "strict_percentile": 0.6,
+   "strict_percentile": 0.3,
    "strict_pass": false
   },
   {
@@ -540,70 +625,43 @@
     "luck pile (broke on power outage, static, one bad shot, short day, eq nudge)",
     "luck pile (broke on static, one bad shot)",
     "luck pile (broke on static, one bad shot, short day)",
-    "luck pile (broke on static, short day)"
+    "luck pile (broke on static, one bad shot, short day, eq nudge)"
    ],
-   "strict_percentile": 0.7,
+   "strict_percentile": 0.5,
    "strict_pass": false
   },
   {
-   "name": "FRED PAYEMS",
-   "lens": "q3 Superposed |\u03b8|",
-   "eq": "flat",
-   "nights_in_pile": 5,
-   "why": [
-    "frame trip (fake arm passed)",
-    "luck pile (broke on short day)"
-   ],
-   "strict_percentile": 0.0,
-   "strict_pass": true
-  },
-  {
-   "name": "FRED PAYEMS",
+   "name": "FRED VIXCLS",
    "lens": "q3 Superposed |\u03b8|",
    "eq": "curve",
-   "nights_in_pile": 5,
+   "nights_in_pile": 1,
    "why": [
-    "luck pile (broke on short day)"
+    "frame trip (fake arm passed)"
    ],
    "strict_percentile": 0.0,
    "strict_pass": true
   },
   {
-   "name": "WSPR 60m",
+   "name": "FRED VIXCLS",
    "lens": "q4 Inverse \u2212\u03b8",
-   "eq": "flat",
-   "nights_in_pile": 2,
+   "eq": "curve",
+   "nights_in_pile": 1,
    "why": [
-    "frame trip (fake arm passed)",
-    "luck pile (broke on power outage, one bad shot, short day)"
+    "luck pile (broke on power outage)"
    ],
-   "strict_percentile": 94.0,
-   "strict_pass": false
-  },
-  {
-   "name": "WB growth Mexico",
-   "lens": "q4 Inverse \u2212\u03b8",
-   "eq": "flat",
-   "nights_in_pile": 3,
-   "why": [
-    "luck pile (broke on one bad shot, short day)",
-    "luck pile (broke on power outage, one bad shot, short day)"
-   ],
-   "strict_percentile": 98.8,
-   "strict_pass": false
+   "strict_percentile": 100.0,
+   "strict_pass": true
   },
   {
    "name": "FRED PAYEMS",
-   "lens": "q2 Quarter turn",
+   "lens": "q3 Superposed |\u03b8|",
    "eq": "flat",
-   "nights_in_pile": 3,
+   "nights_in_pile": 4,
    "why": [
-    "luck pile (broke on power outage, short day)",
-    "luck pile (broke on short day)",
-    "luck pile (broke on static, short day)"
+    "luck pile (broke on short day)"
    ],
-   "strict_percentile": 0.6,
-   "strict_pass": false
+   "strict_percentile": 0.0,
+   "strict_pass": true
   },
   {
    "name": "FRED PAYEMS",
@@ -612,57 +670,42 @@
    "nights_in_pile": 4,
    "why": [
     "luck pile (broke on power outage, short day)",
-    "luck pile (broke on power outage, short day, eq nudge)",
     "luck pile (broke on short day)"
    ],
-   "strict_percentile": 0.3,
+   "strict_percentile": 0.1,
+   "strict_pass": true
+  },
+  {
+   "name": "FRED PAYEMS",
+   "lens": "q3 Superposed |\u03b8|",
+   "eq": "curve",
+   "nights_in_pile": 4,
+   "why": [
+    "luck pile (broke on short day)"
+   ],
+   "strict_percentile": 0.0,
+   "strict_pass": true
+  },
+  {
+   "name": "WB growth South Africa",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "curve",
+   "nights_in_pile": 1,
+   "why": [
+    "luck pile (broke on static, one bad shot, short day)"
+   ],
+   "strict_percentile": 99.3,
    "strict_pass": false
   },
   {
-   "name": "WSPR 20m",
-   "lens": "q4 Inverse \u2212\u03b8",
+   "name": "FRED UNRATE",
+   "lens": "q3 Superposed |\u03b8|",
    "eq": "flat",
-   "nights_in_pile": 2,
+   "nights_in_pile": 4,
    "why": [
-    "luck pile (broke on one bad shot)",
-    "luck pile (broke on power outage, one bad shot)"
+    "luck pile (broke on short day)"
    ],
-   "strict_percentile": 100.0,
-   "strict_pass": true
-  },
-  {
-   "name": "WSPR 20m",
-   "lens": "q4 Inverse \u2212\u03b8",
-   "eq": "curve",
-   "nights_in_pile": 2,
-   "why": [
-    "luck pile (broke on one bad shot)",
-    "luck pile (broke on power outage, static, one bad shot)"
-   ],
-   "strict_percentile": 100.0,
-   "strict_pass": true
-  },
-  {
-   "name": "WSPR 17m",
-   "lens": "q4 Inverse \u2212\u03b8",
-   "eq": "flat",
-   "nights_in_pile": 2,
-   "why": [
-    "luck pile (broke on one bad shot)"
-   ],
-   "strict_percentile": 100.0,
-   "strict_pass": true
-  },
-  {
-   "name": "WSPR 17m",
-   "lens": "q4 Inverse \u2212\u03b8",
-   "eq": "curve",
-   "nights_in_pile": 2,
-   "why": [
-    "luck pile (broke on one bad shot)",
-    "luck pile (broke on power outage, one bad shot)"
-   ],
-   "strict_percentile": 100.0,
+   "strict_percentile": 0.0,
    "strict_pass": true
   },
   {
@@ -671,78 +714,120 @@
    "eq": "flat",
    "nights_in_pile": 4,
    "why": [
+    "frame trip (fake arm passed)",
+    "luck pile (broke on power outage)",
     "luck pile (broke on short day)"
    ],
    "strict_percentile": 100.0,
    "strict_pass": true
   },
   {
-   "name": "WB growth China",
-   "lens": "q3 Superposed |\u03b8|",
-   "eq": "flat",
-   "nights_in_pile": 1,
+   "name": "FRED UNRATE",
+   "lens": "q2 Quarter turn",
+   "eq": "curve",
+   "nights_in_pile": 4,
    "why": [
-    "luck pile (broke on one bad shot, short day)"
+    "luck pile (broke on power outage, short day)",
+    "luck pile (broke on short day)"
    ],
-   "strict_percentile": 0.7,
+   "strict_percentile": 0.2,
    "strict_pass": false
   },
   {
-   "name": "FRED T10Y2Y",
-   "lens": "q4 Inverse \u2212\u03b8",
-   "eq": "flat",
-   "nights_in_pile": 3,
+   "name": "FRED UNRATE",
+   "lens": "q3 Superposed |\u03b8|",
+   "eq": "curve",
+   "nights_in_pile": 4,
    "why": [
-    "luck pile (broke on static)"
+    "luck pile (broke on power outage, short day)",
+    "luck pile (broke on short day)"
    ],
-   "strict_percentile": 100.0,
+   "strict_percentile": 0.0,
    "strict_pass": true
   },
   {
-   "name": "FRED T10Y2Y",
+   "name": "FRED UNRATE",
    "lens": "q4 Inverse \u2212\u03b8",
    "eq": "curve",
    "nights_in_pile": 4,
    "why": [
-    "luck pile (broke on static)"
+    "luck pile (broke on power outage, short day)",
+    "luck pile (broke on short day)"
    ],
    "strict_percentile": 100.0,
    "strict_pass": true
   },
   {
-   "name": "FRED INDPRO",
-   "lens": "q3 Superposed |\u03b8|",
-   "eq": "flat",
-   "nights_in_pile": 3,
-   "why": [
-    "luck pile (broke on static, one bad shot)",
-    "luck pile (broke on static, one bad shot, short day)"
-   ],
-   "strict_percentile": 0.9,
-   "strict_pass": false
-  },
-  {
-   "name": "WSPR 15m",
+   "name": "WSPR 10m",
    "lens": "q4 Inverse \u2212\u03b8",
    "eq": "flat",
    "nights_in_pile": 2,
    "why": [
-    "luck pile (broke on one bad shot)"
+    "luck pile (broke on one bad shot)",
+    "luck pile (broke on power outage, one bad shot)"
    ],
-   "strict_percentile": 53.2,
+   "strict_percentile": 88.0,
    "strict_pass": false
   },
   {
-   "name": "WSPR 15m",
+   "name": "WSPR 10m",
    "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "curve",
+   "nights_in_pile": 2,
+   "why": [
+    "luck pile (broke on one bad shot)"
+   ],
+   "strict_percentile": 86.3,
+   "strict_pass": false
+  },
+  {
+   "name": "FRED DCOILWTICO",
+   "lens": "q2 Quarter turn",
+   "eq": "flat",
+   "nights_in_pile": 2,
+   "why": [
+    "luck pile (broke on power outage, short day)",
+    "luck pile (broke on static, short day)"
+   ],
+   "strict_percentile": 0.5,
+   "strict_pass": false
+  },
+  {
+   "name": "FRED DCOILWTICO",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "flat",
+   "nights_in_pile": 4,
+   "why": [
+    "luck pile (broke on one bad shot, short day)",
+    "luck pile (broke on static, one bad shot, short day)"
+   ],
+   "strict_percentile": 0.0,
+   "strict_pass": true
+  },
+  {
+   "name": "FRED DCOILWTICO",
+   "lens": "q2 Quarter turn",
    "eq": "curve",
    "nights_in_pile": 3,
    "why": [
-    "luck pile (broke on one bad shot)",
-    "luck pile (broke on static)"
+    "luck pile (broke on power outage, static, one bad shot, short day)",
+    "luck pile (broke on static, short day)",
+    "luck pile (broke on static, short day, eq nudge)"
    ],
-   "strict_percentile": 51.6,
+   "strict_percentile": 0.4,
    "strict_pass": false
+  },
+  {
+   "name": "FRED DCOILWTICO",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "curve",
+   "nights_in_pile": 4,
+   "why": [
+    "luck pile (broke on one bad shot)",
+    "luck pile (broke on one bad shot, short day)"
+   ],
+   "strict_percentile": 0.0,
+   "strict_pass": true
   },
   {
    "name": "FRED DCOILWTICO",
@@ -752,13 +837,35 @@
    "why": [
     "luck pile (broke on power outage, static, one bad shot, short day)"
    ],
-   "strict_percentile": 0.4,
+   "strict_percentile": 0.9,
    "strict_pass": false
+  },
+  {
+   "name": "FRED PAYEMS",
+   "lens": "q2 Quarter turn",
+   "eq": "flat",
+   "nights_in_pile": 1,
+   "why": [
+    "luck pile (broke on short day)"
+   ],
+   "strict_percentile": 0.3,
+   "strict_pass": false
+  },
+  {
+   "name": "FRED PAYEMS",
+   "lens": "q4 Inverse \u2212\u03b8",
+   "eq": "curve",
+   "nights_in_pile": 1,
+   "why": [
+    "luck pile (broke on power outage)"
+   ],
+   "strict_percentile": 0.0,
+   "strict_pass": true
   },
   {
    "name": "FRED VIXCLS",
    "lens": "q4 Inverse \u2212\u03b8",
-   "eq": "curve",
+   "eq": "flat",
    "nights_in_pile": 1,
    "why": [
     "luck pile (broke on power outage)"
@@ -767,117 +874,34 @@
    "strict_pass": true
   },
   {
-   "name": "WSPR 60m",
+   "name": "WB growth Australia",
    "lens": "q4 Inverse \u2212\u03b8",
    "eq": "curve",
    "nights_in_pile": 1,
    "why": [
     "luck pile (broke on power outage, static, one bad shot, short day)"
    ],
-   "strict_percentile": 90.9,
-   "strict_pass": false
-  },
-  {
-   "name": "FRED VIXCLS",
-   "lens": "q4 Inverse \u2212\u03b8",
-   "eq": "flat",
-   "nights_in_pile": 1,
-   "why": [
-    "luck pile (broke on power outage)"
-   ],
-   "strict_percentile": 100.0,
-   "strict_pass": true
-  },
-  {
-   "name": "WB growth United Kingdom",
-   "lens": "q3 Superposed |\u03b8|",
-   "eq": "curve",
-   "nights_in_pile": 1,
-   "why": [
-    "luck pile (broke on power outage, static, one bad shot, short day, eq nudge)"
-   ],
-   "strict_percentile": 0.7,
-   "strict_pass": false
-  },
-  {
-   "name": "WB growth United States",
-   "lens": "q4 Inverse \u2212\u03b8",
-   "eq": "curve",
-   "nights_in_pile": 1,
-   "why": [
-    "luck pile (broke on power outage, static, one bad shot, short day, eq nudge)"
-   ],
-   "strict_percentile": 98.7,
-   "strict_pass": false
-  },
-  {
-   "name": "WSPR 12m",
-   "lens": "q4 Inverse \u2212\u03b8",
-   "eq": "flat",
-   "nights_in_pile": 1,
-   "why": [
-    "luck pile (broke on one bad shot)"
-   ],
-   "strict_percentile": 98.5,
-   "strict_pass": false
-  },
-  {
-   "name": "WSPR 160m",
-   "lens": "q4 Inverse \u2212\u03b8",
-   "eq": "flat",
-   "nights_in_pile": 1,
-   "why": [
-    "luck pile (broke on one bad shot)"
-   ],
-   "strict_percentile": 98.5,
-   "strict_pass": false
-  },
-  {
-   "name": "WSPR 160m",
-   "lens": "q4 Inverse \u2212\u03b8",
-   "eq": "curve",
-   "nights_in_pile": 1,
-   "why": [
-    "luck pile (broke on one bad shot)"
-   ],
    "strict_percentile": 99.3,
-   "strict_pass": false
-  },
-  {
-   "name": "WSPR 10m",
-   "lens": "q3 Superposed |\u03b8|",
-   "eq": "curve",
-   "nights_in_pile": 1,
-   "why": [
-    "luck pile (broke on power outage, short day, eq nudge)"
-   ],
-   "strict_percentile": 8.1,
    "strict_pass": false
   }
  ],
  "week_survivors": {
-  "WSPR 20m | q4 Inverse \u2212\u03b8 | flat": 3,
-  "WSPR 20m | q4 Inverse \u2212\u03b8 | curve": 3,
-  "FRED T10Y2Y | q4 Inverse \u2212\u03b8 | flat": 2,
-  "FRED T10Y2Y | q4 Inverse \u2212\u03b8 | curve": 1,
-  "FRED VIXCLS | q4 Inverse \u2212\u03b8 | flat": 4,
-  "FRED VIXCLS | q3 Superposed |\u03b8| | curve": 5,
-  "FRED VIXCLS | q4 Inverse \u2212\u03b8 | curve": 4,
-  "WSPR 30m | q4 Inverse \u2212\u03b8 | flat": 3,
-  "WSPR 30m | q4 Inverse \u2212\u03b8 | curve": 3,
-  "WSPR 17m | q4 Inverse \u2212\u03b8 | flat": 2,
-  "WSPR 17m | q4 Inverse \u2212\u03b8 | curve": 2,
-  "FRED UNRATE | q4 Inverse \u2212\u03b8 | flat": 1,
-  "WSPR 40m | q4 Inverse \u2212\u03b8 | flat": 3,
-  "WSPR 40m | q4 Inverse \u2212\u03b8 | curve": 3,
-  "WSPR 80m | q4 Inverse \u2212\u03b8 | flat": 3,
-  "WSPR 80m | q4 Inverse \u2212\u03b8 | curve": 3,
-  "FRED INDPRO | q4 Inverse \u2212\u03b8 | flat": 5,
-  "FRED INDPRO | q4 Inverse \u2212\u03b8 | curve": 5,
-  "FRED PAYEMS | q4 Inverse \u2212\u03b8 | flat": 5,
-  "FRED PAYEMS | q4 Inverse \u2212\u03b8 | curve": 5,
-  "WSPR 15m | q4 Inverse \u2212\u03b8 | flat": 1,
-  "FRED VIXCLS | q3 Superposed |\u03b8| | flat": 1
+  "WSPR 40m | q4 Inverse \u2212\u03b8 | flat": 2,
+  "WSPR 40m | q4 Inverse \u2212\u03b8 | curve": 2,
+  "FRED INDPRO | q4 Inverse \u2212\u03b8 | flat": 4,
+  "FRED INDPRO | q4 Inverse \u2212\u03b8 | curve": 4,
+  "WSPR 80m | q4 Inverse \u2212\u03b8 | flat": 1,
+  "FRED VIXCLS | q3 Superposed |\u03b8| | flat": 4,
+  "FRED VIXCLS | q4 Inverse \u2212\u03b8 | flat": 3,
+  "FRED PAYEMS | q4 Inverse \u2212\u03b8 | flat": 4,
+  "FRED PAYEMS | q4 Inverse \u2212\u03b8 | curve": 3,
+  "WSPR 17m | q4 Inverse \u2212\u03b8 | flat": 1,
+  "WSPR 30m | q4 Inverse \u2212\u03b8 | flat": 2,
+  "WSPR 30m | q4 Inverse \u2212\u03b8 | curve": 2,
+  "FRED VIXCLS | q3 Superposed |\u03b8| | curve": 3,
+  "FRED VIXCLS | q4 Inverse \u2212\u03b8 | curve": 3,
+  "FRED T10Y2Y | q4 Inverse \u2212\u03b8 | flat": 1,
+  "WSPR 15m | q4 Inverse \u2212\u03b8 | curve": 1
  },
  "feeds_ok": [
   "FRED DGS10",
